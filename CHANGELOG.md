@@ -1,0 +1,15 @@
+# Changelog
+
+Newest first. One line for every product change, added in the same commit as the change.
+
+## 2026-12-02
+
+- Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
+- Product knowledge base created for app version 3.5.
+
+## Version 3.5
+
+- Balance offers on a plan: **+ N more** opens the full list.
+- Default payment mode (Wallet, Cash or UPI) preselected at session checkout.
+- Day and Time Settings for hourly categories.
+- Day and Time Settings for items.

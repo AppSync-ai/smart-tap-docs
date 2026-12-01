@@ -1,0 +1,37 @@
+# Hourly check-in and checkout
+
+**Module:** Billing. **Screen:** Hourly check-in and checkout. **Status:** Implemented.
+
+## Navigation path
+
+Tap a card > **Hourly**; later **Continue Hourly Session**.
+
+## Purpose
+
+Times a stay and charges it at checkout.
+
+![Choose category](../../screenshots/billing/hourly-picker.jpg) ![Running session](../../screenshots/billing/hourly-session.jpg) ![Checkout](../../screenshots/billing/hourly-checkout.jpg)
+
+## Controls, fields and permissions
+
+- Choose a category to check in (search). Live timer and "if checked out now" amount.
+- **Checkout**: change slab (permission), pay with Wallet or a payment mode, default preselected.
+- **Cancel session** (permission). Send details by SMS.
+
+## Rules and workflow
+
+- Needs "Hourly Billing" on and at least one active category with slabs.
+- A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
+- When the wallet cannot pay and no payment mode exists, deposit first.
+
+## Services and dependencies
+
+Online service; SMS Wallet; Sound Box.
+
+## Limitations
+
+A customer can have only one running hourly session (and one retail session) at a time.
+
+## Last updated
+
+2026-12-02

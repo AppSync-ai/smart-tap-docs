@@ -1,0 +1,37 @@
+# Automate Process, Category-wise and Date-wise
+
+**Module:** Settings. **Screen:** Automate Process, Category-wise and Date-wise. **Status:** Implemented.
+
+## Navigation path
+
+Settings > **Automate Process** (permission: access more settings).
+
+## Purpose
+
+What a card tap adds automatically.
+
+![Automate Process](../../screenshots/settings/automate.jpg) ![One process](../../screenshots/settings/automate-edit.jpg) ![Category-wise](../../screenshots/settings/category-automation.jpg) ![Date-wise](../../screenshots/settings/date-automation.jpg)
+
+## Controls, fields and permissions
+
+- **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
+- **Category-wise**: master switch, then items per customer category.
+- **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+
+## Rules and workflow
+
+- A process that is on needs an amount.
+- Category-wise adds one of each chosen item at its current price.
+- Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Outward entries only.
+
+## Last updated
+
+2026-12-02

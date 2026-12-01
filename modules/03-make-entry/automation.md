@@ -1,0 +1,35 @@
+# Automatic entries on a card tap
+
+**Module:** Make Entry. **Screen:** Automatic entries on a card tap. **Status:** Implemented.
+
+## Navigation path
+
+Set up in Settings > Automate Process; runs at Tap Your Card.
+
+## Purpose
+
+Adds the usual entry without typing.
+
+## Controls, fields and permissions
+
+- Three kinds: **Automate Process**, **Category-wise**, **Date-wise** (see Settings > Automate Process).
+- While an automatic entry is being added: an automation screen; when only offered: **Automate Entry** or **Skip Automation**.
+
+## Rules and workflow
+
+- A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+- Category-wise automation turns the single Automate Process off while it is on.
+- Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
+- A repeat tap just after an automatic entry adds nothing.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Not verified in this pass: the automation screens were not captured or re-run.
+
+## Last updated
+
+2026-12-02

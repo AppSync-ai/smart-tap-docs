@@ -1,0 +1,40 @@
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt -->
+
+# Items
+
+**Module:** Items & Plans. **Screen:** Items. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Items & Plans** > **Items**.
+
+## Purpose
+
+The list of things the business sells, with default prices.
+
+Screenshot (Items): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/items.jpg Screenshot (Item Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/item-day-time.jpg
+
+## Controls, fields and permissions
+
+- Search, add item type, edit, delete.
+- Fields: name, default amount, **Day & Time Settings**.
+- Permissions: create, edit, delete item type.
+
+## Rules and workflow
+
+- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+- Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
+- Items without limits work as before.
+- Times are India time, taken from the server.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Not verified on screen: refusal during automations, quantity increase and reward use.
+
+## Last updated
+
+2026-12-02

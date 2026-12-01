@@ -1,0 +1,1581 @@
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/index.txt -->
+
+# Smart Tap Product Knowledge Base
+
+> Smart Tap is an Android app (with its web pages) for mess, canteen and small businesses: customers hold an NFC card or register by mobile, and staff record deposits, sales, plan use, retail bills and hourly stays. This documents app version 3.5.
+
+**Platform:** Android 7.0 or newer, portrait. **Version:** 3.5 (build 52). **Last updated:** 2026-12-02.
+
+## How to read this
+
+- Each page covers one screen: navigation, purpose, controls, rules, dependencies, limits and date.
+- The Status section at the end lists what is pending, unsupported or not verified.
+- Screenshots show test data. Some personal details are hidden.
+- Behaviour comes from the source code; anything not run is marked "Not verified".
+
+## Modules and features
+
+
+### Access
+
+- [Activation and sign in](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-sign-in.txt): Connects the phone to one business and signs in an admin or staff member.
+- [Permissions, no-internet screen and error reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt): Handles what the phone must provide.
+- [Subscription, demo and app updates](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-renewal-demo.txt): Keeps the business on an active plan and the app up to date.
+
+### Home
+
+- [Home dashboard and side menu](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt): Starting point for every task.
+
+### Make Entry
+
+- [Automatic entries on a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt): Adds the usual entry without typing.
+- [Face recognition](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt): Identifies a registered customer with the phone camera instead of a card.
+- [New entry (deposit and sale)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt): Records a sale (deducts the wallet) or a deposit (adds to it).
+- [Receipt printing and Sound Box](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-receipts-sound.txt): Confirms payments with a printout and a spoken amount.
+- [Tap Your Card](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt): Identifies the customer, then opens the right next step.
+
+### Customers
+
+- [Add or edit a customer](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt): Registers a customer and their card.
+- [Customer categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt): Groups customers for filtering, offers, suggestions and automation.
+- [Users list and customer actions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt): Find customers and act on one.
+
+### History
+
+- [Customer history link](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt): Lets a customer see their own balance and transactions without the app.
+- [History Check](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt): Day by day record of entries.
+
+### Items and Plans
+
+- [Hourly categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt): Prices for time based billing such as parking or gaming.
+- [Items](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt): The list of things the business sells, with default prices.
+- [Plan use at a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt): Uses a plan, or skips to a normal entry.
+- [Plans (Plan Master)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt): Token and validity memberships.
+
+### Billing
+
+- [Hourly check-in and checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt): Times a stay and charges it at checkout.
+- [QR checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-qr-checkout.txt): Opens a running session from the code on the customer's bill page.
+- [Retail session](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt): A running item bill paid at the end.
+
+### Offers and Loyalty
+
+- [Balance offers](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt): Bonus balance for recharges in an amount range.
+- [Loyalty points](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt): Points on purchases, exchanged for reward tokens.
+
+### Reports
+
+- [Analytics](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt): Charts for the business.
+- [Export reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt): Excel exports and live summaries.
+
+### Staff
+
+- [Staff accounts and permissions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt): Separate logins with limited rights.
+
+### Settings
+
+- [Automate Process, Category-wise and Date-wise](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt): What a card tap adds automatically.
+- [Delete Data](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt): Bulk removal for the business.
+- [More Settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt): Business options. Changes save automatically.
+- [Payment modes and default payment mode](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt): The ways customers pay, and what checkout preselects.
+- [Settings home and business details](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt): Business details and entry to other settings.
+- [SMS and OTP settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt): OTP checks and customer messages.
+- [SMS Wallet](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt): Prepaid credit for SMS.
+
+### Status
+
+- [Implemented, pending and unsupported](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-12-status-status.txt): Says plainly what exists, what is not finished and what the product does not do.
+
+## History
+
+- [Changelog](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/changelog.txt)
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-sign-in.txt -->
+
+# Activation and sign in
+
+**Module:** Access. **Screen:** Activation and sign in. **Status:** Implemented.
+
+## Navigation path
+
+App start (first run): purchase code, then login.
+
+## Purpose
+
+Connects the phone to one business and signs in an admin or staff member.
+
+## Controls, fields and permissions
+
+- Purchase code screen: the business's purchase code. A link opens the demo registration page in the browser.
+- Login screen: user name and password. A mobile OTP login screen also exists.
+- Side menu: **Logout**.
+
+## Rules and workflow
+
+- The purchase code identifies the business; its name and type load after verification.
+- The login's role and permissions decide which home tiles and actions appear.
+- If the password was changed elsewhere, the app shows "Session expired, Login again".
+- Only the admin or a permitted staff member sees restricted sections.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+- Not verified in this pass: these screens were not captured, to avoid signing the test phone out.
+- There is no offline sign in.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt -->
+
+# Permissions, no-internet screen and error reports
+
+**Module:** Access. **Screen:** Permissions, no-internet screen and error reports. **Status:** Implemented.
+
+## Navigation path
+
+Shown automatically when needed.
+
+## Purpose
+
+Handles what the phone must provide.
+
+## Controls, fields and permissions
+
+- Android permissions used: internet, network state, camera, NFC, Bluetooth (printers), location, notifications, storage, USB (card readers).
+- "No internet connection" screen asks you to check the connection and try again.
+- An error report screen can be shown after an unexpected failure.
+
+## Rules and workflow
+
+- Camera: QR checkout, face registration and recognition, customer photos.
+- NFC or a USB reader: card taps.
+
+## Services and dependencies
+
+Android 7.0 (API 24) or newer.
+
+## Limitations
+
+- Not verified: the no-internet and error report screens were not captured.
+- Portrait orientation only. Light theme only; there is no dark theme.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-renewal-demo.txt -->
+
+# Subscription, demo and app updates
+
+**Module:** Access. **Screen:** Subscription, demo and app updates. **Status:** Implemented.
+
+## Navigation path
+
+Appears automatically when a demo or subscription is ending or has ended. Updates: side menu > **Update App**.
+
+## Purpose
+
+Keeps the business on an active plan and the app up to date.
+
+## Controls, fields and permissions
+
+- Renewal screen: current status, choice of validity plans, a button to subscribe, and a way back to the app.
+- Payment page opens in the browser and is processed by Razorpay (UPI, cards, net banking, wallets).
+- Demo registration web page: business name, your name, mobile number, email.
+- Update dialog: shows the current and new version.
+
+## Rules and workflow
+
+- States shown: demo ending soon, demo ended, subscription ending soon, subscription expired.
+- Renewing adds the plan's days to the current expiry if it is still in the future, otherwise to today. Data is kept.
+- A demo is created only after the payment is confirmed, one demo per mobile number.
+
+## Services and dependencies
+
+Razorpay for payments; Google Play or a direct download for updates; SMS for demo login details.
+
+## Limitations
+
+- Not verified: renewal, demo payment and the update dialog were not run or captured (they need a real payment or an expired account).
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt -->
+
+# Home dashboard and side menu
+
+**Module:** Home. **Screen:** Home dashboard and side menu. **Status:** Implemented.
+
+## Navigation path
+
+Opens after sign in.
+
+## Purpose
+
+Starting point for every task.
+
+Screenshot (Home dashboard): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/home.jpg Screenshot (Side menu): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/side-menu.jpg
+
+## Controls, fields and permissions
+
+- Counters (admin only): **Customers Today** and **Total Sale**. Attendance-type businesses show "Users Today" and no sale card.
+- Tiles: **Make Entry**, **History Check**, **Manage Users**, **Items & Plans**, **Export Reports**, **Balance, Offers & Loyalty**, **Staff Accounts**, **Settings**.
+- Side menu: **Update App**, **Logout**.
+
+## Rules and workflow
+
+- Make Entry needs the make-entry permission plus inward or outward entry.
+- Export Reports needs the export permission; Settings needs settings access; Staff Accounts needs any staff-account permission.
+- Items & Plans is shown only for mess-type businesses with item or plan permissions.
+- Balance, Offers & Loyalty is for the admin of a mess-type business only.
+- Pull down to refresh.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Counters cover today only; other periods are in Reports and Analytics.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt -->
+
+# Automatic entries on a card tap
+
+**Module:** Make Entry. **Screen:** Automatic entries on a card tap. **Status:** Implemented.
+
+## Navigation path
+
+Set up in Settings > Automate Process; runs at Tap Your Card.
+
+## Purpose
+
+Adds the usual entry without typing.
+
+## Controls, fields and permissions
+
+- Three kinds: **Automate Process**, **Category-wise**, **Date-wise** (see Settings > Automate Process).
+- While an automatic entry is being added: an automation screen; when only offered: **Automate Entry** or **Skip Automation**.
+
+## Rules and workflow
+
+- A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+- Category-wise automation turns the single Automate Process off while it is on.
+- Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
+- A repeat tap just after an automatic entry adds nothing.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Not verified in this pass: the automation screens were not captured or re-run.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt -->
+
+# Face recognition
+
+**Module:** Make Entry. **Screen:** Face recognition. **Status:** Implemented.
+
+## Navigation path
+
+Make Entry > **Face Recognition**. Registration: Manage Users > add or edit customer > **Face data**.
+
+## Purpose
+
+Identifies a registered customer with the phone camera instead of a card.
+
+Screenshot (Face recognition screen (emulator camera)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/face-recognition.jpg
+
+## Controls, fields and permissions
+
+- Camera view, front or rear camera switch, **Cancel**.
+- Settings: Face Recognition on or off, Blink Detection, Match Threshold, Real Face Confidence (More Settings).
+
+## Rules and workflow
+
+- Recognition happens on the phone. Only face measurements (numbers) are stored, never photos, and they are stored encrypted.
+- With Blink Detection on, the person blinks once to continue; off, a 3-2-1 countdown continues by itself.
+- A photo or screen is rejected ("A live face is needed").
+- A face already registered for another customer is refused.
+- Registration asks the person to look straight and turn the head slightly.
+
+## Services and dependencies
+
+Camera; on-device face models; Android 7.0 or newer.
+
+## Limitations
+
+- No fixed maximum number of registered faces was found in the app or service.
+- Not verified: recognition with a real face (the emulator camera is blank).
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt -->
+
+# New entry (deposit and sale)
+
+**Module:** Make Entry. **Screen:** New entry (deposit and sale). **Status:** Implemented.
+
+## Navigation path
+
+Tap a card > **Subscription** > balance entry. Also Manage Users > customer > **Manual Add**.
+
+## Purpose
+
+Records a sale (deducts the wallet) or a deposit (adds to it).
+
+Screenshot (New entry): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-entry.jpg
+
+## Controls, fields and permissions
+
+- **Sales (Out)** or **Deposit (In)** (needs the outward or inward permission).
+- Sales: **Manual Amount** or **Item Wise** (add items, quantity, rate; suggested items for the customer's category).
+- Optional item type, quantity, amount, remark.
+- Deposit: **Payment mode** and **Balance offer** (or No offer) when set up.
+- **Submit entry**.
+
+## Rules and workflow
+
+- The total must be more than zero.
+- With "Block Insufficient Balance" on, a sale beyond the allowed balance is refused. A minimum balance and per-customer negative limits change what is allowed.
+- With payment modes set up, a deposit must have one.
+- With balance offers available, staff must choose an offer or No offer.
+- With "OTP Verification for Outward Entries" on, the sale is saved only after the customer's OTP is verified.
+- An item outside its Day & Time Settings is refused with a "Not allowed now" message.
+- If the server does not answer in time, the app asks you to check History before retrying.
+- After success: optional sound announcement, SMS and receipt printing, as configured.
+
+## Services and dependencies
+
+Online service; SMS Wallet for SMS; Sound Box; thermal printer.
+
+## Limitations
+
+- No offline entries.
+- Not verified on screen in this pass: item day and time refusal during manual entry.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-receipts-sound.txt -->
+
+# Receipt printing and Sound Box
+
+**Module:** Make Entry. **Screen:** Receipt printing and Sound Box. **Status:** Implemented.
+
+## Navigation path
+
+After an entry or bill. Configured in Settings > More Settings.
+
+## Purpose
+
+Confirms payments with a printout and a spoken amount.
+
+## Controls, fields and permissions
+
+- Print options: business name and address, checkout QR code, separator lines, extra blank lines; Bluetooth or USB printer; printer size; auto cutter.
+- Sound Box: voice (4 choices), speed, pitch, announce business name, test announcement.
+
+## Rules and workflow
+
+- Sound Box plays a chime and says the amount after a successful entry, replacing the normal success sound. Off by default.
+- Retail and Hourly announcements have their own switches.
+
+## Services and dependencies
+
+Thermal printer (Bluetooth or USB); bundled voice recordings.
+
+## Limitations
+
+Not verified: printing and audio need hardware or listening and were not tested or captured.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt -->
+
+# Tap Your Card
+
+**Module:** Make Entry. **Screen:** Tap Your Card. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Make Entry**.
+
+## Purpose
+
+Identifies the customer, then opens the right next step.
+
+Screenshot (Tap Your Card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/tap-card.jpg Screenshot (Choice after a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/card-chooser.jpg Screenshot (Unregistered card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-card.jpg
+
+## Controls, fields and permissions
+
+- Tabs: **NFC Card**, **Face Recognition**, **Scan QR** (each shown only when enabled and permitted).
+- OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission).
+- **Last transaction** card: amount, customer, balance, loyalty points and remark of the latest entry.
+- **Back**.
+
+## Rules and workflow
+
+- Cards are read with the phone's NFC, a USB NFC reader, or a keyboard-type (HID) reader.
+- A card tapped again within the "Duplicate tap protection" seconds is ignored.
+- A blocked card cannot make entries. Cards can be blocked by hand or automatically after the set days of inactivity.
+- An unregistered card offers registration when billing sessions are on.
+- A customer with a plan is asked first whether to use the plan (see Items & Plans > Plan use at a tap).
+- When Retail or Hourly Billing is on, a chooser asks: Subscription (balance entries), Retail Session or Hourly.
+- A running session is offered as "Continue ... Session".
+
+## Services and dependencies
+
+Phone NFC or USB reader; online service.
+
+## Limitations
+
+- USB smart-card-mode readers are not supported; use a keyboard-mode reader.
+- Not verified: physical NFC and USB reading. Captures were made by typing card numbers into the emulator as a keyboard-type reader would.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt -->
+
+# Add or edit a customer
+
+**Module:** Manage Users. **Screen:** Add or edit a customer. **Status:** Implemented.
+
+## Navigation path
+
+Manage Users > add button, or customer > **Update**.
+
+## Purpose
+
+Registers a customer and their card.
+
+Screenshot (Add customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/add-customer.jpg Screenshot (Edit customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/edit-customer.jpg
+
+## Controls, fields and permissions
+
+- Photo (when Customer Image Option is on), **Name**, **Mobile**, **Gender**, **Category**.
+- **Register via NFC Card** (Assign NFC Card, then tap; or type the ID from a reader) or **Register via OTP**.
+- **SMS Notifications** for this customer.
+- **Face data** (when Face Recognition is on): add, update, remove.
+- **Negative balance** exception: unlimited or a limit in rupees (needs its permission).
+- **Submit**.
+
+## Rules and workflow
+
+- Name is required; a mobile number must be 10 digits; OTP registration needs a mobile and allows one registration per number.
+- A card belongs to one customer. A customer keeps the same card for Subscription, Retail and Hourly.
+- OTP registration is paid from the SMS Wallet and needs enough balance.
+
+## Services and dependencies
+
+NFC or reader; camera; SMS Wallet.
+
+## Limitations
+
+Not verified: physical card assignment and OTP delivery.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt -->
+
+# Customer categories
+
+**Module:** Manage Users. **Screen:** Customer categories. **Status:** Implemented.
+
+## Navigation path
+
+Manage Users > **Manage Categories**.
+
+## Purpose
+
+Groups customers for filtering, offers, suggestions and automation.
+
+Screenshot (Customer categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/categories.jpg
+
+## Controls, fields and permissions
+
+- Category list with customer and suggestion counts, **Add category**, edit and delete.
+- Default Menu Suggestions: items offered with one tap on New Entry for that category.
+
+## Rules and workflow
+
+- Category names must be unique, up to 100 characters.
+- Up to 50 suggested items per category.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+A customer has at most one category.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt -->
+
+# Users list and customer actions
+
+**Module:** Manage Users. **Screen:** Users list and customer actions. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Manage Users**.
+
+## Purpose
+
+Find customers and act on one.
+
+Screenshot (Users list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/users.jpg Screenshot (Customer actions): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/customer-actions.jpg
+
+## Controls, fields and permissions
+
+- Search, category filter, plan filter, **Manage Categories**, add button.
+- Each row: name, mobile, category, plans, last transaction, balance.
+- Tap a row: **Manual Add**, **Assign Plan**, **Send SMS**, **History**, **Update**, **Block User** (or unblock), **Delete**.
+
+## Rules and workflow
+
+- Each action follows its permission (create, edit, delete, block, unblock, assign plan).
+- Blocked customers cannot make new entries until unblocked.
+- Deleting hides the record; it is not physically erased.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+The screenshot shows test customers only.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt -->
+
+# Customer history link
+
+**Module:** History. **Screen:** Customer history link. **Status:** Implemented.
+
+## Navigation path
+
+Opened by the customer from the link in an SMS.
+
+## Purpose
+
+Lets a customer see their own balance and transactions without the app.
+
+## Controls, fields and permissions
+
+- Current balance, totals deposited and spent, filters, item search, pages.
+
+## Rules and workflow
+
+- The link is long and random, expires, and shows only that customer's data.
+
+## Services and dependencies
+
+Web browser; SMS.
+
+## Limitations
+
+Read only. Not captured: it is a web page outside the app.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt -->
+
+# History Check
+
+**Module:** History. **Screen:** History Check. **Status:** Implemented.
+
+## Navigation path
+
+Home > **History Check**. Per customer: Manage Users > customer > **History**.
+
+## Purpose
+
+Day by day record of entries.
+
+Screenshot (Sales history): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/history/history.jpg
+
+## Controls, fields and permissions
+
+- Previous and next day, date picker, entry count.
+- Filters: All, Inward, Outward, Plan (Plan appears when there are plan entries).
+- Totals: sales and deposits.
+- Per entry: customer, time, who added it, category, items, payment mode, remark, amount; update, delete and print where permitted.
+- Customer view adds export for a date range and delete all entries.
+
+## Rules and workflow
+
+- Update and delete need their permissions.
+- The admin sees every entry; a staff login sees only the entries it made.
+- The amount of an item-wise entry cannot be edited; delete it and add it again.
+- Deleting a sale takes back its unspent loyalty points.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+- Offline viewing is not supported.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt -->
+
+# Hourly categories
+
+**Module:** Items & Plans. **Screen:** Hourly categories. **Status:** Implemented.
+
+## Navigation path
+
+Items & Plans > **Hourly Categories** (needs the manage hourly categories permission).
+
+## Purpose
+
+Prices for time based billing such as parking or gaming.
+
+Screenshot (Hourly categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-categories.jpg Screenshot (Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-day-time.jpg
+
+## Controls, fields and permissions
+
+- Default grace period and rounding.
+- Per category: name, time slabs (up to N minutes costs a flat price), own grace and rounding, Smart Billing for long stays, **Day & Time Settings**, test a stay.
+- Add, edit, disable, delete.
+
+## Rules and workflow
+
+- Charge = minutes stayed, minus grace, then rounded, then priced by slab. Beyond the last slab the last price applies.
+- A stay inside the grace period is charged the first slab.
+- Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
+- Day & Time Settings limit only new check-ins. A running session can always be checked out.
+- A session keeps the prices it started with, even if the category is changed.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Prices are flat per slab; there is no per-minute rate.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt -->
+
+# Items
+
+**Module:** Items & Plans. **Screen:** Items. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Items & Plans** > **Items**.
+
+## Purpose
+
+The list of things the business sells, with default prices.
+
+Screenshot (Items): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/items.jpg Screenshot (Item Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/item-day-time.jpg
+
+## Controls, fields and permissions
+
+- Search, add item type, edit, delete.
+- Fields: name, default amount, **Day & Time Settings**.
+- Permissions: create, edit, delete item type.
+
+## Rules and workflow
+
+- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+- Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
+- Items without limits work as before.
+- Times are India time, taken from the server.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Not verified on screen: refusal during automations, quantity increase and reward use.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt -->
+
+# Plan use at a card tap
+
+**Module:** Items & Plans. **Screen:** Plan use at a card tap. **Status:** Implemented.
+
+## Navigation path
+
+Tap the card of a customer who has a plan.
+
+## Purpose
+
+Uses a plan, or skips to a normal entry.
+
+Screenshot (Plan at a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/balance-offers-sheet.jpg
+
+## Controls, fields and permissions
+
+- Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
+- Up to 3 offers are shown; **+ N more** opens all of them in a scrollable sheet.
+- **Skip Plan Entry**.
+
+## Rules and workflow
+
+- Refusals: tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+A plan is used one tap at a time.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt -->
+
+# Plans (Plan Master)
+
+**Module:** Items & Plans. **Screen:** Plans (Plan Master). **Status:** Implemented.
+
+## Navigation path
+
+Items & Plans > **Plans**.
+
+## Purpose
+
+Token and validity memberships.
+
+Screenshot (Plan list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/assign-plan.jpg
+
+## Controls, fields and permissions
+
+- **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
+- Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
+- **Day & Time Blocker**, balance offers linked to the plan.
+- Edit, delete, assign, cancel (separate permissions).
+
+## Rules and workflow
+
+- One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
+- A plan at its maximum cannot be assigned to more customers; cancelled, expired or used up memberships free a place.
+- Outside its days and times a tap is refused with a message (end minute included, India time).
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Plan price is informational only; no payment is collected on assignment.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt -->
+
+# Hourly check-in and checkout
+
+**Module:** Billing. **Screen:** Hourly check-in and checkout. **Status:** Implemented.
+
+## Navigation path
+
+Tap a card > **Hourly**; later **Continue Hourly Session**.
+
+## Purpose
+
+Times a stay and charges it at checkout.
+
+Screenshot (Choose category): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-checkout.jpg
+
+## Controls, fields and permissions
+
+- Choose a category to check in (search). Live timer and "if checked out now" amount.
+- **Checkout**: change slab (permission), pay with Wallet or a payment mode, default preselected.
+- **Cancel session** (permission). Send details by SMS.
+
+## Rules and workflow
+
+- Needs "Hourly Billing" on and at least one active category with slabs.
+- A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
+- When the wallet cannot pay and no payment mode exists, deposit first.
+
+## Services and dependencies
+
+Online service; SMS Wallet; Sound Box.
+
+## Limitations
+
+A customer can have only one running hourly session (and one retail session) at a time.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-qr-checkout.txt -->
+
+# QR checkout
+
+**Module:** Billing. **Screen:** QR checkout. **Status:** Implemented.
+
+## Navigation path
+
+Make Entry > **Scan QR** (permission: QR checkout).
+
+## Purpose
+
+Opens a running session from the code on the customer's bill page.
+
+Screenshot (QR checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/qr-checkout.jpg
+
+## Controls, fields and permissions
+
+- Camera scanner, session number box, **Open**.
+
+## Rules and workflow
+
+- Only Smart Tap checkout codes are accepted. Without camera permission, type the session number.
+
+## Services and dependencies
+
+Camera.
+
+## Limitations
+
+Not verified: scanning a real code.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt -->
+
+# Retail session
+
+**Module:** Billing. **Screen:** Retail session. **Status:** Implemented.
+
+## Navigation path
+
+Tap a card > **Retail Session**.
+
+## Purpose
+
+A running item bill paid at the end.
+
+Screenshot (Retail session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-session.jpg Screenshot (Retail checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-checkout.jpg Screenshot (Item picker): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/item-picker.jpg
+
+## Controls, fields and permissions
+
+- **Add item**, **Custom item** (name and price), quantity 1 to 999, remove.
+- Send details to the customer by SMS, **Checkout**, **Cancel session**.
+- Pay with Wallet or a payment mode. The default mode from Payment Modes is preselected and can be changed.
+- Permission: Retail sessions; manual checkout has its own permission.
+
+## Rules and workflow
+
+- Needs "Retail Billing" on in More Settings.
+- The wallet is only used when Wallet is chosen; other modes record the payment without touching the balance.
+- Cancelling discards the items and charges nothing. A completed session cannot be cancelled.
+- Pressing Pay again after a network failure never charges twice.
+- A session changed on another phone is refreshed before you continue.
+- Items outside their Day & Time Settings cannot be added.
+
+## Services and dependencies
+
+Online service; SMS Wallet; printer; Sound Box.
+
+## Limitations
+
+No partial or split payment was found. No offline billing.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt -->
+
+# Balance offers
+
+**Module:** Balance, Offers & Loyalty. **Screen:** Balance offers. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Balance, Offers & Loyalty** > **Balance & Offers**.
+
+## Purpose
+
+Bonus balance for recharges in an amount range.
+
+Screenshot (Balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/balance-offers.jpg Screenshot (Add offer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/add-offer.jpg
+
+## Controls, fields and permissions
+
+- Add, edit, delete, filter.
+- Fields: linked plan, title, minimum and maximum recharge, fixed or percentage bonus with optional cap, validity dates, all or selected categories, once per customer, active.
+- Admin only.
+
+## Rules and workflow
+
+- Active offers that reach the same customers cannot overlap in both amount range and dates.
+- Customers without a category do not get category-limited offers.
+- Offers can be switched off per payment mode.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Bonus applies to deposits only.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt -->
+
+# Loyalty points
+
+**Module:** Balance, Offers & Loyalty. **Screen:** Loyalty points. **Status:** Implemented.
+
+## Navigation path
+
+**Balance, Offers & Loyalty** > **Loyalty Points**.
+
+## Purpose
+
+Points on purchases, exchanged for reward tokens.
+
+Screenshot (Loyalty points settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/loyalty-points.jpg
+
+## Controls, fields and permissions
+
+- On or off. How points are earned: fixed, percentage or slabs, with a minimum purchase.
+- Items that earn points (item-wise) and amount-based earning.
+- Points validity and "expiring soon" days, reward tokens, redemption rules, report with Excel download.
+- Per customer: points, redeem, history, adjust with a reason (permission: redeem loyalty points).
+
+## Rules and workflow
+
+- Deposits never earn points. A sale is rewarded only once.
+- Each earning has its own expiry; points are used from the earliest expiry first.
+- Points can only become reward tokens, never cash or wallet money.
+- Deleting a sale removes its unspent points.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+No transfer of points between customers.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt -->
+
+# Analytics
+
+**Module:** Reports. **Screen:** Analytics. **Status:** Implemented.
+
+## Navigation path
+
+Export Reports > **Analytics**.
+
+## Purpose
+
+Charts for the business.
+
+Screenshot (Analytics): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/analytics.jpg
+
+## Controls, fields and permissions
+
+- Periods: 7, 30, 90 days or custom.
+- Daily trends (day, week, month; amount or count), hourly trends and peak hour, top consumed items.
+
+## Rules and workflow
+
+- Outward means sales, inward means deposits; net is deposits minus sales.
+- Entries without an item are listed as "No item chosen".
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+No export from this page.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt -->
+
+# Export reports
+
+**Module:** Reports. **Screen:** Export reports. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Export Reports** (permission: export reports).
+
+## Purpose
+
+Excel exports and live summaries.
+
+Screenshot (Reports): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/reports.jpg Screenshot (Sales report): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/sales-report.jpg
+
+## Controls, fields and permissions
+
+| Report | What it contains | Output |
+|---|---|---|
+| Sales Report | Daily and monthly sales, revenue and dues | View, Excel, PDF |
+| Transactions Report | Every entry with bill, kind and payment mode, for a date range | Excel |
+| Retail Sessions Report | Paid and cancelled bills, items sold, totals | Excel |
+| Hourly Billing Report | Check-ins, stays, categories, peak hours, running sessions | Excel |
+| Users Report | Customer list with card and balance | Excel |
+| Analytics | Daily and hourly trends, top items | View |
+
+## Rules and workflow
+
+- Revenue is outward entries; recharges collected are inward entries; dues are customers below zero now.
+- Files are saved to the phone's Download folder.
+
+## Services and dependencies
+
+A spreadsheet or PDF viewer to open files.
+
+## Limitations
+
+No scheduled or emailed reports.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt -->
+
+# Staff accounts and permissions
+
+**Module:** Staff. **Screen:** Staff accounts and permissions. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Staff Accounts**.
+
+## Purpose
+
+Separate logins with limited rights.
+
+Screenshot (Staff accounts (account details hidden)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/staff/staff-accounts.jpg
+
+## Controls, fields and permissions
+
+- List with permission count, **Add account**, edit, delete. Fields: name, username, password, permissions.
+
+| Group | Permissions |
+|---|---|
+| Manage Users | create, edit, delete, block, unblock, negative balance settings, OTP registration |
+| Staff Accounts | create, edit, delete |
+| Make Entry | make entries, inward, outward, OTP based entry |
+| History | update and delete transactions |
+| Item Types Master | create, edit, delete |
+| Settings | access, business details, more settings |
+| Plan Management | view, create, edit, delete, assign, cancel |
+| Retail & Hourly Billing | retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards |
+| Loyalty Points | redeem |
+| Export Report | export |
+
+## Rules and workflow
+
+- The admin has every permission. Changes reach a signed-in staff member on refresh.
+- Each staff member signs in with their own user name and password.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+- The active sessions dashboard permission exists but no dashboard screen was found (pending).
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt -->
+
+# Automate Process, Category-wise and Date-wise
+
+**Module:** Settings. **Screen:** Automate Process, Category-wise and Date-wise. **Status:** Implemented.
+
+## Navigation path
+
+Settings > **Automate Process** (permission: access more settings).
+
+## Purpose
+
+What a card tap adds automatically.
+
+Screenshot (Automate Process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate.jpg Screenshot (One process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate-edit.jpg Screenshot (Category-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/category-automation.jpg Screenshot (Date-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/date-automation.jpg
+
+## Controls, fields and permissions
+
+- **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
+- **Category-wise**: master switch, then items per customer category.
+- **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+
+## Rules and workflow
+
+- A process that is on needs an amount.
+- Category-wise adds one of each chosen item at its current price.
+- Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Outward entries only.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt -->
+
+# Delete Data
+
+**Module:** Settings. **Screen:** Delete Data. **Status:** Implemented.
+
+## Navigation path
+
+Settings > **Delete Data**.
+
+## Purpose
+
+Bulk removal for the business.
+
+Screenshot (Delete Data): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/delete-data.jpg
+
+## Controls, fields and permissions
+
+- Delete all history, all users, or all item types, each with its count.
+- Type DELETE to confirm. Admin only.
+
+## Rules and workflow
+
+- Records are hidden and the deletion is logged; they are not shown in the app afterwards.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+There is no restore button in the app.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt -->
+
+# More Settings
+
+**Module:** Settings. **Screen:** More Settings. **Status:** Implemented.
+
+## Navigation path
+
+Settings > **More Settings** (permission: access more settings). Searchable.
+
+## Purpose
+
+Business options. Changes save automatically.
+
+Screenshot (More Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/more-settings.jpg
+
+## Controls, fields and permissions
+
+| Setting | Effect |
+|---|---|
+| Payment Modes | Opens the payment modes page |
+| Customer Image Option | Customer photo at registration |
+| SMS Settings | Opens OTP and notification settings |
+| Face Recognition | Face data option, with Blink Detection, Match Threshold, Real Face Confidence |
+| Remark Suggestions | Suggests remarks during entry |
+| Block Insufficient Balance | Refuses entries beyond the balance; optional custom minimum balance |
+| Retail Billing, Hourly Billing | Adds session billing; off by default |
+| Announce Retail Payments, Announce Hourly Billing | Spoken confirmations |
+| Duplicate tap protection | Seconds to ignore a repeat tap, 0 to 60 |
+| Hourly categories, grace & rounding | Opens hourly categories |
+| Automatic Card Blocking | Blocks after N days without a transaction, 1 to 3650 |
+| Sound Box Audio Setup | Voice, speed, pitch, business name, test |
+| Thermal Printer | Receipt printing, printer size, auto cutter |
+| NFC Reader Machine | Reader option while making an entry |
+
+## Rules and workflow
+
+- Match Threshold and Real Face Confidence accept 0.30 to 0.95. Voice speed 0.70 to 1.30, pitch 0.80 to 1.20.
+- Automatic blocking never unblocks a card that was blocked by hand.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Settings apply to the whole business, not to one phone, except hardware choices.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt -->
+
+# Payment modes and default payment mode
+
+**Module:** Settings. **Screen:** Payment modes and default payment mode. **Status:** Implemented.
+
+## Navigation path
+
+More Settings > **Manage Payment Modes**.
+
+## Purpose
+
+The ways customers pay, and what checkout preselects.
+
+Screenshot (Payment modes): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/payment-modes.jpg
+
+## Controls, fields and permissions
+
+- **Add payment mode**, edit, delete, Balance Offers on or off per mode.
+- **Default payment mode**: Wallet, Cash or UPI. Tap the selected one again to remove it.
+
+## Rules and workflow
+
+- Renaming or deleting a mode never changes past entries.
+- Mode names must be unique. Nothing is created automatically.
+- One default for the business, preselected at Retail and Hourly checkout; staff can still choose another.
+- If the default mode is no longer available, checkout behaves as if none were set.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+- The default does not apply to the deposit screen.
+- No payment gateway: choosing a mode only records how the customer paid.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt -->
+
+# Settings home and business details
+
+**Module:** Settings. **Screen:** Settings home and business details. **Status:** Implemented.
+
+## Navigation path
+
+Home > **Settings**.
+
+## Purpose
+
+Business details and entry to other settings.
+
+Screenshot (Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/settings.jpg
+
+## Controls, fields and permissions
+
+- Business name and description, **Save changes** (permission: update business details).
+- **More Settings**, **Automate Process**, **SMS Wallet**, **Delete Data**.
+
+## Rules and workflow
+
+Each section follows its permission.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+The purchase code cannot be changed here.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt -->
+
+# SMS and OTP settings
+
+**Module:** Settings. **Screen:** SMS and OTP settings. **Status:** Implemented.
+
+## Navigation path
+
+More Settings > **Open SMS Settings**.
+
+## Purpose
+
+OTP checks and customer messages.
+
+Screenshot (SMS settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-settings.jpg
+
+## Controls, fields and permissions
+
+- OTP-based customer registration; OTP-based Make Entry; OTP verification for outward entries.
+- SMS on card tap; SMS on plan assignment. All off by default.
+
+## Rules and workflow
+
+- Every SMS is paid from the SMS Wallet. Codes expire, allow only a few wrong tries and can be used once.
+- A customer with SMS notifications off gets none even when these are on.
+
+## Services and dependencies
+
+SMS Wallet and SMS provider.
+
+## Limitations
+
+India mobile numbers (10 digits). Delivery was not tested.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt -->
+
+# SMS Wallet
+
+**Module:** Settings. **Screen:** SMS Wallet. **Status:** Implemented.
+
+## Navigation path
+
+Settings > **SMS Wallet**.
+
+## Purpose
+
+Prepaid credit for SMS.
+
+Screenshot (SMS Wallet): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-wallet.jpg
+
+## Controls, fields and permissions
+
+- Balance, **Recharge**, **View History** (added and used, paged).
+
+## Rules and workflow
+
+- The paid amount is added in full. Each SMS costs the operator charge plus a small fee shown on the recharge page.
+- A low or empty wallet shows a warning at card tap.
+
+## Services and dependencies
+
+Razorpay.
+
+## Limitations
+
+No automatic recharge. Recharge was not run.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-12-status-status.txt -->
+
+# Implemented, pending and unsupported
+
+**Module:** Product status. **Screen:** Not a screen. **Status:** Reference.
+
+## Navigation path
+
+Not applicable.
+
+## Purpose
+
+Says plainly what exists, what is not finished and what the product does not do.
+
+## Controls, fields and permissions
+
+| Status | Meaning |
+|---|---|
+| Implemented | Found in the source code of version 3.5 |
+| Not verified | In the code, but not run on the emulator for this documentation |
+| Pending | Planned or partly built, not available to users |
+| Not supported | The product does not do this |
+
+## Rules and workflow
+
+**Pending**
+
+- A dashboard of active sessions (the permission exists, no screen was found).
+- A report broken down by payment mode.
+
+**Not supported**
+
+- Offline entries, billing or history.
+- Online payment collection from customers at checkout; payment modes only record how they paid.
+- Split or partial payment of a session bill.
+- Turning loyalty points into cash or wallet money.
+- Dark theme, landscape layout, iOS app.
+- USB readers that work only in smart-card mode.
+
+**Not verified**
+
+- Physical NFC and USB readers, printers, audio, QR scanning and face matching.
+- Sign in, activation, renewal, demo payment, update dialog.
+- SMS and OTP delivery.
+
+## Services and dependencies
+
+Smart Tap online service, Razorpay (subscription and SMS recharge), an SMS provider, and the phone's camera, NFC, Bluetooth and USB.
+
+## Limitations
+
+This list covers what was checked. If something is not mentioned anywhere in these pages, treat it as unknown rather than supported.
+
+## Last updated
+
+2026-12-02
+
+---
+
+<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/changelog.txt -->
+
+# Changelog
+
+Newest first. One line for every product change, added in the same commit as the change.
+
+## 2026-12-02
+
+- Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
+- Product knowledge base created for app version 3.5.
+
+## Version 3.5
+
+- Balance offers on a plan: **+ N more** opens the full list.
+- Default payment mode (Wallet, Cash or UPI) preselected at session checkout.
+- Day and Time Settings for hourly categories.
+- Day and Time Settings for items.
