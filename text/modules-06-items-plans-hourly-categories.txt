@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-hourly-categories.txt -->
 
 # Hourly categories
 
@@ -12,7 +12,7 @@ Items & Plans > **Hourly Categories** (needs the manage hourly categories permis
 
 Prices for time based billing such as parking or gaming.
 
-Screenshot (Hourly categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-categories.jpg Screenshot (Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-day-time.jpg
+Screenshot (Hourly categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hourly-categories.jpg Screenshot (Day and Time Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hourly-day-time.jpg
 
 ## Controls, fields and permissions
 

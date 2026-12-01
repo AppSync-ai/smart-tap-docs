@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-history.txt -->
 
 # History Check
 
@@ -12,7 +12,7 @@ Home > **History Check**. Per customer: Manage Users > customer > **History**.
 
 Day by day record of entries.
 
-Screenshot (Sales history): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/history/history.jpg
+Screenshot (Sales history): https://appsync-ai.github.io/smart-tap-docs/screenshots/history/history.jpg
 
 ## Controls, fields and permissions
 

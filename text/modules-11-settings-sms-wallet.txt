@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-wallet.txt -->
 
 # SMS Wallet
 
@@ -12,7 +12,7 @@ Settings > **SMS Wallet**.
 
 Prepaid credit for SMS.
 
-Screenshot (SMS Wallet): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-wallet.jpg
+Screenshot (SMS Wallet): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/sms-wallet.jpg
 
 ## Controls, fields and permissions
 

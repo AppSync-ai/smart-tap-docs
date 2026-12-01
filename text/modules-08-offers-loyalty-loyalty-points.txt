@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-loyalty-points.txt -->
 
 # Loyalty points
 
@@ -12,7 +12,7 @@
 
 Points on purchases, exchanged for reward tokens.
 
-Screenshot (Loyalty points settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/loyalty-points.jpg
+Screenshot (Loyalty points settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/loyalty-points.jpg
 
 ## Controls, fields and permissions
 

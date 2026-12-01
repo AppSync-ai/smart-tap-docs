@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-face-recognition.txt -->
 
 # Face recognition
 
@@ -12,7 +12,7 @@ Make Entry > **Face Recognition**. Registration: Manage Users > add or edit cust
 
 Identifies a registered customer with the phone camera instead of a card.
 
-Screenshot (Face recognition screen (emulator camera)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/face-recognition.jpg
+Screenshot (Face recognition screen (emulator camera)): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/face-recognition.jpg
 
 ## Controls, fields and permissions
 

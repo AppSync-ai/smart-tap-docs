@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-payment-modes.txt -->
 
 # Payment modes and default payment mode
 
@@ -12,7 +12,7 @@ More Settings > **Manage Payment Modes**.
 
 The ways customers pay, and what checkout preselects.
 
-Screenshot (Payment modes): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/payment-modes.jpg
+Screenshot (Payment modes): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/payment-modes.jpg
 
 ## Controls, fields and permissions
 

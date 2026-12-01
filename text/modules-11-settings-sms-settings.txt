@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-settings.txt -->
 
 # SMS and OTP settings
 
@@ -12,7 +12,7 @@ More Settings > **Open SMS Settings**.
 
 OTP checks and customer messages.
 
-Screenshot (SMS settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-settings.jpg
+Screenshot (SMS settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/sms-settings.jpg
 
 ## Controls, fields and permissions
 

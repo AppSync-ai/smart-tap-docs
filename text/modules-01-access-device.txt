@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-device.txt -->
 
 # Permissions, no-internet screen and error reports
 

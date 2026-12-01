@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-settings.txt -->
 
 # Settings home and business details
 
@@ -12,7 +12,7 @@ Home > **Settings**.
 
 Business details and entry to other settings.
 
-Screenshot (Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/settings.jpg
+Screenshot (Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/settings.jpg
 
 ## Controls, fields and permissions
 

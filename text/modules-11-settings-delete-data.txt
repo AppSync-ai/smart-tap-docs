@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-delete-data.txt -->
 
 # Delete Data
 
@@ -12,7 +12,7 @@ Settings > **Delete Data**.
 
 Bulk removal for the business.
 
-Screenshot (Delete Data): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/delete-data.jpg
+Screenshot (Delete Data): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/delete-data.jpg
 
 ## Controls, fields and permissions
 

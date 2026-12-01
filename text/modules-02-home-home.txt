@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt -->
 
 # Home dashboard and side menu
 
@@ -12,7 +12,7 @@ Opens after sign in.
 
 Starting point for every task.
 
-Screenshot (Home dashboard): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/home.jpg Screenshot (Side menu): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/side-menu.jpg
+Screenshot (Home dashboard): https://appsync-ai.github.io/smart-tap-docs/screenshots/home/home.jpg Screenshot (Side menu): https://appsync-ai.github.io/smart-tap-docs/screenshots/home/side-menu.jpg
 
 ## Controls, fields and permissions
 

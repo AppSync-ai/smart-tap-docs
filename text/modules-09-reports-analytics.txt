@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-analytics.txt -->
 
 # Analytics
 
@@ -12,7 +12,7 @@ Export Reports > **Analytics**.
 
 Charts for the business.
 
-Screenshot (Analytics): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/analytics.jpg
+Screenshot (Analytics): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/analytics.jpg
 
 ## Controls, fields and permissions
 

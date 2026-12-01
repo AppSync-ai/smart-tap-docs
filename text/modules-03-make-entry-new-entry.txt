@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-new-entry.txt -->
 
 # New entry (deposit and sale)
 
@@ -12,7 +12,7 @@ Tap a card > **Subscription** > balance entry. Also Manage Users > customer > **
 
 Records a sale (deducts the wallet) or a deposit (adds to it).
 
-Screenshot (New entry): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-entry.jpg
+Screenshot (New entry): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/new-entry.jpg
 
 ## Controls, fields and permissions
 

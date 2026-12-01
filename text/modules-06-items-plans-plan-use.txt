@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plan-use.txt -->
 
 # Plan use at a card tap
 
@@ -12,7 +12,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/balance-offers-sheet.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg
 
 ## Controls, fields and permissions
 

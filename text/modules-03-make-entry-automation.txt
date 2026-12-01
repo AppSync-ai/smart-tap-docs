@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-automation.txt -->
 
 # Automatic entries on a card tap
 

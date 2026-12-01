@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/index.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/index.txt -->
 
 # Smart Tap Product Knowledge Base
 
@@ -18,74 +18,74 @@
 
 ### Access
 
-- [Activation and sign in](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-sign-in.txt): Connects the phone to one business and signs in an admin or staff member.
-- [Permissions, no-internet screen and error reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt): Handles what the phone must provide.
-- [Subscription, demo and app updates](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-renewal-demo.txt): Keeps the business on an active plan and the app up to date.
+- [Activation and sign in](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-sign-in.txt): Connects the phone to one business and signs in an admin or staff member.
+- [Permissions, no-internet screen and error reports](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-device.txt): Handles what the phone must provide.
+- [Subscription, demo and app updates](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-renewal-demo.txt): Keeps the business on an active plan and the app up to date.
 
 ### Home
 
-- [Home dashboard and side menu](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt): Starting point for every task.
+- [Home dashboard and side menu](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt): Starting point for every task.
 
 ### Make Entry
 
-- [Automatic entries on a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt): Adds the usual entry without typing.
-- [Face recognition](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt): Identifies a registered customer with the phone camera instead of a card.
-- [New entry (deposit and sale)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt): Records a sale (deducts the wallet) or a deposit (adds to it).
-- [Receipt printing and Sound Box](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-receipts-sound.txt): Confirms payments with a printout and a spoken amount.
-- [Tap Your Card](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt): Identifies the customer, then opens the right next step.
+- [Automatic entries on a card tap](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-automation.txt): Adds the usual entry without typing.
+- [Face recognition](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-face-recognition.txt): Identifies a registered customer with the phone camera instead of a card.
+- [New entry (deposit and sale)](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-new-entry.txt): Records a sale (deducts the wallet) or a deposit (adds to it).
+- [Receipt printing and Sound Box](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-receipts-sound.txt): Confirms payments with a printout and a spoken amount.
+- [Tap Your Card](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-tap-card.txt): Identifies the customer, then opens the right next step.
 
 ### Customers
 
-- [Add or edit a customer](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt): Registers a customer and their card.
-- [Customer categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt): Groups customers for filtering, offers, suggestions and automation.
-- [Users list and customer actions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt): Find customers and act on one.
+- [Add or edit a customer](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-add-edit-customer.txt): Registers a customer and their card.
+- [Customer categories](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-categories.txt): Groups customers for filtering, offers, suggestions and automation.
+- [Users list and customer actions](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-users.txt): Find customers and act on one.
 
 ### History
 
-- [Customer history link](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt): Lets a customer see their own balance and transactions without the app.
-- [History Check](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt): Day by day record of entries.
+- [Customer history link](https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-customer-link.txt): Lets a customer see their own balance and transactions without the app.
+- [History Check](https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-history.txt): Day by day record of entries.
 
 ### Items and Plans
 
-- [Hourly categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt): Prices for time based billing such as parking or gaming.
-- [Items](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt): The list of things the business sells, with default prices.
-- [Plan use at a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt): Uses a plan, or skips to a normal entry.
-- [Plans (Plan Master)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt): Token and validity memberships.
+- [Hourly categories](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-hourly-categories.txt): Prices for time based billing such as parking or gaming.
+- [Items](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-items.txt): The list of things the business sells, with default prices.
+- [Plan use at a card tap](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plan-use.txt): Uses a plan, or skips to a normal entry.
+- [Plans (Plan Master)](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plans.txt): Token and validity memberships.
 
 ### Billing
 
-- [Hourly check-in and checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt): Times a stay and charges it at checkout.
-- [QR checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-qr-checkout.txt): Opens a running session from the code on the customer's bill page.
-- [Retail session](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt): A running item bill paid at the end.
+- [Hourly check-in and checkout](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-hourly.txt): Times a stay and charges it at checkout.
+- [QR checkout](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-qr-checkout.txt): Opens a running session from the code on the customer's bill page.
+- [Retail session](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-retail.txt): A running item bill paid at the end.
 
 ### Offers and Loyalty
 
-- [Balance offers](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt): Bonus balance for recharges in an amount range.
-- [Loyalty points](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt): Points on purchases, exchanged for reward tokens.
+- [Balance offers](https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-balance-offers.txt): Bonus balance for recharges in an amount range.
+- [Loyalty points](https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-loyalty-points.txt): Points on purchases, exchanged for reward tokens.
 
 ### Reports
 
-- [Analytics](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt): Charts for the business.
-- [Export reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt): Excel exports and live summaries.
+- [Analytics](https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-analytics.txt): Charts for the business.
+- [Export reports](https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-reports.txt): Excel exports and live summaries.
 
 ### Staff
 
-- [Staff accounts and permissions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt): Separate logins with limited rights.
+- [Staff accounts and permissions](https://appsync-ai.github.io/smart-tap-docs/text/modules-10-staff-staff-accounts.txt): Separate logins with limited rights.
 
 ### Settings
 
-- [Automate Process, Category-wise and Date-wise](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt): What a card tap adds automatically.
-- [Delete Data](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt): Bulk removal for the business.
-- [More Settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt): Business options. Changes save automatically.
-- [Payment modes and default payment mode](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt): The ways customers pay, and what checkout preselects.
-- [Settings home and business details](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt): Business details and entry to other settings.
-- [SMS and OTP settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt): OTP checks and customer messages.
-- [SMS Wallet](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt): Prepaid credit for SMS.
+- [Automate Process, Category-wise and Date-wise](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-automate.txt): What a card tap adds automatically.
+- [Delete Data](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-delete-data.txt): Bulk removal for the business.
+- [More Settings](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-more-settings.txt): Business options. Changes save automatically.
+- [Payment modes and default payment mode](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-payment-modes.txt): The ways customers pay, and what checkout preselects.
+- [Settings home and business details](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-settings.txt): Business details and entry to other settings.
+- [SMS and OTP settings](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-settings.txt): OTP checks and customer messages.
+- [SMS Wallet](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-wallet.txt): Prepaid credit for SMS.
 
 ### Status
 
-- [Implemented, pending and unsupported](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-12-status-status.txt): Says plainly what exists, what is not finished and what the product does not do.
+- [Implemented, pending and unsupported](https://appsync-ai.github.io/smart-tap-docs/text/modules-12-status-status.txt): Says plainly what exists, what is not finished and what the product does not do.
 
 ## History
 
-- [Changelog](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/changelog.txt)
+- [Changelog](https://appsync-ai.github.io/smart-tap-docs/text/changelog.txt)

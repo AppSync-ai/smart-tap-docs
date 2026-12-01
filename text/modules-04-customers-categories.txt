@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-categories.txt -->
 
 # Customer categories
 
@@ -12,7 +12,7 @@ Manage Users > **Manage Categories**.
 
 Groups customers for filtering, offers, suggestions and automation.
 
-Screenshot (Customer categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/categories.jpg
+Screenshot (Customer categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/categories.jpg
 
 ## Controls, fields and permissions
 

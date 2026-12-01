@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-more-settings.txt -->
 
 # More Settings
 
@@ -12,7 +12,7 @@ Settings > **More Settings** (permission: access more settings). Searchable.
 
 Business options. Changes save automatically.
 
-Screenshot (More Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/more-settings.jpg
+Screenshot (More Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/more-settings.jpg
 
 ## Controls, fields and permissions
 

@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plans.txt -->
 
 # Plans (Plan Master)
 
@@ -12,7 +12,7 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Plan list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/assign-plan.jpg
+Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 

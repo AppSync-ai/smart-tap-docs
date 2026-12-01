@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-users.txt -->
 
 # Users list and customer actions
 
@@ -12,7 +12,7 @@ Home > **Manage Users**.
 
 Find customers and act on one.
 
-Screenshot (Users list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/users.jpg Screenshot (Customer actions): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/customer-actions.jpg
+Screenshot (Users list): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/users.jpg Screenshot (Customer actions): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/customer-actions.jpg
 
 ## Controls, fields and permissions
 

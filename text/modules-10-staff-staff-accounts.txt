@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-10-staff-staff-accounts.txt -->
 
 # Staff accounts and permissions
 
@@ -12,7 +12,7 @@ Home > **Staff Accounts**.
 
 Separate logins with limited rights.
 
-Screenshot (Staff accounts (account details hidden)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/staff/staff-accounts.jpg
+Screenshot (Staff accounts (account details hidden)): https://appsync-ai.github.io/smart-tap-docs/screenshots/staff/staff-accounts.jpg
 
 ## Controls, fields and permissions
 

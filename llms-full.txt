@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/index.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/index.txt -->
 
 # Smart Tap Product Knowledge Base
 
@@ -18,81 +18,81 @@
 
 ### Access
 
-- [Activation and sign in](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-sign-in.txt): Connects the phone to one business and signs in an admin or staff member.
-- [Permissions, no-internet screen and error reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt): Handles what the phone must provide.
-- [Subscription, demo and app updates](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-renewal-demo.txt): Keeps the business on an active plan and the app up to date.
+- [Activation and sign in](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-sign-in.txt): Connects the phone to one business and signs in an admin or staff member.
+- [Permissions, no-internet screen and error reports](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-device.txt): Handles what the phone must provide.
+- [Subscription, demo and app updates](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-renewal-demo.txt): Keeps the business on an active plan and the app up to date.
 
 ### Home
 
-- [Home dashboard and side menu](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt): Starting point for every task.
+- [Home dashboard and side menu](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt): Starting point for every task.
 
 ### Make Entry
 
-- [Automatic entries on a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt): Adds the usual entry without typing.
-- [Face recognition](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt): Identifies a registered customer with the phone camera instead of a card.
-- [New entry (deposit and sale)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt): Records a sale (deducts the wallet) or a deposit (adds to it).
-- [Receipt printing and Sound Box](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-receipts-sound.txt): Confirms payments with a printout and a spoken amount.
-- [Tap Your Card](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt): Identifies the customer, then opens the right next step.
+- [Automatic entries on a card tap](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-automation.txt): Adds the usual entry without typing.
+- [Face recognition](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-face-recognition.txt): Identifies a registered customer with the phone camera instead of a card.
+- [New entry (deposit and sale)](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-new-entry.txt): Records a sale (deducts the wallet) or a deposit (adds to it).
+- [Receipt printing and Sound Box](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-receipts-sound.txt): Confirms payments with a printout and a spoken amount.
+- [Tap Your Card](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-tap-card.txt): Identifies the customer, then opens the right next step.
 
 ### Customers
 
-- [Add or edit a customer](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt): Registers a customer and their card.
-- [Customer categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt): Groups customers for filtering, offers, suggestions and automation.
-- [Users list and customer actions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt): Find customers and act on one.
+- [Add or edit a customer](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-add-edit-customer.txt): Registers a customer and their card.
+- [Customer categories](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-categories.txt): Groups customers for filtering, offers, suggestions and automation.
+- [Users list and customer actions](https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-users.txt): Find customers and act on one.
 
 ### History
 
-- [Customer history link](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt): Lets a customer see their own balance and transactions without the app.
-- [History Check](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt): Day by day record of entries.
+- [Customer history link](https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-customer-link.txt): Lets a customer see their own balance and transactions without the app.
+- [History Check](https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-history.txt): Day by day record of entries.
 
 ### Items and Plans
 
-- [Hourly categories](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt): Prices for time based billing such as parking or gaming.
-- [Items](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt): The list of things the business sells, with default prices.
-- [Plan use at a card tap](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt): Uses a plan, or skips to a normal entry.
-- [Plans (Plan Master)](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt): Token and validity memberships.
+- [Hourly categories](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-hourly-categories.txt): Prices for time based billing such as parking or gaming.
+- [Items](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-items.txt): The list of things the business sells, with default prices.
+- [Plan use at a card tap](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plan-use.txt): Uses a plan, or skips to a normal entry.
+- [Plans (Plan Master)](https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plans.txt): Token and validity memberships.
 
 ### Billing
 
-- [Hourly check-in and checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt): Times a stay and charges it at checkout.
-- [QR checkout](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-qr-checkout.txt): Opens a running session from the code on the customer's bill page.
-- [Retail session](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt): A running item bill paid at the end.
+- [Hourly check-in and checkout](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-hourly.txt): Times a stay and charges it at checkout.
+- [QR checkout](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-qr-checkout.txt): Opens a running session from the code on the customer's bill page.
+- [Retail session](https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-retail.txt): A running item bill paid at the end.
 
 ### Offers and Loyalty
 
-- [Balance offers](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt): Bonus balance for recharges in an amount range.
-- [Loyalty points](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt): Points on purchases, exchanged for reward tokens.
+- [Balance offers](https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-balance-offers.txt): Bonus balance for recharges in an amount range.
+- [Loyalty points](https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-loyalty-points.txt): Points on purchases, exchanged for reward tokens.
 
 ### Reports
 
-- [Analytics](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt): Charts for the business.
-- [Export reports](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt): Excel exports and live summaries.
+- [Analytics](https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-analytics.txt): Charts for the business.
+- [Export reports](https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-reports.txt): Excel exports and live summaries.
 
 ### Staff
 
-- [Staff accounts and permissions](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt): Separate logins with limited rights.
+- [Staff accounts and permissions](https://appsync-ai.github.io/smart-tap-docs/text/modules-10-staff-staff-accounts.txt): Separate logins with limited rights.
 
 ### Settings
 
-- [Automate Process, Category-wise and Date-wise](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt): What a card tap adds automatically.
-- [Delete Data](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt): Bulk removal for the business.
-- [More Settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt): Business options. Changes save automatically.
-- [Payment modes and default payment mode](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt): The ways customers pay, and what checkout preselects.
-- [Settings home and business details](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt): Business details and entry to other settings.
-- [SMS and OTP settings](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt): OTP checks and customer messages.
-- [SMS Wallet](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt): Prepaid credit for SMS.
+- [Automate Process, Category-wise and Date-wise](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-automate.txt): What a card tap adds automatically.
+- [Delete Data](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-delete-data.txt): Bulk removal for the business.
+- [More Settings](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-more-settings.txt): Business options. Changes save automatically.
+- [Payment modes and default payment mode](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-payment-modes.txt): The ways customers pay, and what checkout preselects.
+- [Settings home and business details](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-settings.txt): Business details and entry to other settings.
+- [SMS and OTP settings](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-settings.txt): OTP checks and customer messages.
+- [SMS Wallet](https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-wallet.txt): Prepaid credit for SMS.
 
 ### Status
 
-- [Implemented, pending and unsupported](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-12-status-status.txt): Says plainly what exists, what is not finished and what the product does not do.
+- [Implemented, pending and unsupported](https://appsync-ai.github.io/smart-tap-docs/text/modules-12-status-status.txt): Says plainly what exists, what is not finished and what the product does not do.
 
 ## History
 
-- [Changelog](https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/changelog.txt)
+- [Changelog](https://appsync-ai.github.io/smart-tap-docs/text/changelog.txt)
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-sign-in.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-sign-in.txt -->
 
 # Activation and sign in
 
@@ -134,7 +134,7 @@ Needs an internet connection and the Smart Tap online service.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-device.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-device.txt -->
 
 # Permissions, no-internet screen and error reports
 
@@ -174,7 +174,7 @@ Android 7.0 (API 24) or newer.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-01-access-renewal-demo.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-renewal-demo.txt -->
 
 # Subscription, demo and app updates
 
@@ -215,7 +215,7 @@ Razorpay for payments; Google Play or a direct download for updates; SMS for dem
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-02-home-home.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt -->
 
 # Home dashboard and side menu
 
@@ -229,7 +229,7 @@ Opens after sign in.
 
 Starting point for every task.
 
-Screenshot (Home dashboard): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/home.jpg Screenshot (Side menu): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/home/side-menu.jpg
+Screenshot (Home dashboard): https://appsync-ai.github.io/smart-tap-docs/screenshots/home/home.jpg Screenshot (Side menu): https://appsync-ai.github.io/smart-tap-docs/screenshots/home/side-menu.jpg
 
 ## Controls, fields and permissions
 
@@ -259,7 +259,7 @@ Counters cover today only; other periods are in Reports and Analytics.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-automation.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-automation.txt -->
 
 # Automatic entries on a card tap
 
@@ -299,7 +299,7 @@ Not verified in this pass: the automation screens were not captured or re-run.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-face-recognition.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-face-recognition.txt -->
 
 # Face recognition
 
@@ -313,7 +313,7 @@ Make Entry > **Face Recognition**. Registration: Manage Users > add or edit cust
 
 Identifies a registered customer with the phone camera instead of a card.
 
-Screenshot (Face recognition screen (emulator camera)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/face-recognition.jpg
+Screenshot (Face recognition screen (emulator camera)): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/face-recognition.jpg
 
 ## Controls, fields and permissions
 
@@ -343,7 +343,7 @@ Camera; on-device face models; Android 7.0 or newer.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-new-entry.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-new-entry.txt -->
 
 # New entry (deposit and sale)
 
@@ -357,7 +357,7 @@ Tap a card > **Subscription** > balance entry. Also Manage Users > customer > **
 
 Records a sale (deducts the wallet) or a deposit (adds to it).
 
-Screenshot (New entry): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-entry.jpg
+Screenshot (New entry): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/new-entry.jpg
 
 ## Controls, fields and permissions
 
@@ -393,7 +393,7 @@ Online service; SMS Wallet for SMS; Sound Box; thermal printer.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-receipts-sound.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-receipts-sound.txt -->
 
 # Receipt printing and Sound Box
 
@@ -431,7 +431,7 @@ Not verified: printing and audio need hardware or listening and were not tested 
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-tap-card.txt -->
 
 # Tap Your Card
 
@@ -445,7 +445,7 @@ Home > **Make Entry**.
 
 Identifies the customer, then opens the right next step.
 
-Screenshot (Tap Your Card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/tap-card.jpg Screenshot (Choice after a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/card-chooser.jpg Screenshot (Unregistered card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-card.jpg
+Screenshot (Tap Your Card): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/tap-card.jpg Screenshot (Choice after a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/card-chooser.jpg Screenshot (Unregistered card): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/new-card.jpg
 
 ## Controls, fields and permissions
 
@@ -479,7 +479,7 @@ Phone NFC or USB reader; online service.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-add-edit-customer.txt -->
 
 # Add or edit a customer
 
@@ -493,7 +493,7 @@ Manage Users > add button, or customer > **Update**.
 
 Registers a customer and their card.
 
-Screenshot (Add customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/add-customer.jpg Screenshot (Edit customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/edit-customer.jpg
+Screenshot (Add customer): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/add-customer.jpg Screenshot (Edit customer): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/edit-customer.jpg
 
 ## Controls, fields and permissions
 
@@ -524,7 +524,7 @@ Not verified: physical card assignment and OTP delivery.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-categories.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-categories.txt -->
 
 # Customer categories
 
@@ -538,7 +538,7 @@ Manage Users > **Manage Categories**.
 
 Groups customers for filtering, offers, suggestions and automation.
 
-Screenshot (Customer categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/categories.jpg
+Screenshot (Customer categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/categories.jpg
 
 ## Controls, fields and permissions
 
@@ -564,7 +564,7 @@ A customer has at most one category.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-users.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-users.txt -->
 
 # Users list and customer actions
 
@@ -578,7 +578,7 @@ Home > **Manage Users**.
 
 Find customers and act on one.
 
-Screenshot (Users list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/users.jpg Screenshot (Customer actions): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/customer-actions.jpg
+Screenshot (Users list): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/users.jpg Screenshot (Customer actions): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/customer-actions.jpg
 
 ## Controls, fields and permissions
 
@@ -606,7 +606,7 @@ The screenshot shows test customers only.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-customer-link.txt -->
 
 # Customer history link
 
@@ -642,7 +642,7 @@ Read only. Not captured: it is a web page outside the app.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-history.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-history.txt -->
 
 # History Check
 
@@ -656,7 +656,7 @@ Home > **History Check**. Per customer: Manage Users > customer > **History**.
 
 Day by day record of entries.
 
-Screenshot (Sales history): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/history/history.jpg
+Screenshot (Sales history): https://appsync-ai.github.io/smart-tap-docs/screenshots/history/history.jpg
 
 ## Controls, fields and permissions
 
@@ -687,7 +687,7 @@ Needs an internet connection and the Smart Tap online service.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-hourly-categories.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-hourly-categories.txt -->
 
 # Hourly categories
 
@@ -701,7 +701,7 @@ Items & Plans > **Hourly Categories** (needs the manage hourly categories permis
 
 Prices for time based billing such as parking or gaming.
 
-Screenshot (Hourly categories): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-categories.jpg Screenshot (Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/hourly-day-time.jpg
+Screenshot (Hourly categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hourly-categories.jpg Screenshot (Day and Time Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hourly-day-time.jpg
 
 ## Controls, fields and permissions
 
@@ -731,7 +731,7 @@ Prices are flat per slab; there is no per-minute rate.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-items.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-items.txt -->
 
 # Items
 
@@ -745,7 +745,7 @@ Home > **Items & Plans** > **Items**.
 
 The list of things the business sells, with default prices.
 
-Screenshot (Items): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/items.jpg Screenshot (Item Day and Time Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/item-day-time.jpg
+Screenshot (Items): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/items.jpg Screenshot (Item Day and Time Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/item-day-time.jpg
 
 ## Controls, fields and permissions
 
@@ -774,7 +774,7 @@ Not verified on screen: refusal during automations, quantity increase and reward
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plan-use.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plan-use.txt -->
 
 # Plan use at a card tap
 
@@ -788,7 +788,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/balance-offers-sheet.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg
 
 ## Controls, fields and permissions
 
@@ -814,7 +814,7 @@ A plan is used one tap at a time.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-06-items-plans-plans.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-06-items-plans-plans.txt -->
 
 # Plans (Plan Master)
 
@@ -828,7 +828,7 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Plan list): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/items-plans/assign-plan.jpg
+Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
@@ -857,7 +857,7 @@ Plan price is informational only; no payment is collected on assignment.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-hourly.txt -->
 
 # Hourly check-in and checkout
 
@@ -871,7 +871,7 @@ Tap a card > **Hourly**; later **Continue Hourly Session**.
 
 Times a stay and charges it at checkout.
 
-Screenshot (Choose category): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-checkout.jpg
+Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
 
 ## Controls, fields and permissions
 
@@ -899,7 +899,7 @@ A customer can have only one running hourly session (and one retail session) at 
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-qr-checkout.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-qr-checkout.txt -->
 
 # QR checkout
 
@@ -913,7 +913,7 @@ Make Entry > **Scan QR** (permission: QR checkout).
 
 Opens a running session from the code on the customer's bill page.
 
-Screenshot (QR checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/qr-checkout.jpg
+Screenshot (QR checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/qr-checkout.jpg
 
 ## Controls, fields and permissions
 
@@ -937,7 +937,7 @@ Not verified: scanning a real code.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-retail.txt -->
 
 # Retail session
 
@@ -951,7 +951,7 @@ Tap a card > **Retail Session**.
 
 A running item bill paid at the end.
 
-Screenshot (Retail session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-session.jpg Screenshot (Retail checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-checkout.jpg Screenshot (Item picker): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/item-picker.jpg
+Screenshot (Retail session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/retail-session.jpg Screenshot (Retail checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/retail-checkout.jpg Screenshot (Item picker): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/item-picker.jpg
 
 ## Controls, fields and permissions
 
@@ -983,7 +983,7 @@ No partial or split payment was found. No offline billing.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-balance-offers.txt -->
 
 # Balance offers
 
@@ -997,7 +997,7 @@ Home > **Balance, Offers & Loyalty** > **Balance & Offers**.
 
 Bonus balance for recharges in an amount range.
 
-Screenshot (Balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/balance-offers.jpg Screenshot (Add offer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/add-offer.jpg
+Screenshot (Balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/balance-offers.jpg Screenshot (Add offer): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/add-offer.jpg
 
 ## Controls, fields and permissions
 
@@ -1025,7 +1025,7 @@ Bonus applies to deposits only.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-loyalty-points.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-loyalty-points.txt -->
 
 # Loyalty points
 
@@ -1039,7 +1039,7 @@ Bonus applies to deposits only.
 
 Points on purchases, exchanged for reward tokens.
 
-Screenshot (Loyalty points settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/loyalty-points.jpg
+Screenshot (Loyalty points settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/loyalty-points.jpg
 
 ## Controls, fields and permissions
 
@@ -1069,7 +1069,7 @@ No transfer of points between customers.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-analytics.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-analytics.txt -->
 
 # Analytics
 
@@ -1083,7 +1083,7 @@ Export Reports > **Analytics**.
 
 Charts for the business.
 
-Screenshot (Analytics): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/analytics.jpg
+Screenshot (Analytics): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/analytics.jpg
 
 ## Controls, fields and permissions
 
@@ -1109,7 +1109,7 @@ No export from this page.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-reports.txt -->
 
 # Export reports
 
@@ -1123,7 +1123,7 @@ Home > **Export Reports** (permission: export reports).
 
 Excel exports and live summaries.
 
-Screenshot (Reports): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/reports.jpg Screenshot (Sales report): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/sales-report.jpg
+Screenshot (Reports): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/reports.jpg Screenshot (Sales report): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/sales-report.jpg
 
 ## Controls, fields and permissions
 
@@ -1155,7 +1155,7 @@ No scheduled or emailed reports.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-10-staff-staff-accounts.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-10-staff-staff-accounts.txt -->
 
 # Staff accounts and permissions
 
@@ -1169,7 +1169,7 @@ Home > **Staff Accounts**.
 
 Separate logins with limited rights.
 
-Screenshot (Staff accounts (account details hidden)): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/staff/staff-accounts.jpg
+Screenshot (Staff accounts (account details hidden)): https://appsync-ai.github.io/smart-tap-docs/screenshots/staff/staff-accounts.jpg
 
 ## Controls, fields and permissions
 
@@ -1207,7 +1207,7 @@ Needs an internet connection and the Smart Tap online service.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-automate.txt -->
 
 # Automate Process, Category-wise and Date-wise
 
@@ -1221,7 +1221,7 @@ Settings > **Automate Process** (permission: access more settings).
 
 What a card tap adds automatically.
 
-Screenshot (Automate Process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate.jpg Screenshot (One process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate-edit.jpg Screenshot (Category-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/category-automation.jpg Screenshot (Date-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/date-automation.jpg
+Screenshot (Automate Process): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/automate.jpg Screenshot (One process): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/automate-edit.jpg Screenshot (Category-wise): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/category-automation.jpg Screenshot (Date-wise): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/date-automation.jpg
 
 ## Controls, fields and permissions
 
@@ -1249,7 +1249,7 @@ Outward entries only.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-delete-data.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-delete-data.txt -->
 
 # Delete Data
 
@@ -1263,7 +1263,7 @@ Settings > **Delete Data**.
 
 Bulk removal for the business.
 
-Screenshot (Delete Data): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/delete-data.jpg
+Screenshot (Delete Data): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/delete-data.jpg
 
 ## Controls, fields and permissions
 
@@ -1288,7 +1288,7 @@ There is no restore button in the app.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-more-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-more-settings.txt -->
 
 # More Settings
 
@@ -1302,7 +1302,7 @@ Settings > **More Settings** (permission: access more settings). Searchable.
 
 Business options. Changes save automatically.
 
-Screenshot (More Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/more-settings.jpg
+Screenshot (More Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/more-settings.jpg
 
 ## Controls, fields and permissions
 
@@ -1342,7 +1342,7 @@ Settings apply to the whole business, not to one phone, except hardware choices.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-payment-modes.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-payment-modes.txt -->
 
 # Payment modes and default payment mode
 
@@ -1356,7 +1356,7 @@ More Settings > **Manage Payment Modes**.
 
 The ways customers pay, and what checkout preselects.
 
-Screenshot (Payment modes): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/payment-modes.jpg
+Screenshot (Payment modes): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/payment-modes.jpg
 
 ## Controls, fields and permissions
 
@@ -1385,7 +1385,7 @@ Needs an internet connection and the Smart Tap online service.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-settings.txt -->
 
 # Settings home and business details
 
@@ -1399,7 +1399,7 @@ Home > **Settings**.
 
 Business details and entry to other settings.
 
-Screenshot (Settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/settings.jpg
+Screenshot (Settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/settings.jpg
 
 ## Controls, fields and permissions
 
@@ -1424,7 +1424,7 @@ The purchase code cannot be changed here.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-settings.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-settings.txt -->
 
 # SMS and OTP settings
 
@@ -1438,7 +1438,7 @@ More Settings > **Open SMS Settings**.
 
 OTP checks and customer messages.
 
-Screenshot (SMS settings): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-settings.jpg
+Screenshot (SMS settings): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/sms-settings.jpg
 
 ## Controls, fields and permissions
 
@@ -1464,7 +1464,7 @@ India mobile numbers (10 digits). Delivery was not tested.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-sms-wallet.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-sms-wallet.txt -->
 
 # SMS Wallet
 
@@ -1478,7 +1478,7 @@ Settings > **SMS Wallet**.
 
 Prepaid credit for SMS.
 
-Screenshot (SMS Wallet): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/sms-wallet.jpg
+Screenshot (SMS Wallet): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/sms-wallet.jpg
 
 ## Controls, fields and permissions
 
@@ -1503,7 +1503,7 @@ No automatic recharge. Recharge was not run.
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-12-status-status.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-12-status-status.txt -->
 
 # Implemented, pending and unsupported
 
@@ -1562,7 +1562,7 @@ This list covers what was checked. If something is not mentioned anywhere in the
 
 ---
 
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/changelog.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/changelog.txt -->
 
 # Changelog
 

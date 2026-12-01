@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-03-make-entry-tap-card.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-tap-card.txt -->
 
 # Tap Your Card
 
@@ -12,7 +12,7 @@ Home > **Make Entry**.
 
 Identifies the customer, then opens the right next step.
 
-Screenshot (Tap Your Card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/tap-card.jpg Screenshot (Choice after a tap): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/card-chooser.jpg Screenshot (Unregistered card): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/make-entry/new-card.jpg
+Screenshot (Tap Your Card): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/tap-card.jpg Screenshot (Choice after a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/card-chooser.jpg Screenshot (Unregistered card): https://appsync-ai.github.io/smart-tap-docs/screenshots/make-entry/new-card.jpg
 
 ## Controls, fields and permissions
 

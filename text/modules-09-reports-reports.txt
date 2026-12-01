@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-09-reports-reports.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-09-reports-reports.txt -->
 
 # Export reports
 
@@ -12,7 +12,7 @@ Home > **Export Reports** (permission: export reports).
 
 Excel exports and live summaries.
 
-Screenshot (Reports): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/reports.jpg Screenshot (Sales report): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/reports/sales-report.jpg
+Screenshot (Reports): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/reports.jpg Screenshot (Sales report): https://appsync-ai.github.io/smart-tap-docs/screenshots/reports/sales-report.jpg
 
 ## Controls, fields and permissions
 

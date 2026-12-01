@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-08-offers-loyalty-balance-offers.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-08-offers-loyalty-balance-offers.txt -->
 
 # Balance offers
 
@@ -12,7 +12,7 @@ Home > **Balance, Offers & Loyalty** > **Balance & Offers**.
 
 Bonus balance for recharges in an amount range.
 
-Screenshot (Balance offers): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/balance-offers.jpg Screenshot (Add offer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/offers-loyalty/add-offer.jpg
+Screenshot (Balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/balance-offers.jpg Screenshot (Add offer): https://appsync-ai.github.io/smart-tap-docs/screenshots/offers-loyalty/add-offer.jpg
 
 ## Controls, fields and permissions
 

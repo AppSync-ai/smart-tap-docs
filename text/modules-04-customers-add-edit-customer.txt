@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-04-customers-add-edit-customer.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-04-customers-add-edit-customer.txt -->
 
 # Add or edit a customer
 
@@ -12,7 +12,7 @@ Manage Users > add button, or customer > **Update**.
 
 Registers a customer and their card.
 
-Screenshot (Add customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/add-customer.jpg Screenshot (Edit customer): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/customers/edit-customer.jpg
+Screenshot (Add customer): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/add-customer.jpg Screenshot (Edit customer): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/edit-customer.jpg
 
 ## Controls, fields and permissions
 

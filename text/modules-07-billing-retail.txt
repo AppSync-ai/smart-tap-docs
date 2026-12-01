@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-retail.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-retail.txt -->
 
 # Retail session
 
@@ -12,7 +12,7 @@ Tap a card > **Retail Session**.
 
 A running item bill paid at the end.
 
-Screenshot (Retail session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-session.jpg Screenshot (Retail checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/retail-checkout.jpg Screenshot (Item picker): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/item-picker.jpg
+Screenshot (Retail session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/retail-session.jpg Screenshot (Retail checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/retail-checkout.jpg Screenshot (Item picker): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/item-picker.jpg
 
 ## Controls, fields and permissions
 

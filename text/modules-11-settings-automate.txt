@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-11-settings-automate.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-11-settings-automate.txt -->
 
 # Automate Process, Category-wise and Date-wise
 
@@ -12,7 +12,7 @@ Settings > **Automate Process** (permission: access more settings).
 
 What a card tap adds automatically.
 
-Screenshot (Automate Process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate.jpg Screenshot (One process): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/automate-edit.jpg Screenshot (Category-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/category-automation.jpg Screenshot (Date-wise): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/settings/date-automation.jpg
+Screenshot (Automate Process): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/automate.jpg Screenshot (One process): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/automate-edit.jpg Screenshot (Category-wise): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/category-automation.jpg Screenshot (Date-wise): https://appsync-ai.github.io/smart-tap-docs/screenshots/settings/date-automation.jpg
 
 ## Controls, fields and permissions
 

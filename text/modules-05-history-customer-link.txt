@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-05-history-customer-link.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-05-history-customer-link.txt -->
 
 # Customer history link
 

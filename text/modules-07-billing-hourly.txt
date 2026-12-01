@@ -1,4 +1,4 @@
-<!-- https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/text/modules-07-billing-hourly.txt -->
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-07-billing-hourly.txt -->
 
 # Hourly check-in and checkout
 
@@ -12,7 +12,7 @@ Tap a card > **Hourly**; later **Continue Hourly Session**.
 
 Times a stay and charges it at checkout.
 
-Screenshot (Choose category): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://raw.githubusercontent.com/AppSync-ai/smart-tap-docs/main/screenshots/billing/hourly-checkout.jpg
+Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
 
 ## Controls, fields and permissions
 
