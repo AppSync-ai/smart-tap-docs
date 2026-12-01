@@ -1,0 +1,1309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Tap - Product Knowledge Base</title>
+<meta name="description" content="What the Smart Tap app does: every module, screen and workflow. Plain-text version: llms-full.txt">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<style>
+:root{--bg:#f6f8fc;--card:#fff;--ink:#1f2a44;--mut:#667089;--line:#e3e8f2;--brand:#3f6fc4;--soft:#e9f0fb}
+@media (prefers-color-scheme:dark){:root{--bg:#10141d;--card:#181e2b;--ink:#e6eaf3;--mut:#9aa3ba;--line:#2a3346;--brand:#8db1f2;--soft:#222c42}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}header{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:10px;align-items:center}
+header b{white-space:nowrap}#q{flex:1;min-width:0;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:inherit}
+#menu{display:none;font:inherit;border:1px solid var(--line);background:var(--soft);color:inherit;border-radius:10px;padding:8px 12px}
+.wrap{display:flex;max-width:1200px;margin:0 auto}nav{width:270px;flex:none;position:sticky;top:57px;height:calc(100vh - 57px);overflow:auto;padding:14px}
+nav a{display:block;text-decoration:none;color:inherit;padding:4px 10px;border-radius:8px}nav a:hover{background:var(--soft)}
+.grp{font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;margin:14px 10px 4px}
+main{flex:1;min-width:0;padding:16px}section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:16px;scroll-margin-top:66px;overflow-wrap:anywhere}
+h2{margin:0 0 8px;font-size:22px}h3{font-size:16px;margin:18px 0 6px}blockquote{margin:0;color:var(--mut)}
+code{background:var(--soft);border-radius:5px;padding:1px 5px}.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}
+.shots{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0}.shot img{width:220px;max-width:100%;border:1px solid var(--line);border-radius:12px;display:block}
+.hide{display:none!important}#none{color:var(--mut);text-align:center}
+footer{color:var(--mut);font-size:13px;padding:0 16px 24px;text-align:center}
+@media (max-width:760px){#menu{display:block}header b{display:none}nav{display:none;position:fixed;left:0;right:0;width:auto;background:var(--card);z-index:1;border-bottom:1px solid var(--line);max-height:70vh;height:auto}
+nav.open{display:block}main{padding:10px}.shot img{width:150px}}
+</style>
+</head>
+<body>
+<header><button id="menu" type="button">Menu</button><b>Smart Tap Docs</b><input id="q" type="search" placeholder="Search features, screens, settings" aria-label="Search"></header>
+<div class="wrap">
+<nav id="nav">
+<a href="#index" data-page="index">Smart Tap Product Knowledge Base</a>
+<div class="grp">Access</div>
+<a href="#modules-01-access-sign-in" data-page="modules-01-access-sign-in">Activation and sign in</a>
+<a href="#modules-01-access-device" data-page="modules-01-access-device">Permissions, no-internet screen and error reports</a>
+<a href="#modules-01-access-renewal-demo" data-page="modules-01-access-renewal-demo">Subscription, demo and app updates</a>
+<div class="grp">Home</div>
+<a href="#modules-02-home-home" data-page="modules-02-home-home">Home dashboard and side menu</a>
+<div class="grp">Make Entry</div>
+<a href="#modules-03-make-entry-automation" data-page="modules-03-make-entry-automation">Automatic entries on a card tap</a>
+<a href="#modules-03-make-entry-face-recognition" data-page="modules-03-make-entry-face-recognition">Face recognition</a>
+<a href="#modules-03-make-entry-new-entry" data-page="modules-03-make-entry-new-entry">New entry (deposit and sale)</a>
+<a href="#modules-03-make-entry-receipts-sound" data-page="modules-03-make-entry-receipts-sound">Receipt printing and Sound Box</a>
+<a href="#modules-03-make-entry-tap-card" data-page="modules-03-make-entry-tap-card">Tap Your Card</a>
+<div class="grp">Customers</div>
+<a href="#modules-04-customers-add-edit-customer" data-page="modules-04-customers-add-edit-customer">Add or edit a customer</a>
+<a href="#modules-04-customers-categories" data-page="modules-04-customers-categories">Customer categories</a>
+<a href="#modules-04-customers-users" data-page="modules-04-customers-users">Users list and customer actions</a>
+<div class="grp">History</div>
+<a href="#modules-05-history-customer-link" data-page="modules-05-history-customer-link">Customer history link</a>
+<a href="#modules-05-history-history" data-page="modules-05-history-history">History Check</a>
+<div class="grp">Items Plans</div>
+<a href="#modules-06-items-plans-hourly-categories" data-page="modules-06-items-plans-hourly-categories">Hourly categories</a>
+<a href="#modules-06-items-plans-items" data-page="modules-06-items-plans-items">Items</a>
+<a href="#modules-06-items-plans-plan-use" data-page="modules-06-items-plans-plan-use">Plan use at a card tap</a>
+<a href="#modules-06-items-plans-plans" data-page="modules-06-items-plans-plans">Plans (Plan Master)</a>
+<div class="grp">Billing</div>
+<a href="#modules-07-billing-hourly" data-page="modules-07-billing-hourly">Hourly check-in and checkout</a>
+<a href="#modules-07-billing-qr-checkout" data-page="modules-07-billing-qr-checkout">QR checkout</a>
+<a href="#modules-07-billing-retail" data-page="modules-07-billing-retail">Retail session</a>
+<div class="grp">Offers Loyalty</div>
+<a href="#modules-08-offers-loyalty-balance-offers" data-page="modules-08-offers-loyalty-balance-offers">Balance offers</a>
+<a href="#modules-08-offers-loyalty-loyalty-points" data-page="modules-08-offers-loyalty-loyalty-points">Loyalty points</a>
+<div class="grp">Reports</div>
+<a href="#modules-09-reports-analytics" data-page="modules-09-reports-analytics">Analytics</a>
+<a href="#modules-09-reports-reports" data-page="modules-09-reports-reports">Export reports</a>
+<div class="grp">Staff</div>
+<a href="#modules-10-staff-staff-accounts" data-page="modules-10-staff-staff-accounts">Staff accounts and permissions</a>
+<div class="grp">Settings</div>
+<a href="#modules-11-settings-automate" data-page="modules-11-settings-automate">Automate Process, Category-wise and Date-wise</a>
+<a href="#modules-11-settings-delete-data" data-page="modules-11-settings-delete-data">Delete Data</a>
+<a href="#modules-11-settings-more-settings" data-page="modules-11-settings-more-settings">More Settings</a>
+<a href="#modules-11-settings-payment-modes" data-page="modules-11-settings-payment-modes">Payment modes and default payment mode</a>
+<a href="#modules-11-settings-settings" data-page="modules-11-settings-settings">Settings home and business details</a>
+<a href="#modules-11-settings-sms-settings" data-page="modules-11-settings-sms-settings">SMS and OTP settings</a>
+<a href="#modules-11-settings-sms-wallet" data-page="modules-11-settings-sms-wallet">SMS Wallet</a>
+<div class="grp">Status</div>
+<a href="#modules-12-status-status" data-page="modules-12-status-status">Implemented, pending and unsupported</a>
+<a href="#changelog" data-page="changelog">Changelog</a>
+</nav>
+<main>
+<section id="index">
+<h2>Smart Tap Product Knowledge Base</h2>
+<p>&gt; Smart Tap is an Android app (with its web pages) for mess, canteen and small businesses: customers hold an NFC card or register by mobile, and staff record deposits, sales, plan use, retail bills and hourly stays. This documents app version 3.5.</p>
+<p><strong>Platform:</strong> Android 7.0 or newer, portrait. <strong>Version:</strong> 3.5 (build 52). <strong>Last updated:</strong> 2026-12-02.</p>
+<h3>How to read this</h3>
+<ul>
+<li>Each page covers one screen: navigation, purpose, controls, rules, dependencies, limits and date.
+</li>
+<li>The Status section at the end lists what is pending, unsupported or not verified.
+</li>
+<li>Screenshots show test data. Some personal details are hidden.
+</li>
+<li>Behaviour comes from the source code; anything not run is marked "Not verified".
+</li></ul>
+<h3>Modules and features</h3>
+<h4>Access</h4>
+<ul>
+<li><a href="#modules-01-access-sign-in">Activation and sign in</a>: Connects the phone to one business and signs in an admin or staff member.
+</li>
+<li><a href="#modules-01-access-device">Permissions, no-internet screen and error reports</a>: Handles what the phone must provide.
+</li>
+<li><a href="#modules-01-access-renewal-demo">Subscription, demo and app updates</a>: Keeps the business on an active plan and the app up to date.
+</li></ul>
+<h4>Home</h4>
+<ul>
+<li><a href="#modules-02-home-home">Home dashboard and side menu</a>: Starting point for every task.
+</li></ul>
+<h4>Make Entry</h4>
+<ul>
+<li><a href="#modules-03-make-entry-automation">Automatic entries on a card tap</a>: Adds the usual entry without typing.
+</li>
+<li><a href="#modules-03-make-entry-face-recognition">Face recognition</a>: Identifies a registered customer with the phone camera instead of a card.
+</li>
+<li><a href="#modules-03-make-entry-new-entry">New entry (deposit and sale)</a>: Records a sale (deducts the wallet) or a deposit (adds to it).
+</li>
+<li><a href="#modules-03-make-entry-receipts-sound">Receipt printing and Sound Box</a>: Confirms payments with a printout and a spoken amount.
+</li>
+<li><a href="#modules-03-make-entry-tap-card">Tap Your Card</a>: Identifies the customer, then opens the right next step.
+</li></ul>
+<h4>Customers</h4>
+<ul>
+<li><a href="#modules-04-customers-add-edit-customer">Add or edit a customer</a>: Registers a customer and their card.
+</li>
+<li><a href="#modules-04-customers-categories">Customer categories</a>: Groups customers for filtering, offers, suggestions and automation.
+</li>
+<li><a href="#modules-04-customers-users">Users list and customer actions</a>: Find customers and act on one.
+</li></ul>
+<h4>History</h4>
+<ul>
+<li><a href="#modules-05-history-customer-link">Customer history link</a>: Lets a customer see their own balance and transactions without the app.
+</li>
+<li><a href="#modules-05-history-history">History Check</a>: Day by day record of entries.
+</li></ul>
+<h4>Items and Plans</h4>
+<ul>
+<li><a href="#modules-06-items-plans-hourly-categories">Hourly categories</a>: Prices for time based billing such as parking or gaming.
+</li>
+<li><a href="#modules-06-items-plans-items">Items</a>: The list of things the business sells, with default prices.
+</li>
+<li><a href="#modules-06-items-plans-plan-use">Plan use at a card tap</a>: Uses a plan, or skips to a normal entry.
+</li>
+<li><a href="#modules-06-items-plans-plans">Plans (Plan Master)</a>: Token and validity memberships.
+</li></ul>
+<h4>Billing</h4>
+<ul>
+<li><a href="#modules-07-billing-hourly">Hourly check-in and checkout</a>: Times a stay and charges it at checkout.
+</li>
+<li><a href="#modules-07-billing-qr-checkout">QR checkout</a>: Opens a running session from the code on the customer's bill page.
+</li>
+<li><a href="#modules-07-billing-retail">Retail session</a>: A running item bill paid at the end.
+</li></ul>
+<h4>Offers and Loyalty</h4>
+<ul>
+<li><a href="#modules-08-offers-loyalty-balance-offers">Balance offers</a>: Bonus balance for recharges in an amount range.
+</li>
+<li><a href="#modules-08-offers-loyalty-loyalty-points">Loyalty points</a>: Points on purchases, exchanged for reward tokens.
+</li></ul>
+<h4>Reports</h4>
+<ul>
+<li><a href="#modules-09-reports-analytics">Analytics</a>: Charts for the business.
+</li>
+<li><a href="#modules-09-reports-reports">Export reports</a>: Excel exports and live summaries.
+</li></ul>
+<h4>Staff</h4>
+<ul>
+<li><a href="#modules-10-staff-staff-accounts">Staff accounts and permissions</a>: Separate logins with limited rights.
+</li></ul>
+<h4>Settings</h4>
+<ul>
+<li><a href="#modules-11-settings-automate">Automate Process, Category-wise and Date-wise</a>: What a card tap adds automatically.
+</li>
+<li><a href="#modules-11-settings-delete-data">Delete Data</a>: Bulk removal for the business.
+</li>
+<li><a href="#modules-11-settings-more-settings">More Settings</a>: Business options. Changes save automatically.
+</li>
+<li><a href="#modules-11-settings-payment-modes">Payment modes and default payment mode</a>: The ways customers pay, and what checkout preselects.
+</li>
+<li><a href="#modules-11-settings-settings">Settings home and business details</a>: Business details and entry to other settings.
+</li>
+<li><a href="#modules-11-settings-sms-settings">SMS and OTP settings</a>: OTP checks and customer messages.
+</li>
+<li><a href="#modules-11-settings-sms-wallet">SMS Wallet</a>: Prepaid credit for SMS.
+</li></ul>
+<h4>Status</h4>
+<ul>
+<li><a href="#modules-12-status-status">Implemented, pending and unsupported</a>: Says plainly what exists, what is not finished and what the product does not do.
+</li></ul>
+<h3>History</h3>
+<ul>
+<li><a href="#changelog">Changelog</a>
+</li></ul>
+</section>
+<section id="modules-01-access-sign-in">
+<h2>Activation and sign in</h2>
+<p><strong>Module:</strong> Access. <strong>Screen:</strong> Activation and sign in. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>App start (first run): purchase code, then login.</p>
+<h3>Purpose</h3>
+<p>Connects the phone to one business and signs in an admin or staff member.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Purchase code screen: the business's purchase code. A link opens the demo registration page in the browser.
+</li>
+<li>Login screen: user name and password. A mobile OTP login screen also exists.
+</li>
+<li>Side menu: <strong>Logout</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>The purchase code identifies the business; its name and type load after verification.
+</li>
+<li>The login's role and permissions decide which home tiles and actions appear.
+</li>
+<li>If the password was changed elsewhere, the app shows "Session expired, Login again".
+</li>
+<li>Only the admin or a permitted staff member sees restricted sections.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>Not verified in this pass: these screens were not captured, to avoid signing the test phone out.
+</li>
+<li>There is no offline sign in.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-01-access-device">
+<h2>Permissions, no-internet screen and error reports</h2>
+<p><strong>Module:</strong> Access. <strong>Screen:</strong> Permissions, no-internet screen and error reports. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Shown automatically when needed.</p>
+<h3>Purpose</h3>
+<p>Handles what the phone must provide.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Android permissions used: internet, network state, camera, NFC, Bluetooth (printers), location, notifications, storage, USB (card readers).
+</li>
+<li>"No internet connection" screen asks you to check the connection and try again.
+</li>
+<li>An error report screen can be shown after an unexpected failure.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Camera: QR checkout, face registration and recognition, customer photos.
+</li>
+<li>NFC or a USB reader: card taps.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Android 7.0 (API 24) or newer.</p>
+<h3>Limitations</h3>
+<ul>
+<li>Not verified: the no-internet and error report screens were not captured.
+</li>
+<li>Portrait orientation only. Light theme only; there is no dark theme.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-01-access-renewal-demo">
+<h2>Subscription, demo and app updates</h2>
+<p><strong>Module:</strong> Access. <strong>Screen:</strong> Subscription, demo and app updates. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Appears automatically when a demo or subscription is ending or has ended. Updates: side menu &gt; <strong>Update App</strong>.</p>
+<h3>Purpose</h3>
+<p>Keeps the business on an active plan and the app up to date.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Renewal screen: current status, choice of validity plans, a button to subscribe, and a way back to the app.
+</li>
+<li>Payment page opens in the browser and is processed by Razorpay (UPI, cards, net banking, wallets).
+</li>
+<li>Demo registration web page: business name, your name, mobile number, email.
+</li>
+<li>Update dialog: shows the current and new version.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>States shown: demo ending soon, demo ended, subscription ending soon, subscription expired.
+</li>
+<li>Renewing adds the plan's days to the current expiry if it is still in the future, otherwise to today. Data is kept.
+</li>
+<li>A demo is created only after the payment is confirmed, one demo per mobile number.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Razorpay for payments; Google Play or a direct download for updates; SMS for demo login details.</p>
+<h3>Limitations</h3>
+<ul>
+<li>Not verified: renewal, demo payment and the update dialog were not run or captured (they need a real payment or an expired account).
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-02-home-home">
+<h2>Home dashboard and side menu</h2>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Home dashboard and side menu. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Opens after sign in.</p>
+<h3>Purpose</h3>
+<p>Starting point for every task.</p>
+<div class="shots"><a class="shot" href="screenshots/home/home.jpg" target="_blank"><img loading="lazy" src="screenshots/home/home.jpg" alt="Home dashboard"></a> <a class="shot" href="screenshots/home/side-menu.jpg" target="_blank"><img loading="lazy" src="screenshots/home/side-menu.jpg" alt="Side menu"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Counters (admin only): <strong>Customers Today</strong> and <strong>Total Sale</strong>. Attendance-type businesses show "Users Today" and no sale card.
+</li>
+<li>Tiles: <strong>Make Entry</strong>, <strong>History Check</strong>, <strong>Manage Users</strong>, <strong>Items &amp; Plans</strong>, <strong>Export Reports</strong>, <strong>Balance, Offers &amp; Loyalty</strong>, <strong>Staff Accounts</strong>, <strong>Settings</strong>.
+</li>
+<li>Side menu: <strong>Update App</strong>, <strong>Logout</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Make Entry needs the make-entry permission plus inward or outward entry.
+</li>
+<li>Export Reports needs the export permission; Settings needs settings access; Staff Accounts needs any staff-account permission.
+</li>
+<li>Items &amp; Plans is shown only for mess-type businesses with item or plan permissions.
+</li>
+<li>Balance, Offers &amp; Loyalty is for the admin of a mess-type business only.
+</li>
+<li>Pull down to refresh.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Counters cover today only; other periods are in Reports and Analytics.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-03-make-entry-automation">
+<h2>Automatic entries on a card tap</h2>
+<p><strong>Module:</strong> Make Entry. <strong>Screen:</strong> Automatic entries on a card tap. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Set up in Settings &gt; Automate Process; runs at Tap Your Card.</p>
+<h3>Purpose</h3>
+<p>Adds the usual entry without typing.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Three kinds: <strong>Automate Process</strong>, <strong>Category-wise</strong>, <strong>Date-wise</strong> (see Settings &gt; Automate Process).
+</li>
+<li>While an automatic entry is being added: an automation screen; when only offered: <strong>Automate Entry</strong> or <strong>Skip Automation</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+</li>
+<li>Category-wise automation turns the single Automate Process off while it is on.
+</li>
+<li>Balance rules and item Day &amp; Time Settings still apply; a refusal shows an automation error and nothing is added.
+</li>
+<li>A repeat tap just after an automatic entry adds nothing.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Not verified in this pass: the automation screens were not captured or re-run.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-03-make-entry-face-recognition">
+<h2>Face recognition</h2>
+<p><strong>Module:</strong> Make Entry. <strong>Screen:</strong> Face recognition. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Make Entry &gt; <strong>Face Recognition</strong>. Registration: Manage Users &gt; add or edit customer &gt; <strong>Face data</strong>.</p>
+<h3>Purpose</h3>
+<p>Identifies a registered customer with the phone camera instead of a card.</p>
+<div class="shots"><a class="shot" href="screenshots/make-entry/face-recognition.jpg" target="_blank"><img loading="lazy" src="screenshots/make-entry/face-recognition.jpg" alt="Face recognition screen (emulator camera)"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Camera view, front or rear camera switch, <strong>Cancel</strong>.
+</li>
+<li>Settings: Face Recognition on or off, Blink Detection, Match Threshold, Real Face Confidence (More Settings).
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Recognition happens on the phone. Only face measurements (numbers) are stored, never photos, and they are stored encrypted.
+</li>
+<li>With Blink Detection on, the person blinks once to continue; off, a 3-2-1 countdown continues by itself.
+</li>
+<li>A photo or screen is rejected ("A live face is needed").
+</li>
+<li>A face already registered for another customer is refused.
+</li>
+<li>Registration asks the person to look straight and turn the head slightly.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Camera; on-device face models; Android 7.0 or newer.</p>
+<h3>Limitations</h3>
+<ul>
+<li>No fixed maximum number of registered faces was found in the app or service.
+</li>
+<li>Not verified: recognition with a real face (the emulator camera is blank).
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-03-make-entry-new-entry">
+<h2>New entry (deposit and sale)</h2>
+<p><strong>Module:</strong> Make Entry. <strong>Screen:</strong> New entry (deposit and sale). <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Tap a card &gt; <strong>Subscription</strong> &gt; balance entry. Also Manage Users &gt; customer &gt; <strong>Manual Add</strong>.</p>
+<h3>Purpose</h3>
+<p>Records a sale (deducts the wallet) or a deposit (adds to it).</p>
+<div class="shots"><a class="shot" href="screenshots/make-entry/new-entry.jpg" target="_blank"><img loading="lazy" src="screenshots/make-entry/new-entry.jpg" alt="New entry"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li><strong>Sales (Out)</strong> or <strong>Deposit (In)</strong> (needs the outward or inward permission).
+</li>
+<li>Sales: <strong>Manual Amount</strong> or <strong>Item Wise</strong> (add items, quantity, rate; suggested items for the customer's category).
+</li>
+<li>Optional item type, quantity, amount, remark.
+</li>
+<li>Deposit: <strong>Payment mode</strong> and <strong>Balance offer</strong> (or No offer) when set up.
+</li>
+<li><strong>Submit entry</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>The total must be more than zero.
+</li>
+<li>With "Block Insufficient Balance" on, a sale beyond the allowed balance is refused. A minimum balance and per-customer negative limits change what is allowed.
+</li>
+<li>With payment modes set up, a deposit must have one.
+</li>
+<li>With balance offers available, staff must choose an offer or No offer.
+</li>
+<li>With "OTP Verification for Outward Entries" on, the sale is saved only after the customer's OTP is verified.
+</li>
+<li>An item outside its Day &amp; Time Settings is refused with a "Not allowed now" message.
+</li>
+<li>If the server does not answer in time, the app asks you to check History before retrying.
+</li>
+<li>After success: optional sound announcement, SMS and receipt printing, as configured.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Online service; SMS Wallet for SMS; Sound Box; thermal printer.</p>
+<h3>Limitations</h3>
+<ul>
+<li>No offline entries.
+</li>
+<li>Not verified on screen in this pass: item day and time refusal during manual entry.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-03-make-entry-receipts-sound">
+<h2>Receipt printing and Sound Box</h2>
+<p><strong>Module:</strong> Make Entry. <strong>Screen:</strong> Receipt printing and Sound Box. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>After an entry or bill. Configured in Settings &gt; More Settings.</p>
+<h3>Purpose</h3>
+<p>Confirms payments with a printout and a spoken amount.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Print options: business name and address, checkout QR code, separator lines, extra blank lines; Bluetooth or USB printer; printer size; auto cutter.
+</li>
+<li>Sound Box: voice (4 choices), speed, pitch, announce business name, test announcement.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Sound Box plays a chime and says the amount after a successful entry, replacing the normal success sound. Off by default.
+</li>
+<li>Retail and Hourly announcements have their own switches.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Thermal printer (Bluetooth or USB); bundled voice recordings.</p>
+<h3>Limitations</h3>
+<p>Not verified: printing and audio need hardware or listening and were not tested or captured.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-03-make-entry-tap-card">
+<h2>Tap Your Card</h2>
+<p><strong>Module:</strong> Make Entry. <strong>Screen:</strong> Tap Your Card. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Make Entry</strong>.</p>
+<h3>Purpose</h3>
+<p>Identifies the customer, then opens the right next step.</p>
+<div class="shots"><a class="shot" href="screenshots/make-entry/tap-card.jpg" target="_blank"><img loading="lazy" src="screenshots/make-entry/tap-card.jpg" alt="Tap Your Card"></a> <a class="shot" href="screenshots/make-entry/card-chooser.jpg" target="_blank"><img loading="lazy" src="screenshots/make-entry/card-chooser.jpg" alt="Choice after a tap"></a> <a class="shot" href="screenshots/make-entry/new-card.jpg" target="_blank"><img loading="lazy" src="screenshots/make-entry/new-card.jpg" alt="Unregistered card"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Tabs: <strong>NFC Card</strong>, <strong>Face Recognition</strong>, <strong>Scan QR</strong> (each shown only when enabled and permitted).
+</li>
+<li>OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission).
+</li>
+<li><strong>Last transaction</strong> card: amount, customer, balance, loyalty points and remark of the latest entry.
+</li>
+<li><strong>Back</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Cards are read with the phone's NFC, a USB NFC reader, or a keyboard-type (HID) reader.
+</li>
+<li>A card tapped again within the "Duplicate tap protection" seconds is ignored.
+</li>
+<li>A blocked card cannot make entries. Cards can be blocked by hand or automatically after the set days of inactivity.
+</li>
+<li>An unregistered card offers registration when billing sessions are on.
+</li>
+<li>A customer with a plan is asked first whether to use the plan (see Items &amp; Plans &gt; Plan use at a tap).
+</li>
+<li>When Retail or Hourly Billing is on, a chooser asks: Subscription (balance entries), Retail Session or Hourly.
+</li>
+<li>A running session is offered as "Continue ... Session".
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Phone NFC or USB reader; online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>USB smart-card-mode readers are not supported; use a keyboard-mode reader.
+</li>
+<li>Not verified: physical NFC and USB reading. Captures were made by typing card numbers into the emulator as a keyboard-type reader would.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-04-customers-add-edit-customer">
+<h2>Add or edit a customer</h2>
+<p><strong>Module:</strong> Manage Users. <strong>Screen:</strong> Add or edit a customer. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Manage Users &gt; add button, or customer &gt; <strong>Update</strong>.</p>
+<h3>Purpose</h3>
+<p>Registers a customer and their card.</p>
+<div class="shots"><a class="shot" href="screenshots/customers/add-customer.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/add-customer.jpg" alt="Add customer"></a> <a class="shot" href="screenshots/customers/edit-customer.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/edit-customer.jpg" alt="Edit customer"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Photo (when Customer Image Option is on), <strong>Name</strong>, <strong>Mobile</strong>, <strong>Gender</strong>, <strong>Category</strong>.
+</li>
+<li><strong>Register via NFC Card</strong> (Assign NFC Card, then tap; or type the ID from a reader) or <strong>Register via OTP</strong>.
+</li>
+<li><strong>SMS Notifications</strong> for this customer.
+</li>
+<li><strong>Face data</strong> (when Face Recognition is on): add, update, remove.
+</li>
+<li><strong>Negative balance</strong> exception: unlimited or a limit in rupees (needs its permission).
+</li>
+<li><strong>Submit</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Name is required; a mobile number must be 10 digits; OTP registration needs a mobile and allows one registration per number.
+</li>
+<li>A card belongs to one customer. A customer keeps the same card for Subscription, Retail and Hourly.
+</li>
+<li>OTP registration is paid from the SMS Wallet and needs enough balance.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>NFC or reader; camera; SMS Wallet.</p>
+<h3>Limitations</h3>
+<p>Not verified: physical card assignment and OTP delivery.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-04-customers-categories">
+<h2>Customer categories</h2>
+<p><strong>Module:</strong> Manage Users. <strong>Screen:</strong> Customer categories. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Manage Users &gt; <strong>Manage Categories</strong>.</p>
+<h3>Purpose</h3>
+<p>Groups customers for filtering, offers, suggestions and automation.</p>
+<div class="shots"><a class="shot" href="screenshots/customers/categories.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/categories.jpg" alt="Customer categories"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Category list with customer and suggestion counts, <strong>Add category</strong>, edit and delete.
+</li>
+<li>Default Menu Suggestions: items offered with one tap on New Entry for that category.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Category names must be unique, up to 100 characters.
+</li>
+<li>Up to 50 suggested items per category.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>A customer has at most one category.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-04-customers-users">
+<h2>Users list and customer actions</h2>
+<p><strong>Module:</strong> Manage Users. <strong>Screen:</strong> Users list and customer actions. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Manage Users</strong>.</p>
+<h3>Purpose</h3>
+<p>Find customers and act on one.</p>
+<div class="shots"><a class="shot" href="screenshots/customers/users.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/users.jpg" alt="Users list"></a> <a class="shot" href="screenshots/customers/customer-actions.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/customer-actions.jpg" alt="Customer actions"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Search, category filter, plan filter, <strong>Manage Categories</strong>, add button.
+</li>
+<li>Each row: name, mobile, category, plans, last transaction, balance.
+</li>
+<li>Tap a row: <strong>Manual Add</strong>, <strong>Assign Plan</strong>, <strong>Send SMS</strong>, <strong>History</strong>, <strong>Update</strong>, <strong>Block User</strong> (or unblock), <strong>Delete</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Each action follows its permission (create, edit, delete, block, unblock, assign plan).
+</li>
+<li>Blocked customers cannot make new entries until unblocked.
+</li>
+<li>Deleting hides the record; it is not physically erased.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>The screenshot shows test customers only.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-05-history-customer-link">
+<h2>Customer history link</h2>
+<p><strong>Module:</strong> History. <strong>Screen:</strong> Customer history link. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Opened by the customer from the link in an SMS.</p>
+<h3>Purpose</h3>
+<p>Lets a customer see their own balance and transactions without the app.</p>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Current balance, totals deposited and spent, filters, item search, pages.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>The link is long and random, expires, and shows only that customer's data.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Web browser; SMS.</p>
+<h3>Limitations</h3>
+<p>Read only. Not captured: it is a web page outside the app.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-05-history-history">
+<h2>History Check</h2>
+<p><strong>Module:</strong> History. <strong>Screen:</strong> History Check. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>History Check</strong>. Per customer: Manage Users &gt; customer &gt; <strong>History</strong>.</p>
+<h3>Purpose</h3>
+<p>Day by day record of entries.</p>
+<div class="shots"><a class="shot" href="screenshots/history/history.jpg" target="_blank"><img loading="lazy" src="screenshots/history/history.jpg" alt="Sales history"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Previous and next day, date picker, entry count.
+</li>
+<li>Filters: All, Inward, Outward, Plan (Plan appears when there are plan entries).
+</li>
+<li>Totals: sales and deposits.
+</li>
+<li>Per entry: customer, time, who added it, category, items, payment mode, remark, amount; update, delete and print where permitted.
+</li>
+<li>Customer view adds export for a date range and delete all entries.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Update and delete need their permissions.
+</li>
+<li>The admin sees every entry; a staff login sees only the entries it made.
+</li>
+<li>The amount of an item-wise entry cannot be edited; delete it and add it again.
+</li>
+<li>Deleting a sale takes back its unspent loyalty points.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>Offline viewing is not supported.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-06-items-plans-hourly-categories">
+<h2>Hourly categories</h2>
+<p><strong>Module:</strong> Items &amp; Plans. <strong>Screen:</strong> Hourly categories. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Items &amp; Plans &gt; <strong>Hourly Categories</strong> (needs the manage hourly categories permission).</p>
+<h3>Purpose</h3>
+<p>Prices for time based billing such as parking or gaming.</p>
+<div class="shots"><a class="shot" href="screenshots/items-plans/hourly-categories.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hourly-categories.jpg" alt="Hourly categories"></a> <a class="shot" href="screenshots/items-plans/hourly-day-time.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hourly-day-time.jpg" alt="Day and Time Settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Default grace period and rounding.
+</li>
+<li>Per category: name, time slabs (up to N minutes costs a flat price), own grace and rounding, Smart Billing for long stays, <strong>Day &amp; Time Settings</strong>, test a stay.
+</li>
+<li>Add, edit, disable, delete.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Charge = minutes stayed, minus grace, then rounded, then priced by slab. Beyond the last slab the last price applies.
+</li>
+<li>A stay inside the grace period is charged the first slab.
+</li>
+<li>Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
+</li>
+<li>Day &amp; Time Settings limit only new check-ins. A running session can always be checked out.
+</li>
+<li>A session keeps the prices it started with, even if the category is changed.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Prices are flat per slab; there is no per-minute rate.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-06-items-plans-items">
+<h2>Items</h2>
+<p><strong>Module:</strong> Items &amp; Plans. <strong>Screen:</strong> Items. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Items &amp; Plans</strong> &gt; <strong>Items</strong>.</p>
+<h3>Purpose</h3>
+<p>The list of things the business sells, with default prices.</p>
+<div class="shots"><a class="shot" href="screenshots/items-plans/items.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/items.jpg" alt="Items"></a> <a class="shot" href="screenshots/items-plans/item-day-time.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/item-day-time.jpg" alt="Item Day and Time Settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Search, add item type, edit, delete.
+</li>
+<li>Fields: name, default amount, <strong>Day &amp; Time Settings</strong>.
+</li>
+<li>Permissions: create, edit, delete item type.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Day &amp; Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+</li>
+<li>Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
+</li>
+<li>Items without limits work as before.
+</li>
+<li>Times are India time, taken from the server.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Not verified on screen: refusal during automations, quantity increase and reward use.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-06-items-plans-plan-use">
+<h2>Plan use at a card tap</h2>
+<p><strong>Module:</strong> Items &amp; Plans. <strong>Screen:</strong> Plan use at a card tap. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Tap the card of a customer who has a plan.</p>
+<h3>Purpose</h3>
+<p>Uses a plan, or skips to a normal entry.</p>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
+</li>
+<li>Up to 3 offers are shown; <strong>+ N more</strong> opens all of them in a scrollable sheet.
+</li>
+<li><strong>Skip Plan Entry</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Refusals: tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>A plan is used one tap at a time.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-06-items-plans-plans">
+<h2>Plans (Plan Master)</h2>
+<p><strong>Module:</strong> Items &amp; Plans. <strong>Screen:</strong> Plans (Plan Master). <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Items &amp; Plans &gt; <strong>Plans</strong>.</p>
+<h3>Purpose</h3>
+<p>Token and validity memberships.</p>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li><strong>Create plan</strong>: name, description, price (for records; assigning never changes the wallet), maximum customers.
+</li>
+<li>Type: <strong>Token-Based</strong> (number of tokens) or <strong>Validity-Based</strong> (days; taps unlimited, 1 per day or limited).
+</li>
+<li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan.
+</li>
+<li>Edit, delete, assign, cancel (separate permissions).
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
+</li>
+<li>A plan at its maximum cannot be assigned to more customers; cancelled, expired or used up memberships free a place.
+</li>
+<li>Outside its days and times a tap is refused with a message (end minute included, India time).
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Plan price is informational only; no payment is collected on assignment.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-07-billing-hourly">
+<h2>Hourly check-in and checkout</h2>
+<p><strong>Module:</strong> Billing. <strong>Screen:</strong> Hourly check-in and checkout. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Tap a card &gt; <strong>Hourly</strong>; later <strong>Continue Hourly Session</strong>.</p>
+<h3>Purpose</h3>
+<p>Times a stay and charges it at checkout.</p>
+<div class="shots"><a class="shot" href="screenshots/billing/hourly-picker.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-picker.jpg" alt="Choose category"></a> <a class="shot" href="screenshots/billing/hourly-session.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-session.jpg" alt="Running session"></a> <a class="shot" href="screenshots/billing/hourly-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-checkout.jpg" alt="Checkout"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Choose a category to check in (search). Live timer and "if checked out now" amount.
+</li>
+<li><strong>Checkout</strong>: change slab (permission), pay with Wallet or a payment mode, default preselected.
+</li>
+<li><strong>Cancel session</strong> (permission). Send details by SMS.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Needs "Hourly Billing" on and at least one active category with slabs.
+</li>
+<li>A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
+</li>
+<li>When the wallet cannot pay and no payment mode exists, deposit first.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Online service; SMS Wallet; Sound Box.</p>
+<h3>Limitations</h3>
+<p>A customer can have only one running hourly session (and one retail session) at a time.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-07-billing-qr-checkout">
+<h2>QR checkout</h2>
+<p><strong>Module:</strong> Billing. <strong>Screen:</strong> QR checkout. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Make Entry &gt; <strong>Scan QR</strong> (permission: QR checkout).</p>
+<h3>Purpose</h3>
+<p>Opens a running session from the code on the customer's bill page.</p>
+<div class="shots"><a class="shot" href="screenshots/billing/qr-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/qr-checkout.jpg" alt="QR checkout"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Camera scanner, session number box, <strong>Open</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Only Smart Tap checkout codes are accepted. Without camera permission, type the session number.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Camera.</p>
+<h3>Limitations</h3>
+<p>Not verified: scanning a real code.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-07-billing-retail">
+<h2>Retail session</h2>
+<p><strong>Module:</strong> Billing. <strong>Screen:</strong> Retail session. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Tap a card &gt; <strong>Retail Session</strong>.</p>
+<h3>Purpose</h3>
+<p>A running item bill paid at the end.</p>
+<div class="shots"><a class="shot" href="screenshots/billing/retail-session.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/retail-session.jpg" alt="Retail session"></a> <a class="shot" href="screenshots/billing/retail-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/retail-checkout.jpg" alt="Retail checkout"></a> <a class="shot" href="screenshots/billing/item-picker.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/item-picker.jpg" alt="Item picker"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li><strong>Add item</strong>, <strong>Custom item</strong> (name and price), quantity 1 to 999, remove.
+</li>
+<li>Send details to the customer by SMS, <strong>Checkout</strong>, <strong>Cancel session</strong>.
+</li>
+<li>Pay with Wallet or a payment mode. The default mode from Payment Modes is preselected and can be changed.
+</li>
+<li>Permission: Retail sessions; manual checkout has its own permission.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Needs "Retail Billing" on in More Settings.
+</li>
+<li>The wallet is only used when Wallet is chosen; other modes record the payment without touching the balance.
+</li>
+<li>Cancelling discards the items and charges nothing. A completed session cannot be cancelled.
+</li>
+<li>Pressing Pay again after a network failure never charges twice.
+</li>
+<li>A session changed on another phone is refreshed before you continue.
+</li>
+<li>Items outside their Day &amp; Time Settings cannot be added.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Online service; SMS Wallet; printer; Sound Box.</p>
+<h3>Limitations</h3>
+<p>No partial or split payment was found. No offline billing.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-08-offers-loyalty-balance-offers">
+<h2>Balance offers</h2>
+<p><strong>Module:</strong> Balance, Offers &amp; Loyalty. <strong>Screen:</strong> Balance offers. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Balance, Offers &amp; Loyalty</strong> &gt; <strong>Balance &amp; Offers</strong>.</p>
+<h3>Purpose</h3>
+<p>Bonus balance for recharges in an amount range.</p>
+<div class="shots"><a class="shot" href="screenshots/offers-loyalty/balance-offers.jpg" target="_blank"><img loading="lazy" src="screenshots/offers-loyalty/balance-offers.jpg" alt="Balance offers"></a> <a class="shot" href="screenshots/offers-loyalty/add-offer.jpg" target="_blank"><img loading="lazy" src="screenshots/offers-loyalty/add-offer.jpg" alt="Add offer"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Add, edit, delete, filter.
+</li>
+<li>Fields: linked plan, title, minimum and maximum recharge, fixed or percentage bonus with optional cap, validity dates, all or selected categories, once per customer, active.
+</li>
+<li>Admin only.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Active offers that reach the same customers cannot overlap in both amount range and dates.
+</li>
+<li>Customers without a category do not get category-limited offers.
+</li>
+<li>Offers can be switched off per payment mode.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Bonus applies to deposits only.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-08-offers-loyalty-loyalty-points">
+<h2>Loyalty points</h2>
+<p><strong>Module:</strong> Balance, Offers &amp; Loyalty. <strong>Screen:</strong> Loyalty points. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p><strong>Balance, Offers &amp; Loyalty</strong> &gt; <strong>Loyalty Points</strong>.</p>
+<h3>Purpose</h3>
+<p>Points on purchases, exchanged for reward tokens.</p>
+<div class="shots"><a class="shot" href="screenshots/offers-loyalty/loyalty-points.jpg" target="_blank"><img loading="lazy" src="screenshots/offers-loyalty/loyalty-points.jpg" alt="Loyalty points settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>On or off. How points are earned: fixed, percentage or slabs, with a minimum purchase.
+</li>
+<li>Items that earn points (item-wise) and amount-based earning.
+</li>
+<li>Points validity and "expiring soon" days, reward tokens, redemption rules, report with Excel download.
+</li>
+<li>Per customer: points, redeem, history, adjust with a reason (permission: redeem loyalty points).
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Deposits never earn points. A sale is rewarded only once.
+</li>
+<li>Each earning has its own expiry; points are used from the earliest expiry first.
+</li>
+<li>Points can only become reward tokens, never cash or wallet money.
+</li>
+<li>Deleting a sale removes its unspent points.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>No transfer of points between customers.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-09-reports-analytics">
+<h2>Analytics</h2>
+<p><strong>Module:</strong> Reports. <strong>Screen:</strong> Analytics. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Export Reports &gt; <strong>Analytics</strong>.</p>
+<h3>Purpose</h3>
+<p>Charts for the business.</p>
+<div class="shots"><a class="shot" href="screenshots/reports/analytics.jpg" target="_blank"><img loading="lazy" src="screenshots/reports/analytics.jpg" alt="Analytics"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Periods: 7, 30, 90 days or custom.
+</li>
+<li>Daily trends (day, week, month; amount or count), hourly trends and peak hour, top consumed items.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Outward means sales, inward means deposits; net is deposits minus sales.
+</li>
+<li>Entries without an item are listed as "No item chosen".
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>No export from this page.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-09-reports-reports">
+<h2>Export reports</h2>
+<p><strong>Module:</strong> Reports. <strong>Screen:</strong> Export reports. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Export Reports</strong> (permission: export reports).</p>
+<h3>Purpose</h3>
+<p>Excel exports and live summaries.</p>
+<div class="shots"><a class="shot" href="screenshots/reports/reports.jpg" target="_blank"><img loading="lazy" src="screenshots/reports/reports.jpg" alt="Reports"></a> <a class="shot" href="screenshots/reports/sales-report.jpg" target="_blank"><img loading="lazy" src="screenshots/reports/sales-report.jpg" alt="Sales report"></a></div>
+<h3>Controls, fields and permissions</h3>
+<div class="tbl"><table><tr><th>Report</th><th>What it contains</th><th>Output</th></tr><tr><td>Sales Report</td><td>Daily and monthly sales, revenue and dues</td><td>View, Excel, PDF</td></tr><tr><td>Transactions Report</td><td>Every entry with bill, kind and payment mode, for a date range</td><td>Excel</td></tr><tr><td>Retail Sessions Report</td><td>Paid and cancelled bills, items sold, totals</td><td>Excel</td></tr><tr><td>Hourly Billing Report</td><td>Check-ins, stays, categories, peak hours, running sessions</td><td>Excel</td></tr><tr><td>Users Report</td><td>Customer list with card and balance</td><td>Excel</td></tr><tr><td>Analytics</td><td>Daily and hourly trends, top items</td><td>View</td></tr></table></div>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Revenue is outward entries; recharges collected are inward entries; dues are customers below zero now.
+</li>
+<li>Files are saved to the phone's Download folder.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>A spreadsheet or PDF viewer to open files.</p>
+<h3>Limitations</h3>
+<p>No scheduled or emailed reports.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-10-staff-staff-accounts">
+<h2>Staff accounts and permissions</h2>
+<p><strong>Module:</strong> Staff. <strong>Screen:</strong> Staff accounts and permissions. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Staff Accounts</strong>.</p>
+<h3>Purpose</h3>
+<p>Separate logins with limited rights.</p>
+<div class="shots"><a class="shot" href="screenshots/staff/staff-accounts.jpg" target="_blank"><img loading="lazy" src="screenshots/staff/staff-accounts.jpg" alt="Staff accounts (account details hidden)"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>List with permission count, <strong>Add account</strong>, edit, delete. Fields: name, username, password, permissions.
+</li></ul>
+<div class="tbl"><table><tr><th>Group</th><th>Permissions</th></tr><tr><td>Manage Users</td><td>create, edit, delete, block, unblock, negative balance settings, OTP registration</td></tr><tr><td>Staff Accounts</td><td>create, edit, delete</td></tr><tr><td>Make Entry</td><td>make entries, inward, outward, OTP based entry</td></tr><tr><td>History</td><td>update and delete transactions</td></tr><tr><td>Item Types Master</td><td>create, edit, delete</td></tr><tr><td>Settings</td><td>access, business details, more settings</td></tr><tr><td>Plan Management</td><td>view, create, edit, delete, assign, cancel</td></tr><tr><td>Retail &amp; Hourly Billing</td><td>retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards</td></tr><tr><td>Loyalty Points</td><td>redeem</td></tr><tr><td>Export Report</td><td>export</td></tr></table></div>
+<h3>Rules and workflow</h3>
+<ul>
+<li>The admin has every permission. Changes reach a signed-in staff member on refresh.
+</li>
+<li>Each staff member signs in with their own user name and password.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>The active sessions dashboard permission exists but no dashboard screen was found (pending).
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-automate">
+<h2>Automate Process, Category-wise and Date-wise</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> Automate Process, Category-wise and Date-wise. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Settings &gt; <strong>Automate Process</strong> (permission: access more settings).</p>
+<h3>Purpose</h3>
+<p>What a card tap adds automatically.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/automate.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/automate.jpg" alt="Automate Process"></a> <a class="shot" href="screenshots/settings/automate-edit.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/automate-edit.jpg" alt="One process"></a> <a class="shot" href="screenshots/settings/category-automation.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/category-automation.jpg" alt="Category-wise"></a> <a class="shot" href="screenshots/settings/date-automation.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/date-automation.jpg" alt="Date-wise"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li><strong>Automate Process</strong>: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
+</li>
+<li><strong>Category-wise</strong>: master switch, then items per customer category.
+</li>
+<li><strong>Date-wise</strong>: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>A process that is on needs an amount.
+</li>
+<li>Category-wise adds one of each chosen item at its current price.
+</li>
+<li>Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Outward entries only.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-delete-data">
+<h2>Delete Data</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> Delete Data. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Settings &gt; <strong>Delete Data</strong>.</p>
+<h3>Purpose</h3>
+<p>Bulk removal for the business.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/delete-data.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/delete-data.jpg" alt="Delete Data"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Delete all history, all users, or all item types, each with its count.
+</li>
+<li>Type DELETE to confirm. Admin only.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Records are hidden and the deletion is logged; they are not shown in the app afterwards.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>There is no restore button in the app.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-more-settings">
+<h2>More Settings</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> More Settings. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Settings &gt; <strong>More Settings</strong> (permission: access more settings). Searchable.</p>
+<h3>Purpose</h3>
+<p>Business options. Changes save automatically.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/more-settings.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/more-settings.jpg" alt="More Settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<div class="tbl"><table><tr><th>Setting</th><th>Effect</th></tr><tr><td>Payment Modes</td><td>Opens the payment modes page</td></tr><tr><td>Customer Image Option</td><td>Customer photo at registration</td></tr><tr><td>SMS Settings</td><td>Opens OTP and notification settings</td></tr><tr><td>Face Recognition</td><td>Face data option, with Blink Detection, Match Threshold, Real Face Confidence</td></tr><tr><td>Remark Suggestions</td><td>Suggests remarks during entry</td></tr><tr><td>Block Insufficient Balance</td><td>Refuses entries beyond the balance; optional custom minimum balance</td></tr><tr><td>Retail Billing, Hourly Billing</td><td>Adds session billing; off by default</td></tr><tr><td>Announce Retail Payments, Announce Hourly Billing</td><td>Spoken confirmations</td></tr><tr><td>Duplicate tap protection</td><td>Seconds to ignore a repeat tap, 0 to 60</td></tr><tr><td>Hourly categories, grace &amp; rounding</td><td>Opens hourly categories</td></tr><tr><td>Automatic Card Blocking</td><td>Blocks after N days without a transaction, 1 to 3650</td></tr><tr><td>Sound Box Audio Setup</td><td>Voice, speed, pitch, business name, test</td></tr><tr><td>Thermal Printer</td><td>Receipt printing, printer size, auto cutter</td></tr><tr><td>NFC Reader Machine</td><td>Reader option while making an entry</td></tr></table></div>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Match Threshold and Real Face Confidence accept 0.30 to 0.95. Voice speed 0.70 to 1.30, pitch 0.80 to 1.20.
+</li>
+<li>Automatic blocking never unblocks a card that was blocked by hand.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Settings apply to the whole business, not to one phone, except hardware choices.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-payment-modes">
+<h2>Payment modes and default payment mode</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> Payment modes and default payment mode. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>More Settings &gt; <strong>Manage Payment Modes</strong>.</p>
+<h3>Purpose</h3>
+<p>The ways customers pay, and what checkout preselects.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/payment-modes.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/payment-modes.jpg" alt="Payment modes"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li><strong>Add payment mode</strong>, edit, delete, Balance Offers on or off per mode.
+</li>
+<li><strong>Default payment mode</strong>: Wallet, Cash or UPI. Tap the selected one again to remove it.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Renaming or deleting a mode never changes past entries.
+</li>
+<li>Mode names must be unique. Nothing is created automatically.
+</li>
+<li>One default for the business, preselected at Retail and Hourly checkout; staff can still choose another.
+</li>
+<li>If the default mode is no longer available, checkout behaves as if none were set.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>The default does not apply to the deposit screen.
+</li>
+<li>No payment gateway: choosing a mode only records how the customer paid.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-settings">
+<h2>Settings home and business details</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> Settings home and business details. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Home &gt; <strong>Settings</strong>.</p>
+<h3>Purpose</h3>
+<p>Business details and entry to other settings.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/settings.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/settings.jpg" alt="Settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Business name and description, <strong>Save changes</strong> (permission: update business details).
+</li>
+<li><strong>More Settings</strong>, <strong>Automate Process</strong>, <strong>SMS Wallet</strong>, <strong>Delete Data</strong>.
+</li></ul>
+<h3>Rules and workflow</h3>
+<p>Each section follows its permission.</p>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>The purchase code cannot be changed here.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-sms-settings">
+<h2>SMS and OTP settings</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> SMS and OTP settings. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>More Settings &gt; <strong>Open SMS Settings</strong>.</p>
+<h3>Purpose</h3>
+<p>OTP checks and customer messages.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/sms-settings.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/sms-settings.jpg" alt="SMS settings"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>OTP-based customer registration; OTP-based Make Entry; OTP verification for outward entries.
+</li>
+<li>SMS on card tap; SMS on plan assignment. All off by default.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Every SMS is paid from the SMS Wallet. Codes expire, allow only a few wrong tries and can be used once.
+</li>
+<li>A customer with SMS notifications off gets none even when these are on.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>SMS Wallet and SMS provider.</p>
+<h3>Limitations</h3>
+<p>India mobile numbers (10 digits). Delivery was not tested.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-11-settings-sms-wallet">
+<h2>SMS Wallet</h2>
+<p><strong>Module:</strong> Settings. <strong>Screen:</strong> SMS Wallet. <strong>Status:</strong> Implemented.</p>
+<h3>Navigation path</h3>
+<p>Settings &gt; <strong>SMS Wallet</strong>.</p>
+<h3>Purpose</h3>
+<p>Prepaid credit for SMS.</p>
+<div class="shots"><a class="shot" href="screenshots/settings/sms-wallet.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/sms-wallet.jpg" alt="SMS Wallet"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Balance, <strong>Recharge</strong>, <strong>View History</strong> (added and used, paged).
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>The paid amount is added in full. Each SMS costs the operator charge plus a small fee shown on the recharge page.
+</li>
+<li>A low or empty wallet shows a warning at card tap.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Razorpay.</p>
+<h3>Limitations</h3>
+<p>No automatic recharge. Recharge was not run.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="modules-12-status-status">
+<h2>Implemented, pending and unsupported</h2>
+<p><strong>Module:</strong> Product status. <strong>Screen:</strong> Not a screen. <strong>Status:</strong> Reference.</p>
+<h3>Navigation path</h3>
+<p>Not applicable.</p>
+<h3>Purpose</h3>
+<p>Says plainly what exists, what is not finished and what the product does not do.</p>
+<h3>Controls, fields and permissions</h3>
+<div class="tbl"><table><tr><th>Status</th><th>Meaning</th></tr><tr><td>Implemented</td><td>Found in the source code of version 3.5</td></tr><tr><td>Not verified</td><td>In the code, but not run on the emulator for this documentation</td></tr><tr><td>Pending</td><td>Planned or partly built, not available to users</td></tr><tr><td>Not supported</td><td>The product does not do this</td></tr></table></div>
+<h3>Rules and workflow</h3>
+<p><strong>Pending</strong></p>
+<ul>
+<li>A dashboard of active sessions (the permission exists, no screen was found).
+</li>
+<li>A report broken down by payment mode.
+</li></ul>
+<p><strong>Not supported</strong></p>
+<ul>
+<li>Offline entries, billing or history.
+</li>
+<li>Online payment collection from customers at checkout; payment modes only record how they paid.
+</li>
+<li>Split or partial payment of a session bill.
+</li>
+<li>Turning loyalty points into cash or wallet money.
+</li>
+<li>Dark theme, landscape layout, iOS app.
+</li>
+<li>USB readers that work only in smart-card mode.
+</li></ul>
+<p><strong>Not verified</strong></p>
+<ul>
+<li>Physical NFC and USB readers, printers, audio, QR scanning and face matching.
+</li>
+<li>Sign in, activation, renewal, demo payment, update dialog.
+</li>
+<li>SMS and OTP delivery.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Smart Tap online service, Razorpay (subscription and SMS recharge), an SMS provider, and the phone's camera, NFC, Bluetooth and USB.</p>
+<h3>Limitations</h3>
+<p>This list covers what was checked. If something is not mentioned anywhere in these pages, treat it as unknown rather than supported.</p>
+<h3>Last updated</h3>
+<p>2026-12-02</p>
+</section>
+<section id="changelog">
+<h2>Changelog</h2>
+<p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-02</h3>
+<ul>
+<li>Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
+</li>
+<li>Product knowledge base created for app version 3.5.
+</li></ul>
+<h3>Version 3.5</h3>
+<ul>
+<li>Balance offers on a plan: <strong>+ N more</strong> opens the full list.
+</li>
+<li>Default payment mode (Wallet, Cash or UPI) preselected at session checkout.
+</li>
+<li>Day and Time Settings for hourly categories.
+</li>
+<li>Day and Time Settings for items.
+</li></ul>
+</section>
+<p id="none" class="hide">Nothing matches that search.</p>
+<footer>For AI assistants: <a href="llms.txt">llms.txt</a> and <a href="llms-full.txt">llms-full.txt</a></footer>
+</main>
+</div>
+<script>
+var q=document.getElementById('q'),nav=document.getElementById('nav'),secs=[].slice.call(document.querySelectorAll('section'));
+document.getElementById('menu').onclick=function(){nav.classList.toggle('open')};
+nav.addEventListener('click',function(){nav.classList.remove('open');if(q.value){q.value='';find()}});
+function find(){var words=q.value.toLowerCase().split(/\s+/).filter(Boolean),any=false;
+ secs.forEach(function(s){var t=s.textContent.toLowerCase(),hit=words.every(function(w){return t.indexOf(w)>-1});any=any||hit;
+  s.classList.toggle('hide',!hit);var a=nav.querySelector('[data-page="'+s.id+'"]');if(a)a.classList.toggle('hide',!hit)});
+ document.getElementById('none').classList.toggle('hide',any)}
+q.addEventListener('input',find);
+</script>
+</body>
+</html>
