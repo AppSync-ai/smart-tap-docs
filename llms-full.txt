@@ -788,17 +788,21 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
 
 ## Controls, fields and permissions
 
 - Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
 - Up to 3 offers are shown; **+ N more** opens all of them in a scrollable sheet.
 - **Skip Plan Entry**.
+- A warning appears before this screen, only when the customer has no valid plan (see Rules).
 
 ## Rules and workflow
 
-- Refusals: tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
+- Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
+- Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
+- A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
+- Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 
 ## Services and dependencies
 
@@ -828,14 +832,15 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
 - **Day & Time Blocker**, balance offers linked to the plan.
-- Edit, delete, assign, cancel (separate permissions).
+- Edit, delete, assign, cancel, block and unblock (separate permissions).
+- **Block plan** / **Unblock plan** on a plan already assigned to a customer; needs the Block / Unblock Plans permission, which is off by default for staff. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 
 ## Rules and workflow
 
@@ -1183,7 +1188,7 @@ Screenshot (Staff accounts (account details hidden)): https://appsync-ai.github.
 | History | update and delete transactions |
 | Item Types Master | create, edit, delete |
 | Settings | access, business details, more settings |
-| Plan Management | view, create, edit, delete, assign, cancel |
+| Plan Management | view, create, edit, delete, assign, cancel, block and unblock plans |
 | Retail & Hourly Billing | retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards |
 | Loyalty Points | redeem |
 | Export Report | export |
@@ -1570,6 +1575,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Added: Blocked and Expired Plan Alerts. Authorised staff can block and unblock an assigned plan. At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 - Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
 - Product knowledge base created for app version 3.5.
 

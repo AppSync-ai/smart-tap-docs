@@ -24,7 +24,7 @@ Separate logins with limited rights.
 | History | update and delete transactions |
 | Item Types Master | create, edit, delete |
 | Settings | access, business details, more settings |
-| Plan Management | view, create, edit, delete, assign, cancel |
+| Plan Management | view, create, edit, delete, assign, cancel, block and unblock plans |
 | Retail & Hourly Billing | retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards |
 | Loyalty Points | redeem |
 | Export Report | export |

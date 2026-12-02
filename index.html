@@ -747,7 +747,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Tap the card of a customer who has a plan.</p>
 <h3>Purpose</h3>
 <p>Uses a plan, or skips to a normal entry.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
@@ -755,10 +755,18 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li>Up to 3 offers are shown; <strong>+ N more</strong> opens all of them in a scrollable sheet.
 </li>
 <li><strong>Skip Plan Entry</strong>.
+</li>
+<li>A warning appears before this screen, only when the customer has no valid plan (see Rules).
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
-<li>Refusals: tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
+<li>Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
+</li>
+<li>Blocked plans show a <strong>Plan blocked</strong> warning and a low three-beep sound. Expired plans show <strong>Plan expired</strong> and a soft two-note sound. If both apply, one combined <strong>Plan blocked and expired</strong> warning is shown with the blocked sound.
+</li>
+<li>A blocked plan shows a <strong>Blocked</strong> label, cannot be used, and its place cannot be renewed over until it is unblocked.
+</li>
+<li>Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 </li></ul>
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
@@ -774,7 +782,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Items &amp; Plans &gt; <strong>Plans</strong>.</p>
 <h3>Purpose</h3>
 <p>Token and validity memberships.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li><strong>Create plan</strong>: name, description, price (for records; assigning never changes the wallet), maximum customers.
@@ -783,7 +791,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan.
 </li>
-<li>Edit, delete, assign, cancel (separate permissions).
+<li>Edit, delete, assign, cancel, block and unblock (separate permissions).
+</li>
+<li><strong>Block plan</strong> / <strong>Unblock plan</strong> on a plan already assigned to a customer; needs the Block / Unblock Plans permission, which is off by default for staff. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
@@ -1021,7 +1031,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <ul>
 <li>List with permission count, <strong>Add account</strong>, edit, delete. Fields: name, username, password, permissions.
 </li></ul>
-<div class="tbl"><table><tr><th>Group</th><th>Permissions</th></tr><tr><td>Manage Users</td><td>create, edit, delete, block, unblock, negative balance settings, OTP registration</td></tr><tr><td>Staff Accounts</td><td>create, edit, delete</td></tr><tr><td>Make Entry</td><td>make entries, inward, outward, OTP based entry</td></tr><tr><td>History</td><td>update and delete transactions</td></tr><tr><td>Item Types Master</td><td>create, edit, delete</td></tr><tr><td>Settings</td><td>access, business details, more settings</td></tr><tr><td>Plan Management</td><td>view, create, edit, delete, assign, cancel</td></tr><tr><td>Retail &amp; Hourly Billing</td><td>retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards</td></tr><tr><td>Loyalty Points</td><td>redeem</td></tr><tr><td>Export Report</td><td>export</td></tr></table></div>
+<div class="tbl"><table><tr><th>Group</th><th>Permissions</th></tr><tr><td>Manage Users</td><td>create, edit, delete, block, unblock, negative balance settings, OTP registration</td></tr><tr><td>Staff Accounts</td><td>create, edit, delete</td></tr><tr><td>Make Entry</td><td>make entries, inward, outward, OTP based entry</td></tr><tr><td>History</td><td>update and delete transactions</td></tr><tr><td>Item Types Master</td><td>create, edit, delete</td></tr><tr><td>Settings</td><td>access, business details, more settings</td></tr><tr><td>Plan Management</td><td>view, create, edit, delete, assign, cancel, block and unblock plans</td></tr><tr><td>Retail &amp; Hourly Billing</td><td>retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards</td></tr><tr><td>Loyalty Points</td><td>redeem</td></tr><tr><td>Export Report</td><td>export</td></tr></table></div>
 <h3>Rules and workflow</h3>
 <ul>
 <li>The admin has every permission. Changes reach a signed-in staff member on refresh.
@@ -1276,6 +1286,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-02</h3>
 <ul>
+<li>Added: Blocked and Expired Plan Alerts. Authorised staff can block and unblock an assigned plan. At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
+</li>
 <li>Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
 </li>
 <li>Product knowledge base created for app version 3.5.
