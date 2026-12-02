@@ -10,7 +10,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-![Plan at a tap](../../screenshots/items-plans/plan-use.jpg) ![All balance offers](../../screenshots/items-plans/balance-offers-sheet.jpg) ![Blocked and expired warning](../../screenshots/items-plans/plan-alert.jpg) ![Plans shown as blocked and expired](../../screenshots/items-plans/plan-blocked-details.jpg)
+![Plan at a tap](../../screenshots/items-plans/plan-use.jpg) ![All balance offers](../../screenshots/items-plans/balance-offers-sheet.jpg) ![Blocked and expired warning](../../screenshots/items-plans/plan-alert.jpg) ![Token expiry on plan cards](../../screenshots/items-plans/token-expiry-details.jpg) ![Plans shown as blocked and expired](../../screenshots/items-plans/plan-blocked-details.jpg)
 
 ## Controls, fields and permissions
 
@@ -24,6 +24,7 @@ Uses a plan, or skips to a normal entry.
 - Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
 - Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
 - A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
+- Token plans with a validity show **valid till** (or **expired**) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 - Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 
 ## Services and dependencies

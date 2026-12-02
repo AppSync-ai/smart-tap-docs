@@ -788,7 +788,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
 
 ## Controls, fields and permissions
 
@@ -802,6 +802,7 @@ Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screensh
 - Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
 - Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
 - A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
+- Token plans with a validity show **valid till** (or **expired**) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 - Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 
 ## Services and dependencies
@@ -832,12 +833,13 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
+- **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 - **Day & Time Blocker**, balance offers linked to the plan.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
@@ -1575,6 +1577,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 - Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 - Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
 - Product knowledge base created for app version 3.5.

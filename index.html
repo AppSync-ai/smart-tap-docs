@@ -747,7 +747,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Tap the card of a customer who has a plan.</p>
 <h3>Purpose</h3>
 <p>Uses a plan, or skips to a normal entry.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/token-expiry-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-expiry-details.jpg" alt="Token expiry on plan cards"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
@@ -766,6 +766,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>A blocked plan shows a <strong>Blocked</strong> label, cannot be used, and its place cannot be renewed over until it is unblocked.
 </li>
+<li>Token plans with a validity show <strong>valid till</strong> (or <strong>expired</strong>) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
+</li>
 <li>Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 </li></ul>
 <h3>Services and dependencies</h3>
@@ -782,12 +784,14 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Items &amp; Plans &gt; <strong>Plans</strong>.</p>
 <h3>Purpose</h3>
 <p>Token and validity memberships.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/token-validity-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-validity-form.jpg" alt="Token validity on a token plan"></a> <a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li><strong>Create plan</strong>: name, description, price (for records; assigning never changes the wallet), maximum customers.
 </li>
 <li>Type: <strong>Token-Based</strong> (number of tokens) or <strong>Validity-Based</strong> (days; taps unlimited, 1 per day or limited).
+</li>
+<li><strong>Token validity (days)</strong> on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 </li>
 <li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan.
 </li>
@@ -1286,6 +1290,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-02</h3>
 <ul>
+<li>Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
+</li>
 <li>Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 </li>
 <li>Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
