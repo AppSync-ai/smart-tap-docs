@@ -19,8 +19,8 @@ Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
 - **Day & Time Blocker**, balance offers linked to the plan.
-- Edit, delete, assign, cancel, block and unblock (separate permissions).
-- **Block plan** / **Unblock plan** on a plan already assigned to a customer; needs the Block / Unblock Plans permission, which is off by default for staff. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
+- Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
+- **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 
 ## Rules and workflow
 

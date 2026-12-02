@@ -4,7 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
-- Added: Blocked and Expired Plan Alerts. Authorised staff can block and unblock an assigned plan. At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
+- Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 - Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.
 - Product knowledge base created for app version 3.5.
 
