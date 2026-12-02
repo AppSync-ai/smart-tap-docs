@@ -23,6 +23,7 @@ Screenshot (Choose category, Suggested first): https://appsync-ai.github.io/smar
 ## Rules and workflow
 
 - Needs "Hourly Billing" on and at least one active category with slabs.
+- A mobile number is not needed: a customer or walk-in with only a name and a card can check in, and their running session can be opened by its session number on Scan QR. Without a number no SMS is sent for the session.
 - The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a **Suggested** label. All other active categories follow by name and can still be chosen. Search and paging work as before.
 - A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 - When the wallet cannot pay and no payment mode exists, deposit first.
