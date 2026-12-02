@@ -582,6 +582,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li>After a card tap, <strong>Assign Plan</strong> lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
 </li>
 <li>Deleting a category also removes its links.
+</li>
+<li>The items attached under Items are also the qualifying items for Hybrid plans: buying one earns tokens for a customer of this category who holds a Hybrid plan.
 </li></ul>
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
@@ -757,7 +759,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Tap the card of a customer who has a plan.</p>
 <h3>Purpose</h3>
 <p>Uses a plan, or skips to a normal entry.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/token-expiry-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-expiry-details.jpg" alt="Token expiry on plan cards"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/hybrid-plan-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-plan-details.jpg" alt="Hybrid plan card"></a> <a class="shot" href="screenshots/items-plans/hybrid-token-used.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-token-used.jpg" alt="Token used"></a> <a class="shot" href="screenshots/items-plans/token-expiry-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-expiry-details.jpg" alt="Token expiry on plan cards"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
@@ -775,6 +777,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li>Blocked plans show a <strong>Plan blocked</strong> warning and a low three-beep sound. Expired plans show <strong>Plan expired</strong> and a soft two-note sound. If both apply, one combined <strong>Plan blocked and expired</strong> warning is shown with the blocked sound.
 </li>
 <li>A blocked plan shows a <strong>Blocked</strong> label, cannot be used, and its place cannot be renewed over until it is unblocked.
+</li>
+<li>Hybrid plans show <strong>N tokens available now</strong> and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows <strong>Tokens left today</strong>.
 </li>
 <li>Token plans with a validity show <strong>valid till</strong> (or <strong>expired</strong>) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 </li>
@@ -794,12 +798,14 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Items &amp; Plans &gt; <strong>Plans</strong>.</p>
 <h3>Purpose</h3>
 <p>Token and validity memberships.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/assign-plan-suggested.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan-suggested.jpg" alt="Assign Plan with Suggested plans first"></a> <a class="shot" href="screenshots/items-plans/token-validity-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-validity-form.jpg" alt="Token validity on a token plan"></a> <a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/hybrid-plan-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-plan-form.jpg" alt="Hybrid plan form"></a> <a class="shot" href="screenshots/items-plans/assign-plan-suggested.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan-suggested.jpg" alt="Assign Plan with Suggested plans first"></a> <a class="shot" href="screenshots/items-plans/token-validity-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-validity-form.jpg" alt="Token validity on a token plan"></a> <a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li><strong>Create plan</strong>: name, description, price (for records; assigning never changes the wallet), maximum customers.
 </li>
 <li>Type: <strong>Token-Based</strong> (number of tokens) or <strong>Validity-Based</strong> (days; taps unlimited, 1 per day or limited).
+</li>
+<li>Type <strong>Hybrid</strong>: a timed plan whose tokens are earned by buying. Set the price, <strong>tokens earned per qualifying purchase</strong>, the <strong>duration</strong> (7, 14, 31 or custom days) and the <strong>daily token cutoff</strong> time. It works with the Day &amp; Time Blocker and customer limit like other plans. See Rules below.
 </li>
 <li><strong>Token validity (days)</strong> on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 </li>
@@ -812,6 +818,17 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li><strong>Block plan</strong> / <strong>Unblock plan</strong> on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 </li></ul>
 <h3>Rules and workflow</h3>
+<ul>
+<li>Hybrid plans: active the moment they are assigned, with no tokens at first.
+</li>
+<li>Tokens are earned only when a saved purchase contains an item attached to the customer's Customer Category (Attach Suggestions &gt; Items). Each such purchase earns the plan's tokens once, whatever the quantity, and earns again for every later qualifying purchase, even after earlier tokens are used up. Purchases from New Entry, automated entries and Retail bills count.
+</li>
+<li>Each qualifying purchase also moves the end of the plan out to the purchase date plus the plan duration, if that is later. No qualifying purchase means no tokens and no extension. An expired, blocked or cancelled hybrid plan earns nothing.
+</li>
+<li>Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
+</li>
+<li>Existing validity and token plans are not changed by Hybrid plans.
+</li></ul>
 <ul>
 <li>One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
 </li>
@@ -1304,6 +1321,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-02</h3>
 <ul>
+<li>Added: Hybrid plans. A timed plan whose tokens are earned by buying an item linked to the customer's category, with a duration (7, 14, 31 or custom days), a daily cutoff for unused tokens and day and time windows.
+</li>
 <li>Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
 </li>
 <li>Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.

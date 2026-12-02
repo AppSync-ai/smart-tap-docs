@@ -12,7 +12,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Hybrid plan card): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-details.jpg Screenshot (Token used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-token-used.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
 
 ## Controls, fields and permissions
 
@@ -26,6 +26,7 @@ Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screensh
 - Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
 - Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
 - A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
+- Hybrid plans show **N tokens available now** and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows **Tokens left today**.
 - Token plans with a validity show **valid till** (or **expired**) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 - Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 

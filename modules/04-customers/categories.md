@@ -26,6 +26,7 @@ Groups customers for filtering, offers, suggestions and automation.
 - Suggested plans and Hourly Billing categories are never required and never hide anything: they are shown first, in the order set, with a **Suggested** label. Every other plan or category stays available below them.
 - After a card tap, **Assign Plan** lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
 - Deleting a category also removes its links.
+- The items attached under Items are also the qualifying items for Hybrid plans: buying one earns tokens for a customer of this category who holds a Hybrid plan.
 
 ## Services and dependencies
 

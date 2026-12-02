@@ -12,12 +12,13 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Hybrid plan form): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-form.jpg Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
+- Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) and the **daily token cutoff** time. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 - **Day & Time Blocker**, balance offers linked to the plan.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
@@ -25,6 +26,12 @@ Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.i
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 
 ## Rules and workflow
+
+- Hybrid plans: active the moment they are assigned, with no tokens at first.
+- Tokens are earned only when a saved purchase contains an item attached to the customer's Customer Category (Attach Suggestions > Items). Each such purchase earns the plan's tokens once, whatever the quantity, and earns again for every later qualifying purchase, even after earlier tokens are used up. Purchases from New Entry, automated entries and Retail bills count.
+- Each qualifying purchase also moves the end of the plan out to the purchase date plus the plan duration, if that is later. No qualifying purchase means no tokens and no extension. An expired, blocked or cancelled hybrid plan earns nothing.
+- Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
+- Existing validity and token plans are not changed by Hybrid plans.
 
 - One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
 - A plan at its maximum cannot be assigned to more customers; cancelled, expired or used up memberships free a place.

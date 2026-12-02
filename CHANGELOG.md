@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Added: Hybrid plans. A timed plan whose tokens are earned by buying an item linked to the customer's category, with a duration (7, 14, 31 or custom days), a daily cutoff for unused tokens and day and time windows.
 - Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
 - Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 - Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).

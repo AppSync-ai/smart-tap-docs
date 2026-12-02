@@ -554,6 +554,7 @@ Screenshot (Customer categories): https://appsync-ai.github.io/smart-tap-docs/sc
 - Suggested plans and Hourly Billing categories are never required and never hide anything: they are shown first, in the order set, with a **Suggested** label. Every other plan or category stays available below them.
 - After a card tap, **Assign Plan** lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
 - Deleting a category also removes its links.
+- The items attached under Items are also the qualifying items for Hybrid plans: buying one earns tokens for a customer of this category who holds a Hybrid plan.
 
 ## Services and dependencies
 
@@ -793,7 +794,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Hybrid plan card): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-details.jpg Screenshot (Token used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-token-used.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
 
 ## Controls, fields and permissions
 
@@ -807,6 +808,7 @@ Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screensh
 - Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
 - Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
 - A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
+- Hybrid plans show **N tokens available now** and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows **Tokens left today**.
 - Token plans with a validity show **valid till** (or **expired**) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 - Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 
@@ -838,12 +840,13 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Hybrid plan form): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-form.jpg Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
+- Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) and the **daily token cutoff** time. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 - **Day & Time Blocker**, balance offers linked to the plan.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
@@ -851,6 +854,12 @@ Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.i
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 
 ## Rules and workflow
+
+- Hybrid plans: active the moment they are assigned, with no tokens at first.
+- Tokens are earned only when a saved purchase contains an item attached to the customer's Customer Category (Attach Suggestions > Items). Each such purchase earns the plan's tokens once, whatever the quantity, and earns again for every later qualifying purchase, even after earlier tokens are used up. Purchases from New Entry, automated entries and Retail bills count.
+- Each qualifying purchase also moves the end of the plan out to the purchase date plus the plan duration, if that is later. No qualifying purchase means no tokens and no extension. An expired, blocked or cancelled hybrid plan earns nothing.
+- Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
+- Existing validity and token plans are not changed by Hybrid plans.
 
 - One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
 - A plan at its maximum cannot be assigned to more customers; cancelled, expired or used up memberships free a place.
@@ -1584,6 +1593,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Added: Hybrid plans. A timed plan whose tokens are earned by buying an item linked to the customer's category, with a duration (7, 14, 31 or custom days), a daily cutoff for unused tokens and day and time windows.
 - Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
 - Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 - Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
