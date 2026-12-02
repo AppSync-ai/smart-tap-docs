@@ -10,7 +10,7 @@ Tap a card > **Hourly**; later **Continue Hourly Session**.
 
 Times a stay and charges it at checkout.
 
-![Choose category](../../screenshots/billing/hourly-picker.jpg) ![Running session](../../screenshots/billing/hourly-session.jpg) ![Checkout](../../screenshots/billing/hourly-checkout.jpg)
+![Choose category, Suggested first](../../screenshots/billing/hourly-suggested.jpg) ![Running session](../../screenshots/billing/hourly-session.jpg) ![Checkout](../../screenshots/billing/hourly-checkout.jpg)
 
 ## Controls, fields and permissions
 
@@ -21,6 +21,7 @@ Times a stay and charges it at checkout.
 ## Rules and workflow
 
 - Needs "Hourly Billing" on and at least one active category with slabs.
+- The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a **Suggested** label. All other active categories follow by name and can still be chosen. Search and paging work as before.
 - A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 - When the wallet cannot pay and no payment mode exists, deposit first.
 

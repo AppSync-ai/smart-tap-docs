@@ -12,7 +12,7 @@ Tap a card > **Hourly**; later **Continue Hourly Session**.
 
 Times a stay and charges it at checkout.
 
-Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
+Screenshot (Choose category, Suggested first): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-suggested.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
 
 ## Controls, fields and permissions
 
@@ -23,6 +23,7 @@ Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screen
 ## Rules and workflow
 
 - Needs "Hourly Billing" on and at least one active category with slabs.
+- The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a **Suggested** label. All other active categories follow by name and can still be chosen. Search and paging work as before.
 - A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 - When the wallet cannot pay and no payment mode exists, deposit first.
 

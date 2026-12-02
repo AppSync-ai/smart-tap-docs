@@ -538,17 +538,22 @@ Manage Users > **Manage Categories**.
 
 Groups customers for filtering, offers, suggestions and automation.
 
-Screenshot (Customer categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/categories.jpg
+Screenshot (Customer categories): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/categories.jpg Screenshot (Attach Suggestions, Plans tab): https://appsync-ai.github.io/smart-tap-docs/screenshots/customers/attach-suggestions-plans.jpg
 
 ## Controls, fields and permissions
 
 - Category list with customer and suggestion counts, **Add category**, edit and delete.
-- Default Menu Suggestions: items offered with one tap on New Entry for that category.
+- **Attach Suggestions** has three tabs: **Items**, **Plans** and **Hourly Billing**.
+- Items: offered with one tap on New Entry for that category (unchanged).
+- Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs.
 
 ## Rules and workflow
 
 - Category names must be unique, up to 100 characters.
 - Up to 50 suggested items per category.
+- Suggested plans and Hourly Billing categories are never required and never hide anything: they are shown first, in the order set, with a **Suggested** label. Every other plan or category stays available below them.
+- After a card tap, **Assign Plan** lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
+- Deleting a category also removes its links.
 
 ## Services and dependencies
 
@@ -833,7 +838,7 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 
@@ -842,6 +847,7 @@ Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 - **Day & Time Blocker**, balance offers linked to the plan.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
+- **Assign Plan** shows the plans an administrator linked to the customer's category first, with a **Suggested** label; all other plans stay selectable below (see Customer categories).
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 
 ## Rules and workflow
@@ -878,7 +884,7 @@ Tap a card > **Hourly**; later **Continue Hourly Session**.
 
 Times a stay and charges it at checkout.
 
-Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-picker.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
+Screenshot (Choose category, Suggested first): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-suggested.jpg Screenshot (Running session): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-session.jpg Screenshot (Checkout): https://appsync-ai.github.io/smart-tap-docs/screenshots/billing/hourly-checkout.jpg
 
 ## Controls, fields and permissions
 
@@ -889,6 +895,7 @@ Screenshot (Choose category): https://appsync-ai.github.io/smart-tap-docs/screen
 ## Rules and workflow
 
 - Needs "Hourly Billing" on and at least one active category with slabs.
+- The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a **Suggested** label. All other active categories follow by name and can still be chosen. Search and paging work as before.
 - A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 - When the wallet cannot pay and no payment mode exists, deposit first.
 
@@ -1577,6 +1584,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
 - Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 - Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 - Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.

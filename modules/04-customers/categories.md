@@ -10,17 +10,22 @@ Manage Users > **Manage Categories**.
 
 Groups customers for filtering, offers, suggestions and automation.
 
-![Customer categories](../../screenshots/customers/categories.jpg)
+![Customer categories](../../screenshots/customers/categories.jpg) ![Attach Suggestions, Plans tab](../../screenshots/customers/attach-suggestions-plans.jpg)
 
 ## Controls, fields and permissions
 
 - Category list with customer and suggestion counts, **Add category**, edit and delete.
-- Default Menu Suggestions: items offered with one tap on New Entry for that category.
+- **Attach Suggestions** has three tabs: **Items**, **Plans** and **Hourly Billing**.
+- Items: offered with one tap on New Entry for that category (unchanged).
+- Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs.
 
 ## Rules and workflow
 
 - Category names must be unique, up to 100 characters.
 - Up to 50 suggested items per category.
+- Suggested plans and Hourly Billing categories are never required and never hide anything: they are shown first, in the order set, with a **Suggested** label. Every other plan or category stays available below them.
+- After a card tap, **Assign Plan** lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
+- Deleting a category also removes its links.
 
 ## Services and dependencies
 

@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-02
 
+- Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
 - Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 - Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
 - Fixed: a customer's History opened from the Users list no longer shows a blank "No role" page.

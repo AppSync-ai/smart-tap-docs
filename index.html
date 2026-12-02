@@ -560,18 +560,28 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Manage Users &gt; <strong>Manage Categories</strong>.</p>
 <h3>Purpose</h3>
 <p>Groups customers for filtering, offers, suggestions and automation.</p>
-<div class="shots"><a class="shot" href="screenshots/customers/categories.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/categories.jpg" alt="Customer categories"></a></div>
+<div class="shots"><a class="shot" href="screenshots/customers/categories.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/categories.jpg" alt="Customer categories"></a> <a class="shot" href="screenshots/customers/attach-suggestions-plans.jpg" target="_blank"><img loading="lazy" src="screenshots/customers/attach-suggestions-plans.jpg" alt="Attach Suggestions, Plans tab"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Category list with customer and suggestion counts, <strong>Add category</strong>, edit and delete.
 </li>
-<li>Default Menu Suggestions: items offered with one tap on New Entry for that category.
+<li><strong>Attach Suggestions</strong> has three tabs: <strong>Items</strong>, <strong>Plans</strong> and <strong>Hourly Billing</strong>.
+</li>
+<li>Items: offered with one tap on New Entry for that category (unchanged).
+</li>
+<li>Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
 <li>Category names must be unique, up to 100 characters.
 </li>
 <li>Up to 50 suggested items per category.
+</li>
+<li>Suggested plans and Hourly Billing categories are never required and never hide anything: they are shown first, in the order set, with a <strong>Suggested</strong> label. Every other plan or category stays available below them.
+</li>
+<li>After a card tap, <strong>Assign Plan</strong> lists the customer's category plans first. Starting an Hourly Billing check-in lists the category's categories first. A customer with no category sees the normal order.
+</li>
+<li>Deleting a category also removes its links.
 </li></ul>
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
@@ -784,7 +794,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Items &amp; Plans &gt; <strong>Plans</strong>.</p>
 <h3>Purpose</h3>
 <p>Token and validity memberships.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/token-validity-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-validity-form.jpg" alt="Token validity on a token plan"></a> <a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/assign-plan-suggested.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan-suggested.jpg" alt="Assign Plan with Suggested plans first"></a> <a class="shot" href="screenshots/items-plans/token-validity-form.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-validity-form.jpg" alt="Token validity on a token plan"></a> <a class="shot" href="screenshots/items-plans/plans.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plans.jpg" alt="Plan list"></a> <a class="shot" href="screenshots/items-plans/assign-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/assign-plan.jpg" alt="Assign a plan, with Block plan and Cancel plan"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li><strong>Create plan</strong>: name, description, price (for records; assigning never changes the wallet), maximum customers.
@@ -796,6 +806,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan.
 </li>
 <li>Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
+</li>
+<li><strong>Assign Plan</strong> shows the plans an administrator linked to the customer's category first, with a <strong>Suggested</strong> label; all other plans stay selectable below (see Customer categories).
 </li>
 <li><strong>Block plan</strong> / <strong>Unblock plan</strong> on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
 </li></ul>
@@ -821,7 +833,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Tap a card &gt; <strong>Hourly</strong>; later <strong>Continue Hourly Session</strong>.</p>
 <h3>Purpose</h3>
 <p>Times a stay and charges it at checkout.</p>
-<div class="shots"><a class="shot" href="screenshots/billing/hourly-picker.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-picker.jpg" alt="Choose category"></a> <a class="shot" href="screenshots/billing/hourly-session.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-session.jpg" alt="Running session"></a> <a class="shot" href="screenshots/billing/hourly-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-checkout.jpg" alt="Checkout"></a></div>
+<div class="shots"><a class="shot" href="screenshots/billing/hourly-suggested.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-suggested.jpg" alt="Choose category, Suggested first"></a> <a class="shot" href="screenshots/billing/hourly-session.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-session.jpg" alt="Running session"></a> <a class="shot" href="screenshots/billing/hourly-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-checkout.jpg" alt="Checkout"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a category to check in (search). Live timer and "if checked out now" amount.
@@ -833,6 +845,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Rules and workflow</h3>
 <ul>
 <li>Needs "Hourly Billing" on and at least one active category with slabs.
+</li>
+<li>The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a <strong>Suggested</strong> label. All other active categories follow by name and can still be chosen. Search and paging work as before.
 </li>
 <li>A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 </li>
@@ -1290,6 +1304,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-02</h3>
 <ul>
+<li>Updated: Attach Suggestions on a customer category now has Items, Plans and Hourly Billing tabs. Administrators can link plans and Hourly Billing categories; they appear first with a Suggested label in Assign Plan and at hourly check-in.
+</li>
 <li>Added: configurable token validity on token plans. Tokens expire at the end of the validity period and expired tokens cannot be used. Existing token balances never expire.
 </li>
 <li>Added: Blocked and Expired Plan Alerts. Administrators can block and unblock an assigned plan (staff cannot). At a card tap a warning and a sound appear only when the customer has no valid plan (blocked, expired, or both).
