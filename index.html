@@ -714,7 +714,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
 </li>
-<li>Day &amp; Time Settings limit only new check-ins. A running session can always be checked out.
+<li>Day &amp; Time Settings limit only new check-ins. A running session can always be checked out. A refused check-in shows <strong>Not allowed now</strong> and plays an error sound once.
 </li>
 <li>A session keeps the prices it started with, even if the category is changed.
 </li></ul>
@@ -743,7 +743,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
-<li>Day &amp; Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+<li>Day &amp; Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked. When an item is refused for its blocked days or hours, the <strong>Not allowed now</strong> warning appears and an error sound plays once.
 </li>
 <li>Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
 </li>
@@ -765,7 +765,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Tap the card of a customer who has a plan.</p>
 <h3>Purpose</h3>
 <p>Uses a plan, or skips to a normal entry.</p>
-<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/hybrid-plan-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-plan-details.jpg" alt="Hybrid plan card"></a> <a class="shot" href="screenshots/items-plans/hybrid-token-used.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-token-used.jpg" alt="Token used"></a> <a class="shot" href="screenshots/items-plans/hybrid-taps-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-taps-details.jpg" alt="Taps available, used and expired"></a> <a class="shot" href="screenshots/items-plans/hybrid-tap-used.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-tap-used.jpg" alt="Tap used"></a> <a class="shot" href="screenshots/items-plans/token-expiry-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-expiry-details.jpg" alt="Token expiry on plan cards"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
+<div class="shots"><a class="shot" href="screenshots/items-plans/plan-use.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-use.jpg" alt="Plan at a tap"></a> <a class="shot" href="screenshots/items-plans/balance-offers-sheet.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/balance-offers-sheet.jpg" alt="All balance offers"></a> <a class="shot" href="screenshots/items-plans/plan-alert.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-alert.jpg" alt="Blocked and expired warning"></a> <a class="shot" href="screenshots/items-plans/hybrid-plan-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-plan-details.jpg" alt="Hybrid plan card"></a> <a class="shot" href="screenshots/items-plans/hybrid-token-used.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-token-used.jpg" alt="Token used"></a> <a class="shot" href="screenshots/items-plans/blocked-hours-plan.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/blocked-hours-plan.jpg" alt="Plan outside allowed hours"></a> <a class="shot" href="screenshots/items-plans/blocked-hours-hourly.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/blocked-hours-hourly.jpg" alt="Hourly check-in refused"></a> <a class="shot" href="screenshots/items-plans/blocked-hours-item.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/blocked-hours-item.jpg" alt="Item refused"></a> <a class="shot" href="screenshots/items-plans/hybrid-taps-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-taps-details.jpg" alt="Taps available, used and expired"></a> <a class="shot" href="screenshots/items-plans/hybrid-tap-used.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/hybrid-tap-used.jpg" alt="Tap used"></a> <a class="shot" href="screenshots/items-plans/token-expiry-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/token-expiry-details.jpg" alt="Token expiry on plan cards"></a> <a class="shot" href="screenshots/items-plans/plan-blocked-details.jpg" target="_blank"><img loading="lazy" src="screenshots/items-plans/plan-blocked-details.jpg" alt="Plans shown as blocked and expired"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a plan when there is more than one. Plan card shows validity or tokens, last tap and linked balance offers.
@@ -815,7 +815,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Token validity (days)</strong> on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 </li>
-<li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan.
+<li><strong>Day &amp; Time Blocker</strong>, balance offers linked to the plan. When every plan of a customer is outside its allowed days or hours, an error sound plays once as Plan Details opens, and the plan shows <strong>Not allowed now</strong>.
 </li>
 <li>Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
 </li>
@@ -1331,6 +1331,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-03</h3>
 <ul>
+<li>Added: an error sound now plays when Items, Plans or Hourly Billing are refused for blocked days or hours. It is the same sound as a blocked plan, plays once per refusal, and the warning dialog and time rules are unchanged.
+</li>
 <li>Added: Hybrid plans can now be set to earn Tokens or Taps. Every qualifying purchase earns the configured number of taps, available, used and expired taps are counted separately, and unused taps expire at the daily cutoff. Existing plans are unchanged.
 </li></ul>
 <h3>2026-12-02</h3>

@@ -23,7 +23,7 @@ Prices for time based billing such as parking or gaming.
 - Charge = minutes stayed, minus grace, then rounded, then priced by slab. Beyond the last slab the last price applies.
 - A stay inside the grace period is charged the first slab.
 - Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
-- Day & Time Settings limit only new check-ins. A running session can always be checked out.
+- Day & Time Settings limit only new check-ins. A running session can always be checked out. A refused check-in shows **Not allowed now** and plays an error sound once.
 - A session keeps the prices it started with, even if the category is changed.
 
 ## Services and dependencies

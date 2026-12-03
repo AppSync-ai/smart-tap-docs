@@ -723,7 +723,7 @@ Screenshot (Hourly categories): https://appsync-ai.github.io/smart-tap-docs/scre
 - Charge = minutes stayed, minus grace, then rounded, then priced by slab. Beyond the last slab the last price applies.
 - A stay inside the grace period is charged the first slab.
 - Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
-- Day & Time Settings limit only new check-ins. A running session can always be checked out.
+- Day & Time Settings limit only new check-ins. A running session can always be checked out. A refused check-in shows **Not allowed now** and plays an error sound once.
 - A session keeps the prices it started with, even if the category is changed.
 
 ## Services and dependencies
@@ -764,7 +764,7 @@ Screenshot (Items): https://appsync-ai.github.io/smart-tap-docs/screenshots/item
 
 ## Rules and workflow
 
-- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked. When an item is refused for its blocked days or hours, the **Not allowed now** warning appears and an error sound plays once.
 - Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
 - Items without limits work as before.
 - Times are India time, taken from the server.
@@ -797,7 +797,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Hybrid plan card): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-details.jpg Screenshot (Token used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-token-used.jpg Screenshot (Taps available, used and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-taps-details.jpg Screenshot (Tap used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-tap-used.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
+Screenshot (Plan at a tap): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-use.jpg Screenshot (All balance offers): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/balance-offers-sheet.jpg Screenshot (Blocked and expired warning): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-alert.jpg Screenshot (Hybrid plan card): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-details.jpg Screenshot (Token used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-token-used.jpg Screenshot (Plan outside allowed hours): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/blocked-hours-plan.jpg Screenshot (Hourly check-in refused): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/blocked-hours-hourly.jpg Screenshot (Item refused): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/blocked-hours-item.jpg Screenshot (Taps available, used and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-taps-details.jpg Screenshot (Tap used): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-tap-used.jpg Screenshot (Token expiry on plan cards): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-expiry-details.jpg Screenshot (Plans shown as blocked and expired): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plan-blocked-details.jpg
 
 ## Controls, fields and permissions
 
@@ -851,7 +851,7 @@ Screenshot (Hybrid plan form): https://appsync-ai.github.io/smart-tap-docs/scree
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
 - Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) the **daily cutoff** time and **Redeem as**: **Tokens** or **Taps**. Both are earned per qualifying purchase and used one per card tap; Taps are shown as available taps, taps used and taps expired. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
-- **Day & Time Blocker**, balance offers linked to the plan.
+- **Day & Time Blocker**, balance offers linked to the plan. When every plan of a customer is outside its allowed days or hours, an error sound plays once as Plan Details opens, and the plan shows **Not allowed now**.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
 - **Assign Plan** shows the plans an administrator linked to the customer's category first, with a **Suggested** label; all other plans stay selectable below (see Customer categories).
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
@@ -1598,6 +1598,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-03
 
+- Added: an error sound now plays when Items, Plans or Hourly Billing are refused for blocked days or hours. It is the same sound as a blocked plan, plays once per refusal, and the warning dialog and time rules are unchanged.
 - Added: Hybrid plans can now be set to earn Tokens or Taps. Every qualifying purchase earns the configured number of taps, available, used and expired taps are counted separately, and unused taps expire at the daily cutoff. Existing plans are unchanged.
 
 ## 2026-12-02

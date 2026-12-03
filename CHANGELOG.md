@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-03
 
+- Added: an error sound now plays when Items, Plans or Hourly Billing are refused for blocked days or hours. It is the same sound as a blocked plan, plays once per refusal, and the warning dialog and time rules are unchanged.
 - Added: Hybrid plans can now be set to earn Tokens or Taps. Every qualifying purchase earns the configured number of taps, available, used and expired taps are counted separately, and unused taps expire at the daily cutoff. Existing plans are unchanged.
 
 ## 2026-12-02

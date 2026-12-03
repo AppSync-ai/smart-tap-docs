@@ -20,7 +20,7 @@ The list of things the business sells, with default prices.
 
 ## Rules and workflow
 
-- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked.
+- Day & Time Settings (optional, per item): allowed weekdays and time ranges. No time range means all day; unticked days are blocked. When an item is refused for its blocked days or hours, the **Not allowed now** warning appears and an error sound plays once.
 - Checked when the item is added: manual entry, item picker, retail session, automations and reward use. Outside the window it is refused with a message.
 - Items without limits work as before.
 - Times are India time, taken from the server.

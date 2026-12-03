@@ -18,7 +18,7 @@ Token and validity memberships.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
 - Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) the **daily cutoff** time and **Redeem as**: **Tokens** or **Taps**. Both are earned per qualifying purchase and used one per card tap; Taps are shown as available taps, taps used and taps expired. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
-- **Day & Time Blocker**, balance offers linked to the plan.
+- **Day & Time Blocker**, balance offers linked to the plan. When every plan of a customer is outside its allowed days or hours, an error sound plays once as Plan Details opens, and the plan shows **Not allowed now**.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
 - **Assign Plan** shows the plans an administrator linked to the customer's category first, with a **Suggested** label; all other plans stay selectable below (see Customer categories).
 - **Block plan** / **Unblock plan** on a plan already assigned to a customer; only an administrator can do this; staff never see the buttons and the server refuses them. A blocked plan cannot be used until it is unblocked, and the change is recorded in History.
