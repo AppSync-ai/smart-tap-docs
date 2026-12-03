@@ -4,6 +4,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-03
+
+- Added: Hybrid plans can now be set to earn Tokens or Taps. Every qualifying purchase earns the configured number of taps, available, used and expired taps are counted separately, and unused taps expire at the daily cutoff. Existing plans are unchanged.
+
 ## 2026-12-02
 
 - Updated: the mobile number is now optional for customers registered with an NFC card (in-house cards and walk-ins). It can be added later; OTP registration still needs one, and outward OTP does not apply to customers with no number.

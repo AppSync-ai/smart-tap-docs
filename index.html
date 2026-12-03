@@ -784,7 +784,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>A blocked plan shows a <strong>Blocked</strong> label, cannot be used, and its place cannot be renewed over until it is unblocked.
 </li>
-<li>Hybrid plans show <strong>N tokens available now</strong> and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows <strong>Tokens left today</strong>.
+<li>Hybrid plans show <strong>N tokens available now</strong> and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows <strong>Tokens left today</strong>. A Hybrid plan set to Taps says <strong>taps</strong> instead, and also shows taps used and, when some ran out unused at the cutoff, taps expired.
 </li>
 <li>Token plans with a validity show <strong>valid till</strong> (or <strong>expired</strong>) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 </li>
@@ -811,7 +811,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Type: <strong>Token-Based</strong> (number of tokens) or <strong>Validity-Based</strong> (days; taps unlimited, 1 per day or limited).
 </li>
-<li>Type <strong>Hybrid</strong>: a timed plan whose tokens are earned by buying. Set the price, <strong>tokens earned per qualifying purchase</strong>, the <strong>duration</strong> (7, 14, 31 or custom days) and the <strong>daily token cutoff</strong> time. It works with the Day &amp; Time Blocker and customer limit like other plans. See Rules below.
+<li>Type <strong>Hybrid</strong>: a timed plan whose tokens are earned by buying. Set the price, <strong>tokens earned per qualifying purchase</strong>, the <strong>duration</strong> (7, 14, 31 or custom days) the <strong>daily cutoff</strong> time and <strong>Redeem as</strong>: <strong>Tokens</strong> or <strong>Taps</strong>. Both are earned per qualifying purchase and used one per card tap; Taps are shown as available taps, taps used and taps expired. It works with the Day &amp; Time Blocker and customer limit like other plans. See Rules below.
 </li>
 <li><strong>Token validity (days)</strong> on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 </li>
@@ -833,7 +833,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
 </li>
-<li>Existing validity and token plans are not changed by Hybrid plans.
+<li>Taps follow the same rules as tokens: each qualifying purchase earns the configured number of taps, even after earlier taps are used up. Unused taps expire at the daily cutoff and are never carried forward. Available, used and expired taps are counted separately.
+</li>
+<li>Existing hybrid plans stay on Tokens. Existing validity and token plans are not changed by Hybrid plans.
 </li></ul>
 <ul>
 <li>One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
@@ -1327,6 +1329,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-03</h3>
+<ul>
+<li>Added: Hybrid plans can now be set to earn Tokens or Taps. Every qualifying purchase earns the configured number of taps, available, used and expired taps are counted separately, and unused taps expire at the daily cutoff. Existing plans are unchanged.
+</li></ul>
 <h3>2026-12-02</h3>
 <ul>
 <li>Updated: the mobile number is now optional for customers registered with an NFC card (in-house cards and walk-ins). It can be added later; OTP registration still needs one, and outward OTP does not apply to customers with no number.

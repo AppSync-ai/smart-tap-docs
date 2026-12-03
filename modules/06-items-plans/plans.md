@@ -16,7 +16,7 @@ Token and validity memberships.
 
 - **Create plan**: name, description, price (for records; assigning never changes the wallet), maximum customers.
 - Type: **Token-Based** (number of tokens) or **Validity-Based** (days; taps unlimited, 1 per day or limited).
-- Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) and the **daily token cutoff** time. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
+- Type **Hybrid**: a timed plan whose tokens are earned by buying. Set the price, **tokens earned per qualifying purchase**, the **duration** (7, 14, 31 or custom days) the **daily cutoff** time and **Redeem as**: **Tokens** or **Taps**. Both are earned per qualifying purchase and used one per card tap; Taps are shown as available taps, taps used and taps expired. It works with the Day & Time Blocker and customer limit like other plans. See Rules below.
 - **Token validity (days)** on a Token-Based plan: optional. Tokens expire at the end of that many days after the plan is assigned (server date). Blank means the tokens never expire. It applies to plans assigned from then on; tokens already assigned keep their dates and balances.
 - **Day & Time Blocker**, balance offers linked to the plan.
 - Edit, delete, assign, cancel (separate permissions). Block and unblock are for administrators only.
@@ -29,7 +29,8 @@ Token and validity memberships.
 - Tokens are earned only when a saved purchase contains an item attached to the customer's Customer Category (Attach Suggestions > Items). Each such purchase earns the plan's tokens once, whatever the quantity, and earns again for every later qualifying purchase, even after earlier tokens are used up. Purchases from New Entry, automated entries and Retail bills count.
 - Each qualifying purchase also moves the end of the plan out to the purchase date plus the plan duration, if that is later. No qualifying purchase means no tokens and no extension. An expired, blocked or cancelled hybrid plan earns nothing.
 - Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
-- Existing validity and token plans are not changed by Hybrid plans.
+- Taps follow the same rules as tokens: each qualifying purchase earns the configured number of taps, even after earlier taps are used up. Unused taps expire at the daily cutoff and are never carried forward. Available, used and expired taps are counted separately.
+- Existing hybrid plans stay on Tokens. Existing validity and token plans are not changed by Hybrid plans.
 
 - One token is used on every card tap; a validity plan records an attendance entry and no money or token is deducted.
 - A plan at its maximum cannot be assigned to more customers; cancelled, expired or used up memberships free a place.

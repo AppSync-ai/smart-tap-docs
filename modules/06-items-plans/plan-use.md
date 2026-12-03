@@ -24,7 +24,7 @@ Uses a plan, or skips to a normal entry.
 - Blocked and expired plan alerts: when the customer has no valid plan (a plan that is active and not blocked), a warning is shown and a sound plays, then Plan Details opens as usual. If the customer has any valid plan, nothing is shown.
 - Blocked plans show a **Plan blocked** warning and a low three-beep sound. Expired plans show **Plan expired** and a soft two-note sound. If both apply, one combined **Plan blocked and expired** warning is shown with the blocked sound.
 - A blocked plan shows a **Blocked** label, cannot be used, and its place cannot be renewed over until it is unblocked.
-- Hybrid plans show **N tokens available now** and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows **Tokens left today**.
+- Hybrid plans show **N tokens available now** and the date the plan is valid till. With no tokens the plan cannot be used and the message says to buy a suggested item; using a token shows **Tokens left today**. A Hybrid plan set to Taps says **taps** instead, and also shows taps used and, when some ran out unused at the cutoff, taps expired.
 - Token plans with a validity show **valid till** (or **expired**) beside the tokens left. An expired token plan cannot be used; its unused tokens stay recorded but can no longer be redeemed, and the Plan expired warning applies when no valid plan is left.
 - Refusals: plan blocked, tokens finished, plan expired, daily limit reached, outside allowed days or times, plan deleted.
 
