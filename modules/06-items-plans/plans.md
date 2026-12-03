@@ -10,7 +10,7 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-![Hybrid plan form](../../screenshots/items-plans/hybrid-plan-form.jpg) ![Assign Plan with Suggested plans first](../../screenshots/items-plans/assign-plan-suggested.jpg) ![Token validity on a token plan](../../screenshots/items-plans/token-validity-form.jpg) ![Plan list](../../screenshots/items-plans/plans.jpg) ![Assign a plan, with Block plan and Cancel plan](../../screenshots/items-plans/assign-plan.jpg)
+![Hybrid plan form](../../screenshots/items-plans/hybrid-plan-form.jpg) ![Hybrid plan set to Taps](../../screenshots/items-plans/hybrid-taps-form.jpg) ![Assign Plan with Suggested plans first](../../screenshots/items-plans/assign-plan-suggested.jpg) ![Token validity on a token plan](../../screenshots/items-plans/token-validity-form.jpg) ![Plan list](../../screenshots/items-plans/plans.jpg) ![Assign a plan, with Block plan and Cancel plan](../../screenshots/items-plans/assign-plan.jpg)
 
 ## Controls, fields and permissions
 

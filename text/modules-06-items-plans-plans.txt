@@ -12,7 +12,7 @@ Items & Plans > **Plans**.
 
 Token and validity memberships.
 
-Screenshot (Hybrid plan form): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-form.jpg Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
+Screenshot (Hybrid plan form): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-plan-form.jpg Screenshot (Hybrid plan set to Taps): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/hybrid-taps-form.jpg Screenshot (Assign Plan with Suggested plans first): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan-suggested.jpg Screenshot (Token validity on a token plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/token-validity-form.jpg Screenshot (Plan list): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/plans.jpg Screenshot (Assign a plan, with Block plan and Cancel plan): https://appsync-ai.github.io/smart-tap-docs/screenshots/items-plans/assign-plan.jpg
 
 ## Controls, fields and permissions
 

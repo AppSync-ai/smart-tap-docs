@@ -10,7 +10,7 @@ Tap the card of a customer who has a plan.
 
 Uses a plan, or skips to a normal entry.
 
-![Plan at a tap](../../screenshots/items-plans/plan-use.jpg) ![All balance offers](../../screenshots/items-plans/balance-offers-sheet.jpg) ![Blocked and expired warning](../../screenshots/items-plans/plan-alert.jpg) ![Hybrid plan card](../../screenshots/items-plans/hybrid-plan-details.jpg) ![Token used](../../screenshots/items-plans/hybrid-token-used.jpg) ![Token expiry on plan cards](../../screenshots/items-plans/token-expiry-details.jpg) ![Plans shown as blocked and expired](../../screenshots/items-plans/plan-blocked-details.jpg)
+![Plan at a tap](../../screenshots/items-plans/plan-use.jpg) ![All balance offers](../../screenshots/items-plans/balance-offers-sheet.jpg) ![Blocked and expired warning](../../screenshots/items-plans/plan-alert.jpg) ![Hybrid plan card](../../screenshots/items-plans/hybrid-plan-details.jpg) ![Token used](../../screenshots/items-plans/hybrid-token-used.jpg) ![Taps available, used and expired](../../screenshots/items-plans/hybrid-taps-details.jpg) ![Tap used](../../screenshots/items-plans/hybrid-tap-used.jpg) ![Token expiry on plan cards](../../screenshots/items-plans/token-expiry-details.jpg) ![Plans shown as blocked and expired](../../screenshots/items-plans/plan-blocked-details.jpg)
 
 ## Controls, fields and permissions
 
