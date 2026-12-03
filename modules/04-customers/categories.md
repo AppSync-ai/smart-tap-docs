@@ -19,6 +19,10 @@ Groups customers for filtering, offers, suggestions and automation.
 - Items: offered with one tap on New Entry for that category (unchanged).
 - Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs. Each of these tabs has a search box like the Items tab: type to filter the list below it by name. The suggested list at the top stays as it is, anything you picked stays picked when you search, clear the search or switch tabs, and the order and Save work as before.
 
+![Search on the Items tab](../../screenshots/customers/suggestions-search-items.png)
+![Search on the Plans tab](../../screenshots/customers/suggestions-search-plans.png)
+![Search on the Hourly Billing tab](../../screenshots/customers/suggestions-search-hourly.png)
+
 ## Rules and workflow
 
 - Category names must be unique, up to 100 characters.
