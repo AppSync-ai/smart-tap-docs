@@ -17,7 +17,7 @@ Groups customers for filtering, offers, suggestions and automation.
 - Category list with customer and suggestion counts, **Add category**, edit and delete.
 - **Attach Suggestions** has three tabs: **Items**, **Plans** and **Hourly Billing**.
 - Items: offered with one tap on New Entry for that category (unchanged).
-- Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs.
+- Plans and Hourly Billing (administrators only): choose which plans and Hourly Billing categories to suggest for the category, and set their order with the arrow buttons. Staff do not see these two tabs. Each of these tabs has a search box like the Items tab: type to filter the list below it by name. The suggested list at the top stays as it is, anything you picked stays picked when you search, clear the search or switch tabs, and the order and Save work as before.
 
 ## Rules and workflow
 
