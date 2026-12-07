@@ -30,6 +30,9 @@ Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/scre
 - A check-in is saved completely or not at all, with a retry message on failure.
 - **Check Out**: the customer enters mobile and digits to open the ticket, then taps **Request Check Out**. Time and charge keep running until staff confirm payment.
 - **Parking Desk** (side menu, needs Hourly Billing permission): running vehicles with requests first, 20 per page, search by digits or mobile (press **Search**), current amount, **Cash** or **PhonePe QR** (recorded under the PhonePe or UPI payment mode). The amount is worked out again at confirmation; if it changed, staff confirm again. A session can be paid only once.
+- **Cancel Request** on the ticket takes back a request sent by mistake, until payment. Time and charge are unaffected.
+- **Staff alert** (app, while it is open): a new request shows a dialog on any screen with the phone's notification sound, for accounts with Hourly Billing permission. **Open Parking Desk** goes to the desk; **Later** closes it. Several requests share one dialog with a count, and it closes when they are paid or cancelled. Requests made while the app was closed show when it is next opened. There is no alert while the app is closed or in the background.
+- On the desk, a new request that the current page or search does not show gets a **New check out request. Show** button.
 - A paid ticket carries a red **PAID** stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 - The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
 - An unknown or damaged link, or a deleted business, shows "This parking link is not valid".

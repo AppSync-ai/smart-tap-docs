@@ -2,6 +2,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-08
+
+- Parking: customers can cancel a checkout request; staff get an in-app alert with sound on any screen.
+
 ## 2026-12-07
 
 - Paid bills show a PAID stamp; the parking ticket shows it live with animation and sound.

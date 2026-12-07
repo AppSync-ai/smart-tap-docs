@@ -366,6 +366,12 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Parking Desk</strong> (side menu, needs Hourly Billing permission): running vehicles with requests first, 20 per page, search by digits or mobile (press <strong>Search</strong>), current amount, <strong>Cash</strong> or <strong>PhonePe QR</strong> (recorded under the PhonePe or UPI payment mode). The amount is worked out again at confirmation; if it changed, staff confirm again. A session can be paid only once.
 </li>
+<li><strong>Cancel Request</strong> on the ticket takes back a request sent by mistake, until payment. Time and charge are unaffected.
+</li>
+<li><strong>Staff alert</strong> (app, while it is open): a new request shows a dialog on any screen with the phone's notification sound, for accounts with Hourly Billing permission. <strong>Open Parking Desk</strong> goes to the desk; <strong>Later</strong> closes it. Several requests share one dialog with a count, and it closes when they are paid or cancelled. Requests made while the app was closed show when it is next opened. There is no alert while the app is closed or in the background.
+</li>
+<li>On the desk, a new request that the current page or search does not show gets a <strong>New check out request. Show</strong> button.
+</li>
 <li>A paid ticket carries a red <strong>PAID</strong> stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 </li>
 <li>The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
@@ -1393,6 +1399,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-08</h3>
+<ul>
+<li>Parking: customers can cancel a checkout request; staff get an in-app alert with sound on any screen.
+</li></ul>
 <h3>2026-12-07</h3>
 <ul>
 <li>Paid bills show a PAID stamp; the parking ticket shows it live with animation and sound.
