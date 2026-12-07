@@ -483,7 +483,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <ul>
 <li>Tabs: <strong>NFC Card</strong>, <strong>Face Recognition</strong>, <strong>Scan QR</strong> (each shown only when enabled and permitted).
 </li>
-<li>OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission).
+<li>OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission). After the OTP, when Hourly Billing is on and permitted, the app asks: New Entry or Hourly Billing (see Billing &gt; Hourly).
 </li>
 <li><strong>Last transaction</strong> card: amount, customer, balance, loyalty points and remark of the latest entry.
 </li>
@@ -858,10 +858,11 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h2>Hourly check-in and checkout</h2>
 <p><strong>Module:</strong> Billing. <strong>Screen:</strong> Hourly check-in and checkout. <strong>Status:</strong> Implemented.</p>
 <h3>Navigation path</h3>
-<p>Tap a card &gt; <strong>Hourly</strong>; later <strong>Continue Hourly Session</strong>.</p>
+<p>Tap a card &gt; <strong>Hourly</strong>; later <strong>Continue Hourly Session</strong>. Without the card: <strong>Make Entry</strong> &gt; <strong>OTP Verification</strong> &gt; verify &gt; <strong>Hourly Billing Session</strong> or <strong>Continue Hourly Session</strong>.</p>
 <h3>Purpose</h3>
 <p>Times a stay and charges it at checkout.</p>
 <div class="shots"><a class="shot" href="screenshots/billing/hourly-suggested.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-suggested.jpg" alt="Choose category, Suggested first"></a> <a class="shot" href="screenshots/billing/hourly-session.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-session.jpg" alt="Running session"></a> <a class="shot" href="screenshots/billing/hourly-checkout.jpg" target="_blank"><img loading="lazy" src="screenshots/billing/hourly-checkout.jpg" alt="Checkout"></a></div>
+<div class="shots"><a class="shot" href="screenshots/billing/otp-choice.png" target="_blank"><img loading="lazy" src="screenshots/billing/otp-choice.png" alt="Choice after OTP"></a> <a class="shot" href="screenshots/billing/otp-hourly-session.png" target="_blank"><img loading="lazy" src="screenshots/billing/otp-hourly-session.png" alt="Session opened without a card"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Choose a category to check in (search). Live timer and "if checked out now" amount.
@@ -880,6 +881,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>A category outside its allowed days or times refuses check-in with a message; checkout is never blocked by it.
 </li>
+<li><strong>Without the card (OTP):</strong> needs Hourly Billing and Make Entry via OTP switched on, a signed-in login with the Make Entry, OTP entry and Hourly Billing permissions, and the customer's registered mobile. One OTP opens either one New Entry or one Hourly check-in or continue, never both. The session carries no card; categories, day and time limits, checkout, payment, receipts and SMS settings are the same as with a card.
+</li>
 <li>When the wallet cannot pay and no payment mode exists, deposit first.
 </li></ul>
 <h3>Services and dependencies</h3>
@@ -887,7 +890,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>A customer can have only one running hourly session (and one retail session) at a time.</p>
 <h3>Last updated</h3>
-<p>2026-12-02</p>
+<p>2026-12-07</p>
 </section>
 <section id="modules-07-billing-qr-checkout">
 <h2>QR checkout</h2>
@@ -1332,6 +1335,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-07</h3>
+<ul>
+<li>Added: a customer verified by OTP can check in to Hourly Billing, or continue a running session, without a card. One OTP serves one New Entry or one Hourly operation. Needs the server update and an app build after 3.7.
+</li></ul>
 <h3>2026-12-03</h3>
 <ul>
 <li>Added: search boxes on the Plans and Hourly Billing tabs of Attach Suggestions. Typing filters the list by name; picked suggestions, their order and Save are not affected.

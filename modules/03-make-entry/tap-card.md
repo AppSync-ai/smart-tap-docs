@@ -15,7 +15,7 @@ Identifies the customer, then opens the right next step.
 ## Controls, fields and permissions
 
 - Tabs: **NFC Card**, **Face Recognition**, **Scan QR** (each shown only when enabled and permitted).
-- OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission).
+- OTP verification option for customers without their card, when "Make Entry via OTP" is on (needs the OTP entry permission). After the OTP, when Hourly Billing is on and permitted, the app asks: New Entry or Hourly Billing (see Billing > Hourly).
 - **Last transaction** card: amount, customer, balance, loyalty points and remark of the latest entry.
 - **Back**.
 
