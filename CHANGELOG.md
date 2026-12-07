@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-07
 
+- Added: parking check-out. Customers find their ticket by mobile and the last 4 digits and request check out; staff see it live on the new Parking Desk and confirm Cash or PhonePe QR. Charges run until confirmation. Check-in now asks only for the 4 digits and mobile. Parking Desk in the app menu needs a build after 3.7.
 - Fixed: parking check-in is saved as one unit, so a database failure leaves nothing half-done; the customer sees a retry message, and a ticket that failed to open is recovered by sending the same form again.
 - Added: parking check-in from the Parking QR page. The customer picks the vehicle type, enters vehicle and mobile number without OTP and gets a digital parking ticket; one running session per vehicle. Check-out stays with the staff.
 - Added: Parking QR. A common QR per business, previewed, downloaded and printed from the side menu (new permission Manage Parking QR), opening a browser page with Check In and Check Out; the two actions themselves are not built yet. Needs the server update, sql/parking_qr.sql and an app build after 3.7.

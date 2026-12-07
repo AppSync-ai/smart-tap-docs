@@ -311,7 +311,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Tiles: <strong>Make Entry</strong>, <strong>History Check</strong>, <strong>Manage Users</strong>, <strong>Items &amp; Plans</strong>, <strong>Export Reports</strong>, <strong>Balance, Offers &amp; Loyalty</strong>, <strong>Staff Accounts</strong>, <strong>Settings</strong>.
 </li>
-<li>Side menu: <strong>Parking QR</strong> (with its permission, see <a href="#modules-02-home-parking-qr">Parking QR</a>), <strong>Update App</strong>, <strong>Logout</strong>.
+<li>Side menu: <strong>Parking Desk</strong> (Hourly Billing), <strong>Parking QR</strong> (with its permission, see <a href="#modules-02-home-parking-qr">Parking QR</a>), <strong>Update App</strong>, <strong>Logout</strong>.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
@@ -334,12 +334,12 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </section>
 <section id="modules-02-home-parking-qr">
 <h2>Parking QR</h2>
-<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code> and <code>sql/parking_vehicles.sql</code> tables and, for the app screen, a build after 3.7.</p>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code>, <code>sql/parking_vehicles.sql</code> and <code>sql/parking_checkout.sql</code> changes and, for the app screen, a build after 3.7.</p>
 <h3>Navigation path</h3>
 <p>Home, side menu, <strong>Parking QR</strong>.</p>
 <h3>Purpose</h3>
 <p>One common QR that parking customers scan to open the business's parking page in their phone browser.</p>
-<div class="shots"><a class="shot" href="screenshots/parking/parking-qr.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-qr.png" alt="Parking QR screen"></a> <a class="shot" href="screenshots/parking/customer-page.png" target="_blank"><img loading="lazy" src="screenshots/parking/customer-page.png" alt="Customer parking page"></a> <a class="shot" href="screenshots/parking/check-in-form.png" target="_blank"><img loading="lazy" src="screenshots/parking/check-in-form.png" alt="Check in form"></a> <a class="shot" href="screenshots/parking/parking-ticket.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-ticket.png" alt="Parking ticket"></a></div>
+<div class="shots"><a class="shot" href="screenshots/parking/parking-qr.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-qr.png" alt="Parking QR screen"></a> <a class="shot" href="screenshots/parking/customer-page.png" target="_blank"><img loading="lazy" src="screenshots/parking/customer-page.png" alt="Customer parking page"></a> <a class="shot" href="screenshots/parking/check-in-form.png" target="_blank"><img loading="lazy" src="screenshots/parking/check-in-form.png" alt="Check in form"></a> <a class="shot" href="screenshots/parking/checkout-requested.png" target="_blank"><img loading="lazy" src="screenshots/parking/checkout-requested.png" alt="Check out requested"></a> <a class="shot" href="screenshots/parking/parking-desk.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-desk.png" alt="Parking Desk"></a> <a class="shot" href="screenshots/parking/ticket-paid.png" target="_blank"><img loading="lazy" src="screenshots/parking/ticket-paid.png" alt="Paid ticket"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Preview of the sign: business name, QR, "Scan to Check In or Check Out".
@@ -356,17 +356,17 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Opening the page creates no customer, session or payment.
 </li>
-<li><strong>Check In</strong>: vehicle type (the active Hourly Billing categories with prices), vehicle number and mobile. No OTP and no verification SMS. Hourly Billing must be switched on.
+<li><strong>Check In</strong>: vehicle type (active Hourly Billing categories with prices), the last 4 digits of the vehicle number and the mobile number. No OTP. Hourly Billing must be switched on.
 </li>
-<li>The parking time starts at once (server time) and the price rules are frozen into the session. The customer gets a ticket page with the vehicle number, entry time, running amount and a check-out QR.
+<li>A guest is identified by business, mobile and vehicle digits together; the same combination cannot be checked in twice. The same digits with another mobile is a separate record. A typed mobile never opens an existing customer account.
 </li>
-<li>One running session per vehicle number per business; spaces and dashes are ignored.
+<li>A check-in is saved completely or not at all, with a retry message on failure.
 </li>
-<li>A check-in is saved completely or not at all. If it fails, the form stays filled with a retry message. If it was saved but the ticket could not be opened, sending the same form again opens that session's ticket; it never creates a second one.
+<li><strong>Check Out</strong>: the customer enters mobile and digits to open the ticket, then taps <strong>Request Check Out</strong>. Time and charge keep running until staff confirm payment.
 </li>
-<li>Each vehicle gets its own guest customer record (named by the vehicle number, no card, no mobile). The typed mobile is kept on the session only and never opens an existing customer account.
+<li><strong>Parking Desk</strong> (side menu, needs Hourly Billing permission): running vehicles with requests first, search by digits or mobile, current amount, <strong>Cash</strong> or <strong>PhonePe QR</strong> (recorded under the PhonePe or UPI payment mode). The amount is worked out again at confirmation; if it changed, staff confirm again. A session can be paid only once.
 </li>
-<li>Staff check the vehicle out with the existing Hourly Billing flow (scan the ticket QR or use the ticket number).
+<li>The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
 </li>
 <li>An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
 </li>
@@ -377,7 +377,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>Online check-out and payment are not built yet: Check Out asks the customer to see the parking staff. The mobile and vehicle number are not verified, so anyone with the link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
+<p>No online payment and no exit pass yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
 <h3>Last updated</h3>
 <p>2026-12-07</p>
 </section>
@@ -1393,6 +1393,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-07</h3>
 <ul>
+<li>Added: parking check-out. Customers find their ticket by mobile and the last 4 digits and request check out; staff see it live on the new Parking Desk and confirm Cash or PhonePe QR. Charges run until confirmation. Check-in now asks only for the 4 digits and mobile. Parking Desk in the app menu needs a build after 3.7.
+</li>
 <li>Fixed: parking check-in is saved as one unit, so a database failure leaves nothing half-done; the customer sees a retry message, and a ticket that failed to open is recovered by sending the same form again.
 </li>
 <li>Added: parking check-in from the Parking QR page. The customer picks the vehicle type, enters vehicle and mobile number without OTP and gets a digital parking ticket; one running session per vehicle. Check-out stays with the staff.

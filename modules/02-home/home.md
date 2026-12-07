@@ -16,7 +16,7 @@ Starting point for every task.
 
 - Counters (admin only): **Customers Today** and **Total Sale**. Attendance-type businesses show "Users Today" and no sale card.
 - Tiles: **Make Entry**, **History Check**, **Manage Users**, **Items & Plans**, **Export Reports**, **Balance, Offers & Loyalty**, **Staff Accounts**, **Settings**.
-- Side menu: **Parking QR** (with its permission, see [Parking QR](parking-qr.md)), **Update App**, **Logout**.
+- Side menu: **Parking Desk** (Hourly Billing), **Parking QR** (with its permission, see [Parking QR](parking-qr.md)), **Update App**, **Logout**.
 
 ## Rules and workflow
 
