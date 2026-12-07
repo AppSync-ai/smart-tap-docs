@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-07
 
+- Fixed: Hybrid plans earn tokens or taps only for purchases made on the allowed days and hours and before that day's cutoff, and they expire at that same cutoff. A later purchase no longer earns rewards for the next day. Earlier rewards are not changed.
 - Added: a customer verified by OTP can check in to Hourly Billing, or continue a running session, without a card. One OTP serves one New Entry or one Hourly operation. Needs the server update and an app build after 3.7.
 
 ## 2026-12-03

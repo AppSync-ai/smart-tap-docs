@@ -27,8 +27,12 @@ Token and validity memberships.
 
 - Hybrid plans: active the moment they are assigned, with no tokens at first.
 - Tokens are earned only when a saved purchase contains an item attached to the customer's Customer Category (Attach Suggestions > Items). Each such purchase earns the plan's tokens once, whatever the quantity, and earns again for every later qualifying purchase, even after earlier tokens are used up. Purchases from New Entry, automated entries and Retail bills count.
-- Each qualifying purchase also moves the end of the plan out to the purchase date plus the plan duration, if that is later. No qualifying purchase means no tokens and no extension. An expired, blocked or cancelled hybrid plan earns nothing.
-- Tokens are used one per card tap, the one expiring first. Unused tokens expire at the daily cutoff and are never carried forward. If a sale is deleted in History, its tokens are removed.
+- A purchase earns only if it is made on the plan's allowed days and hours (Day & Time Blocker) and strictly before that day's cutoff, judged by the server's India time when the purchase is saved. At or after the cutoff nothing is earned, also not for the next day. Such a purchase is still saved and charged as usual.
+
+![Cutoff rules on the plan form](../../screenshots/items-plans/hybrid-cutoff-rules.png)
+
+- Each purchase that earns also moves the end of the plan out to the purchase date plus the plan duration, if that is later. A purchase that earns nothing does not extend the plan. An expired, blocked or cancelled hybrid plan earns nothing.
+- Tokens are used one per card tap, the one expiring first. Unused tokens expire at the cutoff on the day they were earned and are never carried forward. If a sale is deleted in History, its tokens are removed.
 - Taps follow the same rules as tokens: each qualifying purchase earns the configured number of taps, even after earlier taps are used up. Unused taps expire at the daily cutoff and are never carried forward. Available, used and expired taps are counted separately.
 - Existing hybrid plans stay on Tokens. Existing validity and token plans are not changed by Hybrid plans.
 
@@ -46,4 +50,4 @@ Plan price is informational only; no payment is collected on assignment.
 
 ## Last updated
 
-2026-12-02
+2026-12-07
