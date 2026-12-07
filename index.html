@@ -334,12 +334,12 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </section>
 <section id="modules-02-home-parking-qr">
 <h2>Parking QR</h2>
-<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code> table and an app build after 3.7.</p>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code> and <code>sql/parking_vehicles.sql</code> tables and, for the app screen, a build after 3.7.</p>
 <h3>Navigation path</h3>
 <p>Home, side menu, <strong>Parking QR</strong>.</p>
 <h3>Purpose</h3>
 <p>One common QR that parking customers scan to open the business's parking page in their phone browser.</p>
-<div class="shots"><a class="shot" href="screenshots/parking/parking-qr.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-qr.png" alt="Parking QR screen"></a> <a class="shot" href="screenshots/parking/customer-page.png" target="_blank"><img loading="lazy" src="screenshots/parking/customer-page.png" alt="Customer parking page"></a></div>
+<div class="shots"><a class="shot" href="screenshots/parking/parking-qr.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-qr.png" alt="Parking QR screen"></a> <a class="shot" href="screenshots/parking/customer-page.png" target="_blank"><img loading="lazy" src="screenshots/parking/customer-page.png" alt="Customer parking page"></a> <a class="shot" href="screenshots/parking/check-in-form.png" target="_blank"><img loading="lazy" src="screenshots/parking/check-in-form.png" alt="Check in form"></a> <a class="shot" href="screenshots/parking/parking-ticket.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-ticket.png" alt="Parking ticket"></a></div>
 <h3>Controls, fields and permissions</h3>
 <ul>
 <li>Preview of the sign: business name, QR, "Scan to Check In or Check Out".
@@ -356,6 +356,16 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Opening the page creates no customer, session or payment.
 </li>
+<li><strong>Check In</strong>: vehicle type (the active Hourly Billing categories with prices), vehicle number and mobile. No OTP and no verification SMS. Hourly Billing must be switched on.
+</li>
+<li>The parking time starts at once (server time) and the price rules are frozen into the session. The customer gets a ticket page with the vehicle number, entry time, running amount and a check-out QR.
+</li>
+<li>One running session per vehicle number per business; spaces and dashes are ignored.
+</li>
+<li>Each vehicle gets its own guest customer record (named by the vehicle number, no card, no mobile). The typed mobile is kept on the session only and never opens an existing customer account.
+</li>
+<li>Staff check the vehicle out with the existing Hourly Billing flow (scan the ticket QR or use the ticket number).
+</li>
 <li>An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
 </li>
 <li>The printed sign carries the business name only, not the business mobile number.
@@ -365,7 +375,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>Online check-in and check-out are not built yet: both buttons ask the customer to see the parking staff. There is no way yet to replace a business's code from the app.</p>
+<p>Online check-out and payment are not built yet: Check Out asks the customer to see the parking staff. The mobile and vehicle number are not verified, so anyone with the link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
 <h3>Last updated</h3>
 <p>2026-12-07</p>
 </section>
@@ -1381,6 +1391,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-07</h3>
 <ul>
+<li>Added: parking check-in from the Parking QR page. The customer picks the vehicle type, enters vehicle and mobile number without OTP and gets a digital parking ticket; one running session per vehicle. Check-out stays with the staff.
+</li>
 <li>Added: Parking QR. A common QR per business, previewed, downloaded and printed from the side menu (new permission Manage Parking QR), opening a browser page with Check In and Check Out; the two actions themselves are not built yet. Needs the server update, sql/parking_qr.sql and an app build after 3.7.
 </li>
 <li>Fixed: Hybrid plans earn tokens or taps only for purchases made on the allowed days and hours and before that day's cutoff, and they expire at that same cutoff. A later purchase no longer earns rewards for the next day. Earlier rewards are not changed.

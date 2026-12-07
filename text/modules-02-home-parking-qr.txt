@@ -2,7 +2,7 @@
 
 # Parking QR
 
-**Module:** Home. **Screen:** Parking QR. **Status:** Implemented. Needs the server update, the `sql/parking_qr.sql` table and an app build after 3.7.
+**Module:** Home. **Screen:** Parking QR. **Status:** Implemented. Needs the server update, the `sql/parking_qr.sql` and `sql/parking_vehicles.sql` tables and, for the app screen, a build after 3.7.
 
 ## Navigation path
 
@@ -12,7 +12,7 @@ Home, side menu, **Parking QR**.
 
 One common QR that parking customers scan to open the business's parking page in their phone browser.
 
-Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/parking-qr.png Screenshot (Customer parking page): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/customer-page.png
+Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/parking-qr.png Screenshot (Customer parking page): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/customer-page.png Screenshot (Check in form): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/check-in-form.png Screenshot (Parking ticket): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/parking-ticket.png
 
 ## Controls, fields and permissions
 
@@ -25,6 +25,11 @@ Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/scre
 
 - Each business has one fixed code, so every download or reprint leads to the same page.
 - Opening the page creates no customer, session or payment.
+- **Check In**: vehicle type (the active Hourly Billing categories with prices), vehicle number and mobile. No OTP and no verification SMS. Hourly Billing must be switched on.
+- The parking time starts at once (server time) and the price rules are frozen into the session. The customer gets a ticket page with the vehicle number, entry time, running amount and a check-out QR.
+- One running session per vehicle number per business; spaces and dashes are ignored.
+- Each vehicle gets its own guest customer record (named by the vehicle number, no card, no mobile). The typed mobile is kept on the session only and never opens an existing customer account.
+- Staff check the vehicle out with the existing Hourly Billing flow (scan the ticket QR or use the ticket number).
 - An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
 - The printed sign carries the business name only, not the business mobile number.
 - Session bill QR codes are unchanged.
@@ -35,7 +40,7 @@ Needs an internet connection and the Smart Tap online service.
 
 ## Limitations
 
-Online check-in and check-out are not built yet: both buttons ask the customer to see the parking staff. There is no way yet to replace a business's code from the app.
+Online check-out and payment are not built yet: Check Out asks the customer to see the parking staff. The mobile and vehicle number are not verified, so anyone with the link can check a vehicle in. There is no way yet to replace a business's code from the app.
 
 ## Last updated
 
