@@ -23,6 +23,7 @@
 ### Home
 
 - [Home dashboard and side menu](modules/02-home/home.md): Starting point for every task.
+- [Parking QR](modules/02-home/parking-qr.md): A common QR customers scan to open the parking page.
 
 ### Make Entry
 

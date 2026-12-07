@@ -12,6 +12,7 @@ Status words used throughout: Implemented, Pending, Not supported, Not verified.
 - [Permissions, no-internet screen and error reports](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-device.txt)
 - [Subscription, demo and app updates](https://appsync-ai.github.io/smart-tap-docs/text/modules-01-access-renewal-demo.txt)
 - [Home dashboard and side menu](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt)
+- [Parking QR](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt)
 - [Automatic entries on a card tap](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-automation.txt)
 - [Face recognition](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-face-recognition.txt)
 - [New entry (deposit and sale)](https://appsync-ai.github.io/smart-tap-docs/text/modules-03-make-entry-new-entry.txt)

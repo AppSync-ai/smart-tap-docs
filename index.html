@@ -37,6 +37,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <a href="#modules-01-access-renewal-demo" data-page="modules-01-access-renewal-demo">Subscription, demo and app updates</a>
 <div class="grp">Home</div>
 <a href="#modules-02-home-home" data-page="modules-02-home-home">Home dashboard and side menu</a>
+<a href="#modules-02-home-parking-qr" data-page="modules-02-home-parking-qr">Parking QR</a>
 <div class="grp">Make Entry</div>
 <a href="#modules-03-make-entry-automation" data-page="modules-03-make-entry-automation">Automatic entries on a card tap</a>
 <a href="#modules-03-make-entry-face-recognition" data-page="modules-03-make-entry-face-recognition">Face recognition</a>
@@ -106,6 +107,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h4>Home</h4>
 <ul>
 <li><a href="#modules-02-home-home">Home dashboard and side menu</a>: Starting point for every task.
+</li>
+<li><a href="#modules-02-home-parking-qr">Parking QR</a>: A common QR customers scan to open the parking page.
 </li></ul>
 <h4>Make Entry</h4>
 <ul>
@@ -308,7 +311,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Tiles: <strong>Make Entry</strong>, <strong>History Check</strong>, <strong>Manage Users</strong>, <strong>Items &amp; Plans</strong>, <strong>Export Reports</strong>, <strong>Balance, Offers &amp; Loyalty</strong>, <strong>Staff Accounts</strong>, <strong>Settings</strong>.
 </li>
-<li>Side menu: <strong>Update App</strong>, <strong>Logout</strong>.
+<li>Side menu: <strong>Parking QR</strong> (with its permission, see <a href="#modules-02-home-parking-qr">Parking QR</a>), <strong>Update App</strong>, <strong>Logout</strong>.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
@@ -327,7 +330,44 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>Counters cover today only; other periods are in Reports and Analytics.</p>
 <h3>Last updated</h3>
-<p>2026-12-02</p>
+<p>2026-12-07</p>
+</section>
+<section id="modules-02-home-parking-qr">
+<h2>Parking QR</h2>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code> table and an app build after 3.7.</p>
+<h3>Navigation path</h3>
+<p>Home, side menu, <strong>Parking QR</strong>.</p>
+<h3>Purpose</h3>
+<p>One common QR that parking customers scan to open the business's parking page in their phone browser.</p>
+<div class="shots"><a class="shot" href="screenshots/parking/parking-qr.png" target="_blank"><img loading="lazy" src="screenshots/parking/parking-qr.png" alt="Parking QR screen"></a> <a class="shot" href="screenshots/parking/customer-page.png" target="_blank"><img loading="lazy" src="screenshots/parking/customer-page.png" alt="Customer parking page"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>Preview of the sign: business name, QR, "Scan to Check In or Check Out".
+</li>
+<li><strong>Download</strong> saves the sign as a PNG in a folder you choose. <strong>Print</strong> opens the thermal print page.
+</li>
+<li>Permission: admins always; staff only with <strong>Manage Parking QR</strong> (off by default). Without it the menu entry is hidden and the server refuses the request.
+</li>
+<li>Customer page: business name, <strong>Check In</strong> and <strong>Check Out</strong>. No app, login or OTP.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Each business has one fixed code, so every download or reprint leads to the same page.
+</li>
+<li>Opening the page creates no customer, session or payment.
+</li>
+<li>An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
+</li>
+<li>The printed sign carries the business name only, not the business mobile number.
+</li>
+<li>Session bill QR codes are unchanged.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Needs an internet connection and the Smart Tap online service.</p>
+<h3>Limitations</h3>
+<p>Online check-in and check-out are not built yet: both buttons ask the customer to see the parking staff. There is no way yet to replace a business's code from the app.</p>
+<h3>Last updated</h3>
+<p>2026-12-07</p>
 </section>
 <section id="modules-03-make-entry-automation">
 <h2>Automatic entries on a card tap</h2>
@@ -1086,7 +1126,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <ul>
 <li>List with permission count, <strong>Add account</strong>, edit, delete. Fields: name, username, password, permissions.
 </li></ul>
-<div class="tbl"><table><tr><th>Group</th><th>Permissions</th></tr><tr><td>Manage Users</td><td>create, edit, delete, block, unblock, negative balance settings, OTP registration</td></tr><tr><td>Staff Accounts</td><td>create, edit, delete</td></tr><tr><td>Make Entry</td><td>make entries, inward, outward, OTP based entry</td></tr><tr><td>History</td><td>update and delete transactions</td></tr><tr><td>Item Types Master</td><td>create, edit, delete</td></tr><tr><td>Settings</td><td>access, business details, more settings</td></tr><tr><td>Plan Management</td><td>view, create, edit, delete, assign, cancel</td></tr><tr><td>Retail &amp; Hourly Billing</td><td>retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards</td></tr><tr><td>Loyalty Points</td><td>redeem</td></tr><tr><td>Export Report</td><td>export</td></tr></table></div>
+<div class="tbl"><table><tr><th>Group</th><th>Permissions</th></tr><tr><td>Manage Users</td><td>create, edit, delete, block, unblock, negative balance settings, OTP registration</td></tr><tr><td>Staff Accounts</td><td>create, edit, delete</td></tr><tr><td>Make Entry</td><td>make entries, inward, outward, OTP based entry</td></tr><tr><td>History</td><td>update and delete transactions</td></tr><tr><td>Item Types Master</td><td>create, edit, delete</td></tr><tr><td>Settings</td><td>access, business details, more settings</td></tr><tr><td>Plan Management</td><td>view, create, edit, delete, assign, cancel</td></tr><tr><td>Retail &amp; Hourly Billing</td><td>retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards</td></tr><tr><td>Parking</td><td>manage parking QR (off by default)</td></tr><tr><td>Loyalty Points</td><td>redeem</td></tr><tr><td>Export Report</td><td>export</td></tr></table></div>
 <h3>Rules and workflow</h3>
 <ul>
 <li>The admin has every permission. Changes reach a signed-in staff member on refresh.
@@ -1341,6 +1381,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-07</h3>
 <ul>
+<li>Added: Parking QR. A common QR per business, previewed, downloaded and printed from the side menu (new permission Manage Parking QR), opening a browser page with Check In and Check Out; the two actions themselves are not built yet. Needs the server update, sql/parking_qr.sql and an app build after 3.7.
+</li>
 <li>Fixed: Hybrid plans earn tokens or taps only for purchases made on the allowed days and hours and before that day's cutoff, and they expire at that same cutoff. A later purchase no longer earns rewards for the next day. Earlier rewards are not changed.
 </li>
 <li>Added: a customer verified by OTP can check in to Hourly Billing, or continue a running session, without a card. One OTP serves one New Entry or one Hourly operation. Needs the server update and an app build after 3.7.

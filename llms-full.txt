@@ -25,6 +25,7 @@
 ### Home
 
 - [Home dashboard and side menu](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt): Starting point for every task.
+- [Parking QR](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt): A common QR customers scan to open the parking page.
 
 ### Make Entry
 
@@ -235,7 +236,7 @@ Screenshot (Home dashboard): https://appsync-ai.github.io/smart-tap-docs/screens
 
 - Counters (admin only): **Customers Today** and **Total Sale**. Attendance-type businesses show "Users Today" and no sale card.
 - Tiles: **Make Entry**, **History Check**, **Manage Users**, **Items & Plans**, **Export Reports**, **Balance, Offers & Loyalty**, **Staff Accounts**, **Settings**.
-- Side menu: **Update App**, **Logout**.
+- Side menu: **Parking QR** (with its permission, see [Parking QR](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt)), **Update App**, **Logout**.
 
 ## Rules and workflow
 
@@ -255,7 +256,52 @@ Counters cover today only; other periods are in Reports and Analytics.
 
 ## Last updated
 
-2026-12-02
+2026-12-07
+
+---
+
+<!-- https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt -->
+
+# Parking QR
+
+**Module:** Home. **Screen:** Parking QR. **Status:** Implemented. Needs the server update, the `sql/parking_qr.sql` table and an app build after 3.7.
+
+## Navigation path
+
+Home, side menu, **Parking QR**.
+
+## Purpose
+
+One common QR that parking customers scan to open the business's parking page in their phone browser.
+
+Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/parking-qr.png Screenshot (Customer parking page): https://appsync-ai.github.io/smart-tap-docs/screenshots/parking/customer-page.png
+
+## Controls, fields and permissions
+
+- Preview of the sign: business name, QR, "Scan to Check In or Check Out".
+- **Download** saves the sign as a PNG in a folder you choose. **Print** opens the thermal print page.
+- Permission: admins always; staff only with **Manage Parking QR** (off by default). Without it the menu entry is hidden and the server refuses the request.
+- Customer page: business name, **Check In** and **Check Out**. No app, login or OTP.
+
+## Rules and workflow
+
+- Each business has one fixed code, so every download or reprint leads to the same page.
+- Opening the page creates no customer, session or payment.
+- An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
+- The printed sign carries the business name only, not the business mobile number.
+- Session bill QR codes are unchanged.
+
+## Services and dependencies
+
+Needs an internet connection and the Smart Tap online service.
+
+## Limitations
+
+Online check-in and check-out are not built yet: both buttons ask the customer to see the parking staff. There is no way yet to replace a business's code from the app.
+
+## Last updated
+
+2026-12-07
 
 ---
 
@@ -1225,6 +1271,7 @@ Screenshot (Staff accounts (account details hidden)): https://appsync-ai.github.
 | Settings | access, business details, more settings |
 | Plan Management | view, create, edit, delete, assign, cancel |
 | Retail & Hourly Billing | retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards |
+| Parking | manage parking QR (off by default) |
 | Loyalty Points | redeem |
 | Export Report | export |
 
@@ -1610,6 +1657,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-07
 
+- Added: Parking QR. A common QR per business, previewed, downloaded and printed from the side menu (new permission Manage Parking QR), opening a browser page with Check In and Check Out; the two actions themselves are not built yet. Needs the server update, sql/parking_qr.sql and an app build after 3.7.
 - Fixed: Hybrid plans earn tokens or taps only for purchases made on the allowed days and hours and before that day's cutoff, and they expire at that same cutoff. A later purchase no longer earns rewards for the next day. Earlier rewards are not changed.
 - Added: a customer verified by OTP can check in to Hourly Billing, or continue a running session, without a card. One OTP serves one New Entry or one Hourly operation. Needs the server update and an app build after 3.7.
 

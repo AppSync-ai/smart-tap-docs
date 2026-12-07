@@ -25,6 +25,7 @@
 ### Home
 
 - [Home dashboard and side menu](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-home.txt): Starting point for every task.
+- [Parking QR](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt): A common QR customers scan to open the parking page.
 
 ### Make Entry
 

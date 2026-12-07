@@ -26,6 +26,7 @@ Separate logins with limited rights.
 | Settings | access, business details, more settings |
 | Plan Management | view, create, edit, delete, assign, cancel |
 | Retail & Hourly Billing | retail, hourly, manual slab, cancel, QR checkout, manual retail checkout, hourly categories, active sessions dashboard, release cards |
+| Parking | manage parking QR (off by default) |
 | Loyalty Points | redeem |
 | Export Report | export |
 
