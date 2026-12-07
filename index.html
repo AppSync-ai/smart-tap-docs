@@ -362,6 +362,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>One running session per vehicle number per business; spaces and dashes are ignored.
 </li>
+<li>A check-in is saved completely or not at all. If it fails, the form stays filled with a retry message. If it was saved but the ticket could not be opened, sending the same form again opens that session's ticket; it never creates a second one.
+</li>
 <li>Each vehicle gets its own guest customer record (named by the vehicle number, no card, no mobile). The typed mobile is kept on the session only and never opens an existing customer account.
 </li>
 <li>Staff check the vehicle out with the existing Hourly Billing flow (scan the ticket QR or use the ticket number).
@@ -1391,6 +1393,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-07</h3>
 <ul>
+<li>Fixed: parking check-in is saved as one unit, so a database failure leaves nothing half-done; the customer sees a retry message, and a ticket that failed to open is recovered by sending the same form again.
+</li>
 <li>Added: parking check-in from the Parking QR page. The customer picks the vehicle type, enters vehicle and mobile number without OTP and gets a digital parking ticket; one running session per vehicle. Check-out stays with the staff.
 </li>
 <li>Added: Parking QR. A common QR per business, previewed, downloaded and printed from the side menu (new permission Manage Parking QR), opening a browser page with Check In and Check Out; the two actions themselves are not built yet. Needs the server update, sql/parking_qr.sql and an app build after 3.7.
