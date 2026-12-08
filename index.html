@@ -372,7 +372,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>On the desk, a new request that the current page or search does not show gets a <strong>New check out request. Show</strong> button.
 </li>
-<li><strong>Digital Exit Pass</strong>: once payment is saved, the parking ticket shows a pass with the vehicle number, final duration, paid amount, PAID status and an exit QR code ("Show this QR code at the exit gate."). It appears live and after reconnecting. Each paid session has one code that never changes; unpaid and cancelled sessions get none. Exit codes are separate from checkout codes. The pass has no expiry of its own, but the ticket link it is shown on closes 30 days after payment. Scanning at the gate is not built yet.
+<li><strong>Digital Exit Pass</strong>: once payment is saved, the parking ticket shows a pass with the vehicle number, final duration, paid amount, PAID status and an exit QR code ("Show this QR code at the exit gate."). It appears live and after reconnecting. Each paid session has one code that never changes; unpaid and cancelled sessions get none. Exit codes are separate from checkout codes. The pass has no expiry of its own, but the ticket link it is shown on closes 30 days after payment. At the gate it is scanned with the Exit Gate Scanner (below).
+</li>
+<li><strong>Exit Gate Scanner</strong> (side menu): staff with the <strong>Exit Verification</strong> permission (off by default; admins always have it) scan the pass. Scanning only checks it and shows vehicle number, payment status, paid amount and duration; <strong>Confirm Exit</strong> records the exit once, with server time and the staff account. Results: Payment verified, Exit successful, Already exited (with time), Invalid exit pass, Permission denied. Without a connection nothing is approved. The customer ticket changes to <strong>Exited</strong> and the QR is removed. The bill is not changed.
 </li>
 <li>A paid ticket carries a red <strong>PAID</strong> stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 </li>
@@ -1403,6 +1405,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-08</h3>
 <ul>
+<li>Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
+</li>
 <li>Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.
 </li>
 <li>Parking: charge and duration are fixed at the moment of payment; a changed charge must be confirmed again.

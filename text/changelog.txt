@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-08
 
+- Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
 - Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.
 - Parking: charge and duration are fixed at the moment of payment; a changed charge must be confirmed again.
 - Parking: customers can cancel a checkout request; staff get an in-app alert with sound on any screen.
