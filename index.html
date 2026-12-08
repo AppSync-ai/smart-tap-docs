@@ -334,7 +334,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </section>
 <section id="modules-02-home-parking-qr">
 <h2>Parking QR</h2>
-<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code>, <code>sql/parking_vehicles.sql</code> and <code>sql/parking_checkout.sql</code> changes and, for the app screen, a build after 3.7.</p>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Parking QR. <strong>Status:</strong> Implemented. Needs the server update, the <code>sql/parking_qr.sql</code>, <code>sql/parking_vehicles.sql</code> and <code>sql/parking_checkout.sql</code>, <code>sql/parking_exit_pass.sql</code> and <code>sql/parking_options.sql</code> changes and, for the app screen, a build after 3.7.</p>
 <h3>Navigation path</h3>
 <p>Home, side menu, <strong>Parking QR</strong>.</p>
 <h3>Purpose</h3>
@@ -376,6 +376,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Exit Gate Scanner</strong> (side menu): staff with the <strong>Exit Verification</strong> permission (off by default; admins always have it) scan the pass. Scanning only checks it and shows vehicle number, payment status, paid amount and duration; <strong>Confirm Exit</strong> records the exit once, with server time and the staff account. Results: Payment verified, Exit successful, Already exited (with time), Invalid exit pass, Permission denied. Without a connection nothing is approved. The customer ticket changes to <strong>Exited</strong> and the QR is removed. The bill is not changed.
 </li>
+<li><strong>Receipt printing</strong> (<strong>More Settings &gt; Parking Receipt Printing</strong>, off by default): when on, <strong>Print Receipt</strong> is offered right after payment, on the Parking Desk and in app Hourly Billing, and opens the thermal print page with vehicle number, ticket number, payment time, final duration, amount and payment mode. Nothing prints automatically. When off, no parking receipt button is offered.
+</li>
+<li><strong>Payment SMS</strong> (<strong>SMS Settings &gt; Parking SMS</strong>, off by default): when on, the existing Completed status message with the paid ticket link is sent to the session's mobile after payment, under the usual SMS rules and wallet. A session is messaged and charged at most once. A failure shows the reason and the payment stays recorded. Parking never sends the card tap message.
+</li>
 <li>A paid ticket carries a red <strong>PAID</strong> stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 </li>
 <li>The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
@@ -389,9 +393,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>No online payment and no exit pass yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
+<p>No online payment yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
 <h3>Last updated</h3>
-<p>2026-12-07</p>
+<p>2026-12-08</p>
 </section>
 <section id="modules-03-make-entry-automation">
 <h2>Automatic entries on a card tap</h2>
@@ -1231,7 +1235,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Business options. Changes save automatically.</p>
 <div class="shots"><a class="shot" href="screenshots/settings/more-settings.jpg" target="_blank"><img loading="lazy" src="screenshots/settings/more-settings.jpg" alt="More Settings"></a></div>
 <h3>Controls, fields and permissions</h3>
-<div class="tbl"><table><tr><th>Setting</th><th>Effect</th></tr><tr><td>Payment Modes</td><td>Opens the payment modes page</td></tr><tr><td>Customer Image Option</td><td>Customer photo at registration</td></tr><tr><td>SMS Settings</td><td>Opens OTP and notification settings</td></tr><tr><td>Face Recognition</td><td>Face data option, with Blink Detection, Match Threshold, Real Face Confidence</td></tr><tr><td>Remark Suggestions</td><td>Suggests remarks during entry</td></tr><tr><td>Block Insufficient Balance</td><td>Refuses entries beyond the balance; optional custom minimum balance</td></tr><tr><td>Retail Billing, Hourly Billing</td><td>Adds session billing; off by default</td></tr><tr><td>Announce Retail Payments, Announce Hourly Billing</td><td>Spoken confirmations</td></tr><tr><td>Duplicate tap protection</td><td>Seconds to ignore a repeat tap, 0 to 60</td></tr><tr><td>Hourly categories, grace &amp; rounding</td><td>Opens hourly categories</td></tr><tr><td>Automatic Card Blocking</td><td>Blocks after N days without a transaction, 1 to 3650</td></tr><tr><td>Sound Box Audio Setup</td><td>Voice, speed, pitch, business name, test</td></tr><tr><td>Thermal Printer</td><td>Receipt printing, printer size, auto cutter</td></tr><tr><td>NFC Reader Machine</td><td>Reader option while making an entry</td></tr></table></div>
+<div class="tbl"><table><tr><th>Setting</th><th>Effect</th></tr><tr><td>Payment Modes</td><td>Opens the payment modes page</td></tr><tr><td>Customer Image Option</td><td>Customer photo at registration</td></tr><tr><td>SMS Settings</td><td>Opens OTP and notification settings</td></tr><tr><td>Face Recognition</td><td>Face data option, with Blink Detection, Match Threshold, Real Face Confidence</td></tr><tr><td>Remark Suggestions</td><td>Suggests remarks during entry</td></tr><tr><td>Block Insufficient Balance</td><td>Refuses entries beyond the balance; optional custom minimum balance</td></tr><tr><td>Retail Billing, Hourly Billing</td><td>Adds session billing; off by default</td></tr><tr><td>Announce Retail Payments, Announce Hourly Billing</td><td>Spoken confirmations</td></tr><tr><td>Duplicate tap protection</td><td>Seconds to ignore a repeat tap, 0 to 60</td></tr><tr><td>Hourly categories, grace &amp; rounding</td><td>Opens hourly categories</td></tr><tr><td>Automatic Card Blocking</td><td>Blocks after N days without a transaction, 1 to 3650</td></tr><tr><td>Sound Box Audio Setup</td><td>Voice, speed, pitch, business name, test</td></tr><tr><td>Parking Receipt Printing</td><td>Offers Print Receipt after a parking payment; off by default</td></tr><tr><td>Thermal Printer</td><td>Receipt printing, printer size, auto cutter</td></tr><tr><td>NFC Reader Machine</td><td>Reader option while making an entry</td></tr></table></div>
 <h3>Rules and workflow</h3>
 <ul>
 <li>Match Threshold and Real Face Confidence accept 0.30 to 0.95. Voice speed 0.70 to 1.30, pitch 0.80 to 1.20.
@@ -1316,6 +1320,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li>OTP-based customer registration; OTP-based Make Entry; OTP verification for outward entries.
 </li>
 <li>SMS on card tap; SMS on plan assignment. All off by default.
+</li>
+<li>Parking SMS: message with the paid ticket link after a parking payment. Off by default. See <a href="#modules-02-home-parking-qr">Parking QR</a>.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
@@ -1405,6 +1411,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-08</h3>
 <ul>
+<li>Parking: separate switches for receipt printing and payment SMS, both off by default. Needs sql/parking_options.sql and an app build after 3.7.
+</li>
 <li>Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
 </li>
 <li>Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.

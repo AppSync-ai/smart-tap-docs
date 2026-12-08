@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-08
 
+- Parking: separate switches for receipt printing and payment SMS, both off by default. Needs sql/parking_options.sql and an app build after 3.7.
 - Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
 - Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.
 - Parking: charge and duration are fixed at the moment of payment; a changed charge must be confirmed again.

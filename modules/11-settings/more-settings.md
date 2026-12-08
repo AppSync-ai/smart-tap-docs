@@ -28,6 +28,7 @@ Business options. Changes save automatically.
 | Hourly categories, grace & rounding | Opens hourly categories |
 | Automatic Card Blocking | Blocks after N days without a transaction, 1 to 3650 |
 | Sound Box Audio Setup | Voice, speed, pitch, business name, test |
+| Parking Receipt Printing | Offers Print Receipt after a parking payment; off by default |
 | Thermal Printer | Receipt printing, printer size, auto cutter |
 | NFC Reader Machine | Reader option while making an entry |
 

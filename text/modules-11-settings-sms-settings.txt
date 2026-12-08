@@ -18,6 +18,7 @@ Screenshot (SMS settings): https://appsync-ai.github.io/smart-tap-docs/screensho
 
 - OTP-based customer registration; OTP-based Make Entry; OTP verification for outward entries.
 - SMS on card tap; SMS on plan assignment. All off by default.
+- Parking SMS: message with the paid ticket link after a parking payment. Off by default. See [Parking QR](https://appsync-ai.github.io/smart-tap-docs/text/modules-02-home-parking-qr.txt).
 
 ## Rules and workflow
 

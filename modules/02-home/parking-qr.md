@@ -1,6 +1,6 @@
 # Parking QR
 
-**Module:** Home. **Screen:** Parking QR. **Status:** Implemented. Needs the server update, the `sql/parking_qr.sql`, `sql/parking_vehicles.sql` and `sql/parking_checkout.sql` changes and, for the app screen, a build after 3.7.
+**Module:** Home. **Screen:** Parking QR. **Status:** Implemented. Needs the server update, the `sql/parking_qr.sql`, `sql/parking_vehicles.sql` and `sql/parking_checkout.sql`, `sql/parking_exit_pass.sql` and `sql/parking_options.sql` changes and, for the app screen, a build after 3.7.
 
 ## Navigation path
 
@@ -33,6 +33,8 @@ One common QR that parking customers scan to open the business's parking page in
 - On the desk, a new request that the current page or search does not show gets a **New check out request. Show** button.
 - **Digital Exit Pass**: once payment is saved, the parking ticket shows a pass with the vehicle number, final duration, paid amount, PAID status and an exit QR code ("Show this QR code at the exit gate."). It appears live and after reconnecting. Each paid session has one code that never changes; unpaid and cancelled sessions get none. Exit codes are separate from checkout codes. The pass has no expiry of its own, but the ticket link it is shown on closes 30 days after payment. At the gate it is scanned with the Exit Gate Scanner (below).
 - **Exit Gate Scanner** (side menu): staff with the **Exit Verification** permission (off by default; admins always have it) scan the pass. Scanning only checks it and shows vehicle number, payment status, paid amount and duration; **Confirm Exit** records the exit once, with server time and the staff account. Results: Payment verified, Exit successful, Already exited (with time), Invalid exit pass, Permission denied. Without a connection nothing is approved. The customer ticket changes to **Exited** and the QR is removed. The bill is not changed.
+- **Receipt printing** (**More Settings > Parking Receipt Printing**, off by default): when on, **Print Receipt** is offered right after payment, on the Parking Desk and in app Hourly Billing, and opens the thermal print page with vehicle number, ticket number, payment time, final duration, amount and payment mode. Nothing prints automatically. When off, no parking receipt button is offered.
+- **Payment SMS** (**SMS Settings > Parking SMS**, off by default): when on, the existing Completed status message with the paid ticket link is sent to the session's mobile after payment, under the usual SMS rules and wallet. A session is messaged and charged at most once. A failure shows the reason and the payment stays recorded. Parking never sends the card tap message.
 - A paid ticket carries a red **PAID** stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 - The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
 - An unknown or damaged link, or a deleted business, shows "This parking link is not valid".
@@ -45,8 +47,8 @@ Needs an internet connection and the Smart Tap online service.
 
 ## Limitations
 
-No online payment and no exit pass yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.
+No online payment yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.
 
 ## Last updated
 
-2026-12-07
+2026-12-08

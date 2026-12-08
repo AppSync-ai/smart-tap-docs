@@ -16,6 +16,7 @@ OTP checks and customer messages.
 
 - OTP-based customer registration; OTP-based Make Entry; OTP verification for outward entries.
 - SMS on card tap; SMS on plan assignment. All off by default.
+- Parking SMS: message with the paid ticket link after a parking payment. Off by default. See [Parking QR](../02-home/parking-qr.md).
 
 ## Rules and workflow
 
