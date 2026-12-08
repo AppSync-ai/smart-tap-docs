@@ -372,6 +372,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>On the desk, a new request that the current page or search does not show gets a <strong>New check out request. Show</strong> button.
 </li>
+<li><strong>Digital Exit Pass</strong>: once payment is saved, the parking ticket shows a pass with the vehicle number, final duration, paid amount, PAID status and an exit QR code ("Show this QR code at the exit gate."). It appears live and after reconnecting. Each paid session has one code that never changes; unpaid and cancelled sessions get none. Exit codes are separate from checkout codes. The pass has no expiry of its own, but the ticket link it is shown on closes 30 days after payment. Scanning at the gate is not built yet.
+</li>
 <li>A paid ticket carries a red <strong>PAID</strong> stamp. On an open parking ticket it drops in with an animation and a short sound as soon as payment is confirmed, without reloading. Phones play sound only after the page has been touched; otherwise it plays on the first touch, and a silent phone stays silent.
 </li>
 <li>The desk and the ticket update live (Rappid Socket), and re-read the current status after reconnecting, with a 20 second fallback.
@@ -1401,6 +1403,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-08</h3>
 <ul>
+<li>Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.
+</li>
 <li>Parking: charge and duration are fixed at the moment of payment; a changed charge must be confirmed again.
 </li>
 <li>Parking: customers can cancel a checkout request; staff get an in-app alert with sound on any screen.
