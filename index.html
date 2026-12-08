@@ -364,13 +364,13 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Check Out</strong>: the customer enters mobile and digits to open the ticket, then taps <strong>Request Check Out</strong>. Time and charge keep running until staff confirm payment.
 </li>
-<li><strong>Parking Desk</strong> (side menu, needs Hourly Billing permission): running vehicles with requests first, 20 per page, search by digits or mobile (press <strong>Search</strong>), current amount, <strong>Cash</strong> or <strong>PhonePe QR</strong> (recorded under the PhonePe or UPI payment mode). The stay and charge are worked out at the moment of confirmation, while the session is locked, using the prices saved at check-in. If the charge differs from the amount staff are confirming, nothing is recorded; the card shows the old and new amounts and staff tap <strong>Use new amount</strong>, then confirm. A session can be paid only once, and a paid ticket's amount and duration never change. The same rule applies when a parking session is paid from Hourly Billing in the app (a manually picked slab stays payable there).
+<li><strong>Parking Desk</strong> (side menu, needs Hourly Billing permission): four lists with their counts. <strong>Currently parked</strong> (unpaid, no request), <strong>Payment pending</strong> (unpaid, check out requested), <strong>Paid, awaiting exit</strong> (paid, no exit confirmed at the gate) and <strong>Exited</strong>. Cancelled sessions are in none. Each visit is kept separately, so earlier visits stay listed when a vehicle parks again. Cards show vehicle number, type, mobile, ticket, entry time, duration and amount, plus payment time and mode and exit time where they apply; a number that was never recorded shows <strong>Not recorded</strong>. Unpaid amounts keep running; paid amount and duration are fixed. The desk opens on Payment pending when requests are waiting. 20 per page; search by digits or mobile (press <strong>Search</strong>) within the lists. <strong>Cash</strong> or <strong>PhonePe QR</strong> (recorded under the PhonePe or UPI payment mode) are offered only on unpaid cards. The stay and charge are worked out at the moment of confirmation, while the session is locked, using the prices saved at check-in. If the charge differs from the amount staff are confirming, nothing is recorded; the card shows the old and new amounts and staff tap <strong>Use new amount</strong>, then confirm. A session can be paid only once, and a paid ticket's amount and duration never change. The same rule applies when a parking session is paid from Hourly Billing in the app (a manually picked slab stays payable there).
 </li>
 <li><strong>Cancel Request</strong> on the ticket takes back a request sent by mistake, until payment. Time and charge are unaffected.
 </li>
 <li><strong>Staff alert</strong> (app, while it is open): a new request shows a dialog on any screen with the phone's notification sound, for accounts with Hourly Billing permission. <strong>Open Parking Desk</strong> goes to the desk; <strong>Later</strong> closes it. Several requests share one dialog with a count, and it closes when they are paid or cancelled. Requests made while the app was closed show when it is next opened. There is no alert while the app is closed or in the background.
 </li>
-<li>On the desk, a new request that the current page or search does not show gets a <strong>New check out request. Show</strong> button.
+<li>On the desk, a new request that the current list, page or search does not show gets a <strong>New check out request. Show</strong> button.
 </li>
 <li><strong>Digital Exit Pass</strong>: once payment is saved, the parking ticket shows a pass with the vehicle number, final duration, paid amount, PAID status and an exit QR code ("Show this QR code at the exit gate."). It appears live and after reconnecting. Each paid session has one code that never changes; unpaid and cancelled sessions get none. Exit codes are separate from checkout codes. The pass has no expiry of its own, but the ticket link it is shown on closes 30 days after payment. At the gate it is scanned with the Exit Gate Scanner (below).
 </li>
@@ -393,7 +393,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>No online payment yet. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
+<p>No online payment yet. A paid vehicle whose pass was never scanned at the gate stays in Paid, awaiting exit. Mobile and vehicle digits are not verified: anyone who knows both can open that ticket or request its check out, and anyone with the parking link can check a vehicle in. There is no way yet to replace a business's code from the app.</p>
 <h3>Last updated</h3>
 <p>2026-12-08</p>
 </section>
@@ -1411,6 +1411,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-08</h3>
 <ul>
+<li>Parking Desk: four live lists (currently parked, payment pending, paid awaiting exit, exited); cancelling a parking session updates the desk at once.
+</li>
 <li>Parking: separate switches for receipt printing and payment SMS, both off by default. Needs sql/parking_options.sql and an app build after 3.7.
 </li>
 <li>Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.

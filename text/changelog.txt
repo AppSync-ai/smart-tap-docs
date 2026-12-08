@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-08
 
+- Parking Desk: four live lists (currently parked, payment pending, paid awaiting exit, exited); cancelling a parking session updates the desk at once.
 - Parking: separate switches for receipt printing and payment SMS, both off by default. Needs sql/parking_options.sql and an app build after 3.7.
 - Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
 - Parking: a Digital Exit Pass with its own QR code appears on the ticket after payment.
