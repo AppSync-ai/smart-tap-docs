@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-08
 
+- Release 3.8 (versionCode 55) built for Google Play: Parking QR, check-in without card, Parking Desk, check out alerts, Exit Gate Scanner and parking receipt printing.
 - Parking Desk: four live lists (currently parked, payment pending, paid awaiting exit, exited); cancelling a parking session updates the desk at once.
 - Parking: separate switches for receipt printing and payment SMS, both off by default. Needs sql/parking_options.sql and an app build after 3.7.
 - Parking: Exit Gate Scanner with a new Exit Verification permission; each exit pass can be used once.
