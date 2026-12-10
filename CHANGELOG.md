@@ -2,6 +2,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-10
+
+- Parking: new staff permissions Manual Parking Check-in, Parking Payment Confirmation and Cancel Parking Session (off by default) open the Parking Desk independently of Hourly Billing permissions; the desk can cancel an unpaid parking session. Staff who only had Hourly Billing no longer manage parking sessions. Needs the server update and an app build after 3.8.
+
 ## 2026-12-08
 
 - Release 3.8 (versionCode 55) built for Google Play: Parking QR, check-in without card, Parking Desk, check out alerts, Exit Gate Scanner and parking receipt printing.
