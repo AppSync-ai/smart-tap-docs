@@ -43,6 +43,8 @@ One common QR that parking customers scan to open the business's parking page in
 - The printed sign carries the business name only, not the business mobile number.
 - Session bill QR codes are unchanged.
 
+- **Parking Capacity Restriction** (Settings, off by default): when on, a vehicle type with a Maximum Parking Capacity accepts no more check-ins, public or by staff, once that many vehicles hold a space, and shows "Parking is full". A space is held by every running session and every paid vehicle that has not yet exited at the gate. Cancelled sessions and confirmed exits free their space; payment or scanning the QR alone does not. Types with no maximum stay unlimited. Lowering a maximum never cancels parked vehicles. Check-ins are decided one after the other, so two cars cannot take the last space together.
+
 ## Services and dependencies
 
 Needs an internet connection and the Smart Tap online service.

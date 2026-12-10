@@ -394,6 +394,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Session bill QR codes are unchanged.
 </li></ul>
+<ul>
+<li><strong>Parking Capacity Restriction</strong> (Settings, off by default): when on, a vehicle type with a Maximum Parking Capacity accepts no more check-ins, public or by staff, once that many vehicles hold a space, and shows "Parking is full". A space is held by every running session and every paid vehicle that has not yet exited at the gate. Cancelled sessions and confirmed exits free their space; payment or scanning the QR alone does not. Types with no maximum stay unlimited. Lowering a maximum never cancels parked vehicles. Check-ins are decided one after the other, so two cars cannot take the last space together.
+</li></ul>
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
@@ -1417,6 +1420,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-10</h3>
 <ul>
+<li>Parking: new Parking Capacity Restriction switch in Settings (off by default). When on, check-in is refused with a Parking is full message once a vehicle type reaches its Maximum Parking Capacity; paid vehicles keep their space until the gate confirms their exit. Needs the server update and one database change (sql/parking_capacity_restriction.sql, after sql/hourly_category_capacity.sql).
+</li>
 <li>Hourly categories: new optional Maximum Parking Capacity for each vehicle type (empty = unlimited, whole numbers only). It is only stored for now; check-ins are not limited yet. Needs the server update and one database change (sql/hourly_category_capacity.sql).
 </li>
 <li>Reports: the Hourly Billing Excel report now shows, for parking sessions, the session type, vehicle type, vehicle number (leading zeros kept), mobile saved on the session, parking status (paid is separate from exited), payment reference and exit time, on the Sessions and Running Now sheets. Ordinary Hourly sessions, totals and dates are unchanged. Needs the server update only.
