@@ -309,6 +309,8 @@ Screenshot (Parking QR screen): https://appsync-ai.github.io/smart-tap-docs/scre
 
 - **Parking Capacity Restriction** (Settings, off by default): when on, a vehicle type with a Maximum Parking Capacity accepts no more check-ins, public or by staff, once that many vehicles hold a space, and shows "Parking is full". A space is held by every running session and every paid vehicle that has not yet exited at the gate. Cancelled sessions and confirmed exits free their space; payment or scanning the QR alone does not. Types with no maximum stay unlimited. Lowering a maximum never cancels parked vehicles. Check-ins are decided one after the other, so two cars cannot take the last space together. A vehicle always counts under the type it checked in as, even if billing later moves its bill to another type. Changing the switch or a maximum waits for any check-in being decided, and the next check-in sees the change. If the switch is on but the server update that stores the maximums is missing, check-ins are paused with a clear message (never unlimited); checkout, payment and exit keep working, and the switch cannot be turned on until the update is applied.
 
+- **Parking Operating Hours** (Settings, off by default): the daily opening and closing time of the parking. Closing before opening means overnight hours (for example 22:00 to 06:00); equal times are refused; switching on needs both times. Opening time is included and closing time is not. Switching off keeps the saved times. For now the hours are only saved: check-ins are not refused outside them yet.
+
 ## Services and dependencies
 
 Needs an internet connection and the Smart Tap online service.
@@ -1678,6 +1680,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-10
 
+- Parking: new Parking Operating Hours setting (off by default) with a daily opening and closing time, same-day or overnight. It is only saved for now; check-ins are not limited yet. Needs the server update and one database change (sql/parking_operating_hours.sql).
 - Parking capacity: a vehicle counts under the type it checked in as, even if billing moves its bill to another type; check-ins and changes to the switch or a maximum are now decided one after the other; with the switch on but the database change missing, check-ins pause with a clear message and the switch cannot be turned on. Needs the server update only.
 - Parking: new Parking Capacity Restriction switch in Settings (off by default). When on, check-in is refused with a Parking is full message once a vehicle type reaches its Maximum Parking Capacity; paid vehicles keep their space until the gate confirms their exit. Needs the server update and one database change (sql/parking_capacity_restriction.sql, after sql/hourly_category_capacity.sql).
 - Hourly categories: new optional Maximum Parking Capacity for each vehicle type (empty = unlimited, whole numbers only). It is only stored for now; check-ins are not limited yet. Needs the server update and one database change (sql/hourly_category_capacity.sql).

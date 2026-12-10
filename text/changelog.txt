@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-10
 
+- Parking: new Parking Operating Hours setting (off by default) with a daily opening and closing time, same-day or overnight. It is only saved for now; check-ins are not limited yet. Needs the server update and one database change (sql/parking_operating_hours.sql).
 - Parking capacity: a vehicle counts under the type it checked in as, even if billing moves its bill to another type; check-ins and changes to the switch or a maximum are now decided one after the other; with the switch on but the database change missing, check-ins pause with a clear message and the switch cannot be turned on. Needs the server update only.
 - Parking: new Parking Capacity Restriction switch in Settings (off by default). When on, check-in is refused with a Parking is full message once a vehicle type reaches its Maximum Parking Capacity; paid vehicles keep their space until the gate confirms their exit. Needs the server update and one database change (sql/parking_capacity_restriction.sql, after sql/hourly_category_capacity.sql).
 - Hourly categories: new optional Maximum Parking Capacity for each vehicle type (empty = unlimited, whole numbers only). It is only stored for now; check-ins are not limited yet. Needs the server update and one database change (sql/hourly_category_capacity.sql).

@@ -45,6 +45,8 @@ One common QR that parking customers scan to open the business's parking page in
 
 - **Parking Capacity Restriction** (Settings, off by default): when on, a vehicle type with a Maximum Parking Capacity accepts no more check-ins, public or by staff, once that many vehicles hold a space, and shows "Parking is full". A space is held by every running session and every paid vehicle that has not yet exited at the gate. Cancelled sessions and confirmed exits free their space; payment or scanning the QR alone does not. Types with no maximum stay unlimited. Lowering a maximum never cancels parked vehicles. Check-ins are decided one after the other, so two cars cannot take the last space together. A vehicle always counts under the type it checked in as, even if billing later moves its bill to another type. Changing the switch or a maximum waits for any check-in being decided, and the next check-in sees the change. If the switch is on but the server update that stores the maximums is missing, check-ins are paused with a clear message (never unlimited); checkout, payment and exit keep working, and the switch cannot be turned on until the update is applied.
 
+- **Parking Operating Hours** (Settings, off by default): the daily opening and closing time of the parking. Closing before opening means overnight hours (for example 22:00 to 06:00); equal times are refused; switching on needs both times. Opening time is included and closing time is not. Switching off keeps the saved times. For now the hours are only saved: check-ins are not refused outside them yet.
+
 ## Services and dependencies
 
 Needs an internet connection and the Smart Tap online service.
