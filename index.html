@@ -775,7 +775,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <ul>
 <li>Default grace period and rounding.
 </li>
-<li>Per category: name, time slabs (up to N minutes costs a flat price), own grace and rounding, Smart Billing for long stays, <strong>Day &amp; Time Settings</strong>, test a stay.
+<li>Per category: name, time slabs (up to N minutes costs a flat price), own grace and rounding, Smart Billing for long stays, <strong>Day &amp; Time Settings</strong>, an optional <strong>Maximum Parking Capacity</strong>, test a stay.
 </li>
 <li>Add, edit, disable, delete.
 </li></ul>
@@ -786,6 +786,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li>A stay inside the grace period is charged the first slab.
 </li>
 <li>Smart Billing: each full 24 hours costs the day rate; the rest is priced by slabs plus extra blocks, never more than the day rate.
+</li>
+<li>Maximum Parking Capacity is a whole number from 1 to 100000 for each category. Empty means unlimited, and clearing the box makes it unlimited again. For now it is only saved: check-ins are not refused because of it yet. Editing it never changes prices or running sessions.
 </li>
 <li>Day &amp; Time Settings limit only new check-ins. A running session can always be checked out. A refused check-in shows <strong>Not allowed now</strong> and plays an error sound once.
 </li>
@@ -1415,6 +1417,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-10</h3>
 <ul>
+<li>Hourly categories: new optional Maximum Parking Capacity for each vehicle type (empty = unlimited, whole numbers only). It is only stored for now; check-ins are not limited yet. Needs the server update and one database change (sql/hourly_category_capacity.sql).
+</li>
 <li>Reports: the Hourly Billing Excel report now shows, for parking sessions, the session type, vehicle type, vehicle number (leading zeros kept), mobile saved on the session, parking status (paid is separate from exited), payment reference and exit time, on the Sessions and Running Now sheets. Ordinary Hourly sessions, totals and dates are unchanged. Needs the server update only.
 </li>
 <li>Parking Desk: staff with Manual Parking Check-in can check a vehicle in by hand (type, last 4 digits, optional mobile) and see its ticket; the same digits with no mobile number cannot be parked twice. Needs the server update only.
