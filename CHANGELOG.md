@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-10
 
+- Parking: QR checkout, bill link, bill SMS and customer details SMS use Parking Payment Confirmation for parking sessions; releasing a card cancels a parking session only with Cancel Parking Session and records the signed-in staff; the desk no longer shows a connection error when a confirmation is open and the vehicle leaves or the permission is removed. Needs the server update and an app build after 3.8.
 - Parking: new staff permissions Manual Parking Check-in, Parking Payment Confirmation and Cancel Parking Session (off by default) open the Parking Desk independently of Hourly Billing permissions; the desk can cancel an unpaid parking session. Staff who only had Hourly Billing no longer manage parking sessions. Needs the server update and an app build after 3.8.
 
 ## 2026-12-08
