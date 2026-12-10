@@ -1132,7 +1132,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Excel exports and live summaries.</p>
 <div class="shots"><a class="shot" href="screenshots/reports/reports.jpg" target="_blank"><img loading="lazy" src="screenshots/reports/reports.jpg" alt="Reports"></a> <a class="shot" href="screenshots/reports/sales-report.jpg" target="_blank"><img loading="lazy" src="screenshots/reports/sales-report.jpg" alt="Sales report"></a></div>
 <h3>Controls, fields and permissions</h3>
-<div class="tbl"><table><tr><th>Report</th><th>What it contains</th><th>Output</th></tr><tr><td>Sales Report</td><td>Daily and monthly sales, revenue and dues</td><td>View, Excel, PDF</td></tr><tr><td>Transactions Report</td><td>Every entry with bill, kind and payment mode, for a date range</td><td>Excel</td></tr><tr><td>Retail Sessions Report</td><td>Paid and cancelled bills, items sold, totals</td><td>Excel</td></tr><tr><td>Hourly Billing Report</td><td>Check-ins, stays, categories, peak hours, running sessions</td><td>Excel</td></tr><tr><td>Users Report</td><td>Customer list with card and balance</td><td>Excel</td></tr><tr><td>Analytics</td><td>Daily and hourly trends, top items</td><td>View</td></tr></table></div>
+<div class="tbl"><table><tr><th>Report</th><th>What it contains</th><th>Output</th></tr><tr><td>Sales Report</td><td>Daily and monthly sales, revenue and dues</td><td>View, Excel, PDF</td></tr><tr><td>Transactions Report</td><td>Every entry with bill, kind and payment mode, for a date range</td><td>Excel</td></tr><tr><td>Retail Sessions Report</td><td>Paid and cancelled bills, items sold, totals</td><td>Excel</td></tr><tr><td>Hourly Billing Report</td><td>Check-ins, stays, categories, peak hours, running sessions; parking sessions also list vehicle type, vehicle number, mobile, parking status (paid vs exited) and payment reference</td><td>Excel</td></tr><tr><td>Users Report</td><td>Customer list with card and balance</td><td>Excel</td></tr><tr><td>Analytics</td><td>Daily and hourly trends, top items</td><td>View</td></tr></table></div>
 <h3>Rules and workflow</h3>
 <ul>
 <li>Revenue is outward entries; recharges collected are inward entries; dues are customers below zero now.
@@ -1415,6 +1415,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-10</h3>
 <ul>
+<li>Reports: the Hourly Billing Excel report now shows, for parking sessions, the session type, vehicle type, vehicle number (leading zeros kept), mobile saved on the session, parking status (paid is separate from exited), payment reference and exit time, on the Sessions and Running Now sheets. Ordinary Hourly sessions, totals and dates are unchanged. Needs the server update only.
+</li>
 <li>Parking Desk: staff with Manual Parking Check-in can check a vehicle in by hand (type, last 4 digits, optional mobile) and see its ticket; the same digits with no mobile number cannot be parked twice. Needs the server update only.
 </li>
 <li>Parking: QR checkout, bill link, bill SMS and customer details SMS use Parking Payment Confirmation for parking sessions; releasing a card cancels a parking session only with Cancel Parking Session and records the signed-in staff; the desk no longer shows a connection error when a confirmation is open and the vehicle leaves or the permission is removed. Needs the server update and an app build after 3.8.

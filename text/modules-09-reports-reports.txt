@@ -21,7 +21,7 @@ Screenshot (Reports): https://appsync-ai.github.io/smart-tap-docs/screenshots/re
 | Sales Report | Daily and monthly sales, revenue and dues | View, Excel, PDF |
 | Transactions Report | Every entry with bill, kind and payment mode, for a date range | Excel |
 | Retail Sessions Report | Paid and cancelled bills, items sold, totals | Excel |
-| Hourly Billing Report | Check-ins, stays, categories, peak hours, running sessions | Excel |
+| Hourly Billing Report | Check-ins, stays, categories, peak hours, running sessions; parking sessions also list vehicle type, vehicle number, mobile, parking status (paid vs exited) and payment reference | Excel |
 | Users Report | Customer list with card and balance | Excel |
 | Analytics | Daily and hourly trends, top items | View |
 

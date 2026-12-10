@@ -1234,7 +1234,7 @@ Screenshot (Reports): https://appsync-ai.github.io/smart-tap-docs/screenshots/re
 | Sales Report | Daily and monthly sales, revenue and dues | View, Excel, PDF |
 | Transactions Report | Every entry with bill, kind and payment mode, for a date range | Excel |
 | Retail Sessions Report | Paid and cancelled bills, items sold, totals | Excel |
-| Hourly Billing Report | Check-ins, stays, categories, peak hours, running sessions | Excel |
+| Hourly Billing Report | Check-ins, stays, categories, peak hours, running sessions; parking sessions also list vehicle type, vehicle number, mobile, parking status (paid vs exited) and payment reference | Excel |
 | Users Report | Customer list with card and balance | Excel |
 | Analytics | Daily and hourly trends, top items | View |
 
@@ -1675,6 +1675,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-10
 
+- Reports: the Hourly Billing Excel report now shows, for parking sessions, the session type, vehicle type, vehicle number (leading zeros kept), mobile saved on the session, parking status (paid is separate from exited), payment reference and exit time, on the Sessions and Running Now sheets. Ordinary Hourly sessions, totals and dates are unchanged. Needs the server update only.
 - Parking Desk: staff with Manual Parking Check-in can check a vehicle in by hand (type, last 4 digits, optional mobile) and see its ticket; the same digits with no mobile number cannot be parked twice. Needs the server update only.
 - Parking: QR checkout, bill link, bill SMS and customer details SMS use Parking Payment Confirmation for parking sessions; releasing a card cancels a parking session only with Cancel Parking Session and records the signed-in staff; the desk no longer shows a connection error when a confirmation is open and the vehicle leaves or the permission is removed. Needs the server update and an app build after 3.8.
 - Parking: new staff permissions Manual Parking Check-in, Parking Payment Confirmation and Cancel Parking Session (off by default) open the Parking Desk independently of Hourly Billing permissions; the desk can cancel an unpaid parking session. Staff who only had Hourly Billing no longer manage parking sessions. Needs the server update and an app build after 3.8.
