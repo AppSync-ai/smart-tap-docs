@@ -17,6 +17,7 @@ What a card tap adds automatically.
 - **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+- **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once (same editor, off until switched on), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
 - **Month-end** (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
 - **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 
@@ -24,7 +25,7 @@ What a card tap adds automatically.
 
 - A process that is on needs an amount.
 - Category-wise adds one of each chosen item at its current price.
-- Order on a card tap (India time): a date rule, else the month-end rule on the last day of a month, else the weekly rule of the day, else Category-wise or the Automate Process.
+- Order on a card tap (India time): a date rule, else (on a marked date) the Ekadashi rule, else the holiday rule, else the month-end rule on the last day of a month, else the weekly rule of the day, else Category-wise or the Automate Process.
 - Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
 
 ## Services and dependencies

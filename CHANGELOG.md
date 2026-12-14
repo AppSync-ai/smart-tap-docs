@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: Ekadashi and National / Gazetted Holiday rules (off by default) on dates that staff mark on the calendar. Priority: date rule, Ekadashi, holiday, month-end, weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql then sql/event_automation.sql, and an app build after 3.9.
 - Automation: recurring Month-end rules (off by default) run on the last calendar day of every month in India time, leap February included. Priority: date rule, then month-end, then weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql and an app build after 3.9.
 - Automation: the Automate Entry choice now adds exactly what it shows; if a time block ends, the day changes, the rules sync or the active process changes while it is open, nothing is added and the new preview is shown. Needs an app build after 3.9.
 - Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
