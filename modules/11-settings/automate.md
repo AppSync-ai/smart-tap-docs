@@ -18,6 +18,7 @@ What a card tap adds automatically.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
 - **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once for each customer category that should get them (same editor, off until switched on; there is no All Categories choice, and a category must be chosen before saving), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
+- **Master switches** (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 - **Month-end** (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
 - **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 

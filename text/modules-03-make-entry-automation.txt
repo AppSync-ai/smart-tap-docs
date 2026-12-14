@@ -19,6 +19,7 @@ Adds the usual entry without typing.
 
 ## Rules and workflow
 
+- A family switched off with its master switch (a weekday, month-end, Ekadashi or holiday) is skipped and the next rule that applies decides.
 - Ekadashi and holiday rules are only for the categories they are set up for. Other customers, and customers without a category, get the next rule that applies.
 - On a date marked as Ekadashi or holiday, that rule replaces month-end, weekly and the other automations (Ekadashi before holiday); a date rule still wins over it.
 - On the last day of a month a month-end rule replaces the weekly rule and the other automations; a date rule still wins over it.
