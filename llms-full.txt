@@ -348,6 +348,7 @@ Adds the usual entry without typing.
 
 - A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 - Category-wise automation turns the single Automate Process off while it is on.
+- On the Automate Entry choice, the card adds exactly what it shows. If the automation changed while it was open, nothing is added and the new one is shown.
 - If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 - Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
 - A repeat tap just after an automatic entry adds nothing.
@@ -1683,6 +1684,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: the Automate Entry choice now adds exactly what it shows; if a time block ends, the day changes, the rules sync or the active process changes while it is open, nothing is added and the new preview is shown. Needs an app build after 3.9.
 - Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
 
 ## 2026-12-10

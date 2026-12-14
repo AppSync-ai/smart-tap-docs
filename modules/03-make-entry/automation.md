@@ -19,6 +19,7 @@ Adds the usual entry without typing.
 
 - A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 - Category-wise automation turns the single Automate Process off while it is on.
+- On the Automate Entry choice, the card adds exactly what it shows. If the automation changed while it was open, nothing is added and the new one is shown.
 - If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 - Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
 - A repeat tap just after an automatic entry adds nothing.
