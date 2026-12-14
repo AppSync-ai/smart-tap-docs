@@ -422,6 +422,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
+<li>On the last day of a month a month-end rule replaces the weekly rule and the other automations; a date rule still wins over it.
+</li>
 <li>A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 </li>
 <li>Category-wise automation turns the single Automate Process off while it is on.
@@ -437,7 +439,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>Weekly rules need an app update; an older app refuses automatic entries on a day when a weekly rule applies.</p>
+<p>Weekly and month-end rules need an app update; an older app refuses automatic entries on a day when such a rule applies.</p>
 <h3>Last updated</h3>
 <p>2026-12-14</p>
 </section>
@@ -1202,6 +1204,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Date-wise</strong>: calendar; per date and category, items with quantity and rate, optional time block, on or off.
 </li>
+<li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
+</li>
 <li><strong>Every week</strong> (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 </li></ul>
 <h3>Rules and workflow</h3>
@@ -1210,7 +1214,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li>Category-wise adds one of each chosen item at its current price.
 </li>
-<li>Order on a card tap (India time): a date rule, else the weekly rule of the day, else Category-wise or the Automate Process.
+<li>Order on a card tap (India time): a date rule, else the month-end rule on the last day of a month, else the weekly rule of the day, else Category-wise or the Automate Process.
 </li>
 <li>Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
 </li></ul>
@@ -1431,6 +1435,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-14</h3>
 <ul>
+<li>Automation: recurring Month-end rules (off by default) run on the last calendar day of every month in India time, leap February included. Priority: date rule, then month-end, then weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql and an app build after 3.9.
+</li>
 <li>Automation: the Automate Entry choice now adds exactly what it shows; if a time block ends, the day changes, the rules sync or the active process changes while it is open, nothing is added and the new preview is shown. Needs an app build after 3.9.
 </li>
 <li>Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
