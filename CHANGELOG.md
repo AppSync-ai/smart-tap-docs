@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: Ekadashi and holiday rules are now only for chosen customer categories (no All Categories; older All Categories event rules stay stored but are not used). A failed date mark is now reported as failed.
 - Automation: Ekadashi and National / Gazetted Holiday rules (off by default) on dates that staff mark on the calendar. Priority: date rule, Ekadashi, holiday, month-end, weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql then sql/event_automation.sql, and an app build after 3.9.
 - Automation: recurring Month-end rules (off by default) run on the last calendar day of every month in India time, leap February included. Priority: date rule, then month-end, then weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql and an app build after 3.9.
 - Automation: the Automate Entry choice now adds exactly what it shows; if a time block ends, the day changes, the rules sync or the active process changes while it is open, nothing is added and the new preview is shown. Needs an app build after 3.9.

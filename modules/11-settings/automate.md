@@ -17,7 +17,7 @@ What a card tap adds automatically.
 - **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
-- **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once (same editor, off until switched on), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
+- **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once for each customer category that should get them (same editor, off until switched on; there is no All Categories choice, and a category must be chosen before saving), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
 - **Month-end** (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
 - **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 

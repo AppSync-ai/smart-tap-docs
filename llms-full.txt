@@ -346,6 +346,7 @@ Adds the usual entry without typing.
 
 ## Rules and workflow
 
+- Ekadashi and holiday rules are only for the categories they are set up for. Other customers, and customers without a category, get the next rule that applies.
 - On a date marked as Ekadashi or holiday, that rule replaces month-end, weekly and the other automations (Ekadashi before holiday); a date rule still wins over it.
 - On the last day of a month a month-end rule replaces the weekly rule and the other automations; a date rule still wins over it.
 - A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
@@ -1340,7 +1341,7 @@ Screenshot (Automate Process): https://appsync-ai.github.io/smart-tap-docs/scree
 - **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
-- **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once (same editor, off until switched on), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
+- **Ekadashi and holidays** (on the Date-wise tab): set the Ekadashi items and the holiday items once for each customer category that should get them (same editor, off until switched on; there is no All Categories choice, and a category must be chosen before saving), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
 - **Month-end** (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
 - **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 
@@ -1688,6 +1689,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: Ekadashi and holiday rules are now only for chosen customer categories (no All Categories; older All Categories event rules stay stored but are not used). A failed date mark is now reported as failed.
 - Automation: Ekadashi and National / Gazetted Holiday rules (off by default) on dates that staff mark on the calendar. Priority: date rule, Ekadashi, holiday, month-end, weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql then sql/event_automation.sql, and an app build after 3.9.
 - Automation: recurring Month-end rules (off by default) run on the last calendar day of every month in India time, leap February included. Priority: date rule, then month-end, then weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql and an app build after 3.9.
 - Automation: the Automate Entry choice now adds exactly what it shows; if a time block ends, the day changes, the rules sync or the active process changes while it is open, nothing is added and the new preview is shown. Needs an app build after 3.9.

@@ -422,6 +422,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
+<li>Ekadashi and holiday rules are only for the categories they are set up for. Other customers, and customers without a category, get the next rule that applies.
+</li>
 <li>On a date marked as Ekadashi or holiday, that rule replaces month-end, weekly and the other automations (Ekadashi before holiday); a date rule still wins over it.
 </li>
 <li>On the last day of a month a month-end rule replaces the weekly rule and the other automations; a date rule still wins over it.
@@ -1206,7 +1208,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Date-wise</strong>: calendar; per date and category, items with quantity and rate, optional time block, on or off.
 </li>
-<li><strong>Ekadashi and holidays</strong> (on the Date-wise tab): set the Ekadashi items and the holiday items once (same editor, off until switched on), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
+<li><strong>Ekadashi and holidays</strong> (on the Date-wise tab): set the Ekadashi items and the holiday items once for each customer category that should get them (same editor, off until switched on; there is no All Categories choice, and a category must be chosen before saving), then tap "Mark Ekadashi dates" or "Mark holidays" and tap dates on the calendar, up to 2 years ahead. Tapping a marked date removes it. E and H markers show the dates, both on an overlapping one. Nothing is calculated, imported or copied to later years.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
 </li>
@@ -1439,6 +1441,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-14</h3>
 <ul>
+<li>Automation: Ekadashi and holiday rules are now only for chosen customer categories (no All Categories; older All Categories event rules stay stored but are not used). A failed date mark is now reported as failed.
+</li>
 <li>Automation: Ekadashi and National / Gazetted Holiday rules (off by default) on dates that staff mark on the calendar. Priority: date rule, Ekadashi, holiday, month-end, weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql then sql/event_automation.sql, and an app build after 3.9.
 </li>
 <li>Automation: recurring Month-end rules (off by default) run on the last calendar day of every month in India time, leap February included. Priority: date rule, then month-end, then weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql and an app build after 3.9.
