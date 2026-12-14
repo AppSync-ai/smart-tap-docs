@@ -422,9 +422,11 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
-<li>A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+<li>A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 </li>
 <li>Category-wise automation turns the single Automate Process off while it is on.
+</li>
+<li>If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 </li>
 <li>Balance rules and item Day &amp; Time Settings still apply; a refusal shows an automation error and nothing is added.
 </li>
@@ -433,9 +435,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Services and dependencies</h3>
 <p>Needs an internet connection and the Smart Tap online service.</p>
 <h3>Limitations</h3>
-<p>Not verified in this pass: the automation screens were not captured or re-run.</p>
+<p>Weekly rules need an app update; an older app refuses automatic entries on a day when a weekly rule applies.</p>
 <h3>Last updated</h3>
-<p>2026-12-02</p>
+<p>2026-12-14</p>
 </section>
 <section id="modules-03-make-entry-face-recognition">
 <h2>Face recognition</h2>
@@ -1197,12 +1199,16 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <li><strong>Category-wise</strong>: master switch, then items per customer category.
 </li>
 <li><strong>Date-wise</strong>: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+</li>
+<li><strong>Every week</strong> (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
 <li>A process that is on needs an amount.
 </li>
 <li>Category-wise adds one of each chosen item at its current price.
+</li>
+<li>Order on a card tap (India time): a date rule, else the weekly rule of the day, else Category-wise or the Automate Process.
 </li>
 <li>Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
 </li></ul>
@@ -1211,7 +1217,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>Outward entries only.</p>
 <h3>Last updated</h3>
-<p>2026-12-02</p>
+<p>2026-12-14</p>
 </section>
 <section id="modules-11-settings-delete-data">
 <h2>Delete Data</h2>
@@ -1421,6 +1427,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-14</h3>
+<ul>
+<li>Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
+</li></ul>
 <h3>2026-12-10</h3>
 <ul>
 <li>Parking: Parking Operating Hours are now enforced. New check-ins outside the opening and closing time (India time, opening included, closing not) are refused with the hours shown; vehicles already parked can still check out, pay and exit. Switching the hours off now always works, and switching on checks the saved times first. Needs the server update only.

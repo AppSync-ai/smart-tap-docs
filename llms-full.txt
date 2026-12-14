@@ -346,8 +346,9 @@ Adds the usual entry without typing.
 
 ## Rules and workflow
 
-- A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+- A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 - Category-wise automation turns the single Automate Process off while it is on.
+- If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 - Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
 - A repeat tap just after an automatic entry adds nothing.
 
@@ -357,11 +358,11 @@ Needs an internet connection and the Smart Tap online service.
 
 ## Limitations
 
-Not verified in this pass: the automation screens were not captured or re-run.
+Weekly rules need an app update; an older app refuses automatic entries on a day when a weekly rule applies.
 
 ## Last updated
 
-2026-12-02
+2026-12-14
 
 ---
 
@@ -1336,11 +1337,13 @@ Screenshot (Automate Process): https://appsync-ai.github.io/smart-tap-docs/scree
 - **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+- **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 
 ## Rules and workflow
 
 - A process that is on needs an amount.
 - Category-wise adds one of each chosen item at its current price.
+- Order on a card tap (India time): a date rule, else the weekly rule of the day, else Category-wise or the Automate Process.
 - Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
 
 ## Services and dependencies
@@ -1353,7 +1356,7 @@ Outward entries only.
 
 ## Last updated
 
-2026-12-02
+2026-12-14
 
 ---
 
@@ -1677,6 +1680,10 @@ This list covers what was checked. If something is not mentioned anywhere in the
 # Changelog
 
 Newest first. One line for every product change, added in the same commit as the change.
+
+## 2026-12-14
+
+- Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
 
 ## 2026-12-10
 

@@ -17,11 +17,13 @@ What a card tap adds automatically.
 - **Automate Process**: up to 5 processes (name, item type, amount, remark); only one on at a time. Stored for the device.
 - **Category-wise**: master switch, then items per customer category.
 - **Date-wise**: calendar; per date and category, items with quantity and rate, optional time block, on or off.
+- **Every week** (on the Date-wise tab): the same rule editor for Monday to Sunday; a weekly rule recurs every week and starts off until switched on.
 
 ## Rules and workflow
 
 - A process that is on needs an amount.
 - Category-wise adds one of each chosen item at its current price.
+- Order on a card tap (India time): a date rule, else the weekly rule of the day, else Category-wise or the Automate Process.
 - Date rules: today or later, up to two years ahead; past dates cannot be changed; time blocks of a category must not overlap.
 
 ## Services and dependencies
@@ -34,4 +36,4 @@ Outward entries only.
 
 ## Last updated
 
-2026-12-02
+2026-12-14

@@ -19,8 +19,9 @@ Adds the usual entry without typing.
 
 ## Rules and workflow
 
-- A date rule for the day replaces the other automations for the customers it covers; a rule for the customer's own category wins over All Categories.
+- A date rule for the day replaces the weekly rule and the other automations for the customers it covers; a weekly rule replaces Category-wise and the Automate Process; a rule for the customer's own category wins over All Categories.
 - Category-wise automation turns the single Automate Process off while it is on.
+- If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 - Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
 - A repeat tap just after an automatic entry adds nothing.
 
@@ -30,8 +31,8 @@ Needs an internet connection and the Smart Tap online service.
 
 ## Limitations
 
-Not verified in this pass: the automation screens were not captured or re-run.
+Weekly rules need an app update; an older app refuses automatic entries on a day when a weekly rule applies.
 
 ## Last updated
 
-2026-12-02
+2026-12-14

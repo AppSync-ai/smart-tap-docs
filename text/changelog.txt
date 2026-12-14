@@ -4,6 +4,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-14
+
+- Automation: weekly recurring rules for Monday to Sunday on the Date-wise tab (off by default). A date rule wins over the weekly rule, which wins over Category-wise and the Automate Process. An automatic entry is refused, with nothing added, when the rules changed since the phone last synced. Needs the server update, one database change (sql/weekday_automation.sql) and an app build after 3.9.
+
 ## 2026-12-10
 
 - Parking: Parking Operating Hours are now enforced. New check-ins outside the opening and closing time (India time, opening included, closing not) are refused with the hours shown; vehicles already parked can still check out, pay and exit. Switching the hours off now always works, and switching on checks the saved times first. Needs the server update only.
