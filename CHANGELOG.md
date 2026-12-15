@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: administrators can add, rename and switch custom event types (off by default, unlimited, unique names). Definitions only; schedules, dates and billing for them come later. Needs the server update and sql/automation_custom_events.sql; no new app build.
 - Automation: ten master switches (Monday to Sunday, Month-end, Ekadashi, Holiday), all on by default, that pause a whole family without changing its rules or dates. Needs the server update and sql/automation_master.sql; no new app build.
 - Automation: Ekadashi and holiday rules are now only for chosen customer categories (no All Categories; older All Categories event rules stay stored but are not used). A failed date mark is now reported as failed.
 - Automation: Ekadashi and National / Gazetted Holiday rules (off by default) on dates that staff mark on the calendar. Priority: date rule, Ekadashi, holiday, month-end, weekday, then the regular automation. Needs the server update, sql/weekday_automation.sql then sql/event_automation.sql, and an app build after 3.9.
