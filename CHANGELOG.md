@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-14
 
+- Automation: the custom event schedule panel and calendar markers now stay in step with the server. Switching an event on or off or renaming it refreshes the open panel and the calendar markers, late answers can no longer fill another event's panel, changes are saved one at a time, and a change that could not be confirmed reloads the saved state with a clear message. Server update only; no new app build.
 - Automation: recurring schedules for custom events (weekdays, day of month, month-end, yearly date, nth or last weekday) with a month preview and calendar markers, administrators only. Preview only: no billing or phone effect. Needs the server update and sql/automation_custom_schedules.sql; no new app build.
 - Automation: administrators can add, rename and switch custom event types (off by default, unlimited, unique names). Definitions only; schedules, dates and billing for them come later. Needs the server update and sql/automation_custom_events.sql; no new app build.
 - Automation: ten master switches (Monday to Sunday, Month-end, Ekadashi, Holiday), all on by default, that pause a whole family without changing its rules or dates. Needs the server update and sql/automation_master.sql; no new app build.
