@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-15
 
+- Automation: dates can now be added to or removed from a custom event by hand on the Date-wise calendar (administrators and staff with More Settings), next to its repeating schedules; the calendar shows which dates come from a schedule, were added by hand, or both. Display only: no billing or phone effect. Needs the server update and sql/automation_custom_dates.sql; no new app build.
 - Automation: fixed the custom event schedule editor so Edit always shows and saves the schedule you chose, not a value typed earlier; typed input is still kept when you change the kind, weekdays or month. Needs the server update only.
 
 ## 2026-12-14
