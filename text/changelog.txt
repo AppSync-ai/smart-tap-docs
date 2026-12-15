@@ -4,6 +4,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-15
+
+- Automation: fixed the custom event schedule editor so Edit always shows and saves the schedule you chose, not a value typed earlier; typed input is still kept when you change the kind, weekdays or month. Needs the server update only.
+
 ## 2026-12-14
 
 - Automation: the custom event schedule panel and calendar markers now stay in step with the server. Switching an event on or off or renaming it refreshes the open panel and the calendar markers, late answers can no longer fill another event's panel, changes are saved one at a time, and a change that could not be confirmed reloads the saved state with a clear message. Server update only; no new app build.
