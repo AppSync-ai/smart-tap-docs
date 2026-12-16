@@ -6,6 +6,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-17
 
+- Automation: added a Time-based execution mode beside Priority. It is locked until a supporting app release; billing stays Priority based. Needs one database script when released.
 - Automation: card taps now follow the priority order, including custom events, and charge only the highest rule. Needs the server update and a new app release for custom events; older apps are asked to update when the order changes what would be charged.
 - Automation: administrators can arrange a priority order for Ekadashi, holidays, custom events and month-end. Saved for a later step: card taps and charges are unchanged. Needs the server update and one database script; no new app build.
 - Automation: custom events can now have items and time blocks per customer category, set up by administrators. Configuration only: card taps and charges are unchanged. Needs the server update and one database script; no new app build.

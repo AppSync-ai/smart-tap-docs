@@ -1222,6 +1222,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Priority order</strong> (on the Date-wise tab, administrators only): a saved list, highest first, of the date-specific override (always first), Ekadashi, national or gazetted holiday, each custom event, month-end and weekday automation (always last). The entries in between move with up and down arrows; a new custom event is placed below the holiday and the other custom events; renaming keeps an event's place. Switched-off entries can be arranged and are not switched on. Card taps follow it: when several rules apply at once, only the highest one is charged, never a mix. An older app is asked to update, and nothing is charged, whenever the answer differs from the earlier fixed order; manual entries keep working. <strong>Limit:</strong> app versions up to 3.9 running the device's own Automate Process send an ordinary entry, which the server cannot tell apart from a manual one.
 </li>
+<li><strong>Execution mode</strong> (administrators only, above the priority order): <strong>Priority</strong> (the default) lets the saved order decide. <strong>Time-based</strong> puts every event or month-end rule that is running inside a time block ahead of all their all-day rules, with the saved order deciding between blocks; the date-specific override stays first and weekday rules last. Only one rule is ever charged, only on a card tap. <strong>Pending:</strong> Time-based cannot be switched on until an app release that supports it is available.
+</li>
 <li><strong>Master switches</strong> (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
@@ -1455,6 +1457,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-17</h3>
 <ul>
+<li>Automation: added a Time-based execution mode beside Priority. It is locked until a supporting app release; billing stays Priority based. Needs one database script when released.
+</li>
 <li>Automation: card taps now follow the priority order, including custom events, and charge only the highest rule. Needs the server update and a new app release for custom events; older apps are asked to update when the order changes what would be charged.
 </li>
 <li>Automation: administrators can arrange a priority order for Ekadashi, holidays, custom events and month-end. Saved for a later step: card taps and charges are unchanged. Needs the server update and one database script; no new app build.
