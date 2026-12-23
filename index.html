@@ -1250,6 +1250,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>QR menu (read only):</strong> shows the items, quantities and saved prices of the calendar rule that applies right now to the QR self-service category, using only rules made for that category (never All Categories). No rule, or a rule with a missing or unavailable item: no menu. Administrators can preview it from the QR self-service category card. It takes no orders. <strong>Pending:</strong> visitors cannot open it until QR ordering is released.
 </li>
+<li><strong>QR one-tap selection:</strong> on the QR menu a visitor confirms the whole menu with one tap; items cannot be changed. The selection is held for 15 minutes for the later counter payment. It is not an order or a payment and nothing is charged. If the menu changed, nothing is confirmed and the visitor taps again. <strong>Pending:</strong> visitors cannot open the menu until QR ordering is released.
+</li>
 <li><strong>Master switches</strong> (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
@@ -1483,6 +1485,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-24</h3>
 <ul>
+<li>QR self-service (groundwork): one-tap confirmation of the whole QR menu, held for 15 minutes. Not open to visitors; nothing is charged. Needs the server update and one database script.
+</li>
 <li>QR self-service (groundwork): the admin can preview the menu the QR category would show right now. Not open to visitors. Needs the server update and one database script for the visitor link.
 </li></ul>
 <h3>2026-12-23</h3>
