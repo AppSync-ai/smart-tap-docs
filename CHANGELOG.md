@@ -2,6 +2,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-23
+
+- Automation: opening or changing Date-wise rules now always requires a signed-in login of the business. Needs the server update only.
+
 ## 2026-12-17
 
 - Automation: added a Time-based execution mode beside Priority. It is locked until a supporting app release; billing stays Priority based. Needs one database script when released.

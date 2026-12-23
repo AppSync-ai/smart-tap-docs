@@ -1224,6 +1224,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Execution mode</strong> (administrators only, above the priority order): <strong>Priority</strong> (the default) lets the saved order decide. <strong>Time-based</strong> puts every event or month-end rule that is running inside a time block ahead of all their all-day rules, with the saved order deciding between blocks; the date-specific override stays first and weekday rules last. Only one rule is ever charged, only on a card tap. <strong>Pending:</strong> Time-based cannot be switched on until an app release that supports it is available.
 </li>
+<li><strong>Who can change Date-wise rules:</strong> a signed-in login of the same business with More Settings (custom events, priority order and execution mode: the admin). Phones still receive the rules to apply them on card taps.
+</li>
 <li><strong>Master switches</strong> (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
@@ -1245,7 +1247,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>Outward entries only.</p>
 <h3>Last updated</h3>
-<p>2026-12-17</p>
+<p>2026-12-23</p>
 </section>
 <section id="modules-11-settings-delete-data">
 <h2>Delete Data</h2>
@@ -1455,6 +1457,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-23</h3>
+<ul>
+<li>Automation: opening or changing Date-wise rules now always requires a signed-in login of the business. Needs the server update only.
+</li></ul>
 <h3>2026-12-17</h3>
 <ul>
 <li>Automation: added a Time-based execution mode beside Priority. It is locked until a supporting app release; billing stays Priority based. Needs one database script when released.
