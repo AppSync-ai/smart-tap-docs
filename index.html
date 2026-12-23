@@ -1226,6 +1226,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Who can change Date-wise rules:</strong> a signed-in login of the same business with More Settings (custom events, priority order and execution mode: the admin). Phones still receive the rules to apply them on card taps.
 </li>
+<li><strong>Unified calendar automation</strong> (administrators only, on the Priority order card; off unless switched on): only date, event, month-end and weekday rules add items by themselves. When none applies, the card tap shows the usual choice (Subscription, Assign Plan, Retail or Hourly as permitted) and nothing is charged; Category-wise Automation and a phone's Automate Process do not run by themselves. A rule that applies but cannot run shows an error instead. A customer with a plan still opens Plan Details. <strong>Pending:</strong> it cannot be switched on until an app release that supports it is available.
+</li>
 <li><strong>Master switches</strong> (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
@@ -1459,6 +1461,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-23</h3>
 <ul>
+<li>Automation: added unified calendar automation, where a card tap with no calendar rule asks what to do instead of charging. Locked until a supporting app release; needs one database script then.
+</li>
 <li>Automation: opening or changing Date-wise rules now always requires a signed-in login of the business. Needs the server update only.
 </li></ul>
 <h3>2026-12-17</h3>
