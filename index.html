@@ -1230,6 +1230,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>One tap, one entry:</strong> an identical automatic entry for the same customer is refused for 10 seconds after it is saved, so a repeated send cannot charge twice. Manual entries are not affected. If the app gets no reply it says the entry may already be saved: check History before adding it again (from the next app release).
 </li>
+<li><strong>Retail with unified calendar automation:</strong> when staff choose Retail, a new session starts with the items, quantities and saved prices of the calendar rule that applies, which staff can change before checkout. Nothing is charged until checkout. With no rule the session starts empty; a rule that cannot be used in full shows an error. A running session is never filled again. <strong>Pending:</strong> available with unified calendar automation, in a later app release.
+</li>
 <li><strong>Master switches</strong> (on the Date-wise tab): one beside Ekadashi, Holiday, Month-end and each weekday, ten in all, on by default. Off skips that whole family and keeps its rules, their own on/off settings and the marked dates; on runs only the rules that are individually on. Date rules have no master switch. Needs the More Settings permission; phones pick up a change at their next sync.
 </li>
 <li><strong>Month-end</strong> (on the Date-wise tab): one reusable rule set for the last day of every month (28 to 31, leap February included), with the same editor; starts off until switched on.
@@ -1463,6 +1465,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-23</h3>
 <ul>
+<li>Retail Billing: every Retail action now requires a signed-in login of the business. Needs the server update.
+</li>
+<li>Retail Billing: a new session can start with the items of the calendar rule (with unified calendar automation, locked until a later app release). The app now says to check the bill when a payment gets no reply.
+</li>
 <li>Automation: fixed repeated charges for one card tap when the reply was lost on a weak connection. Needs the server update; the app part (no repeated sending, and no automatic entry when the plan check fails) comes with the next app release.
 </li>
 <li>Automation: opening or changing Category-wise Automation now always requires a signed-in login of the business. Needs the server update only.
