@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-23
 
+- QR self-service (groundwork): the admin can choose the customer category it will use. QR ordering is not available yet. Needs the server update and one database script.
 - Automation: two different items with the same amount and remark are no longer mistaken for a repeat of one tap. Needs the server update.
 - Hourly Billing: every Hourly action now requires a signed-in login of the business. Needs the server update.
 - Hourly Billing: a calendar rule can name the Hourly category to check in to (with unified calendar automation, locked until a later app release). Needs one database script.
