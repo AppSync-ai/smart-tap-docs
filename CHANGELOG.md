@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-24
 
+- QR self-service (groundwork): admins can save and share the Item Ordering QR sign. Not open to visitors. Needs the server update; download and thermal print on the card need the next app release.
 - QR self-service (not yet released): a name is no longer required from the visitor, and only their own browser can see or change the details they gave. Needs the server update only.
 - QR self-service (groundwork): staff counter to take Cash or PhonePe QR for a confirmed selection. Not open to visitors. Needs the server update and one database script.
 - QR self-service (groundwork): one-tap confirmation of the whole QR menu, held for 15 minutes. Not open to visitors; nothing is charged. Needs the server update and one database script.
