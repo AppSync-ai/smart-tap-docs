@@ -969,6 +969,12 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li></ul>
 <h3>Rules and workflow</h3>
 <ul>
+<li>Every Hourly action (check-in, view, checkout, pay, cancel, share) needs a signed-in login of the business with the matching permission. Parking and the public customer pages keep their own rules.
+</li>
+<li><strong>Category by calendar (Pending a later app release):</strong> an admin can set an Hourly category on a saved Date-wise rule. With unified calendar automation, choosing Hourly then checks the customer in to the category of the applying rule; nothing is paid at check-in. No rule or no category: staff choose as usual. A category that cannot be used shows an error. A running session is never changed.
+</li>
+<li>If a payment gets no reply, check the bill before collecting or paying again (from the next app release).
+</li>
 <li>Needs "Hourly Billing" on and at least one active category with slabs.
 </li>
 <li>A mobile number is not needed: a customer or walk-in with only a name and a card can check in, and their running session can be opened by its session number on Scan QR. Without a number no SMS is sent for the session.
@@ -986,7 +992,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>A customer can have only one running hourly session (and one retail session) at a time.</p>
 <h3>Last updated</h3>
-<p>2026-12-07</p>
+<p>2026-12-23</p>
 </section>
 <section id="modules-07-billing-qr-checkout">
 <h2>QR checkout</h2>
@@ -1471,6 +1477,10 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-23</h3>
 <ul>
+<li>Hourly Billing: every Hourly action now requires a signed-in login of the business. Needs the server update.
+</li>
+<li>Hourly Billing: a calendar rule can name the Hourly category to check in to (with unified calendar automation, locked until a later app release). Needs one database script.
+</li>
 <li>Retail Billing: every Retail action now requires a signed-in login of the business. Needs the server update.
 </li>
 <li>Retail Billing: a new session can start with the items of the calendar rule (with unified calendar automation, locked until a later app release). The app now says to check the bill when a payment gets no reply.

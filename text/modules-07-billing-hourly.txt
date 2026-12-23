@@ -24,6 +24,9 @@ Screenshot (Choice after OTP): https://appsync-ai.github.io/smart-tap-docs/scree
 
 ## Rules and workflow
 
+- Every Hourly action (check-in, view, checkout, pay, cancel, share) needs a signed-in login of the business with the matching permission. Parking and the public customer pages keep their own rules.
+- **Category by calendar (Pending a later app release):** an admin can set an Hourly category on a saved Date-wise rule. With unified calendar automation, choosing Hourly then checks the customer in to the category of the applying rule; nothing is paid at check-in. No rule or no category: staff choose as usual. A category that cannot be used shows an error. A running session is never changed.
+- If a payment gets no reply, check the bill before collecting or paying again (from the next app release).
 - Needs "Hourly Billing" on and at least one active category with slabs.
 - A mobile number is not needed: a customer or walk-in with only a name and a card can check in, and their running session can be opened by its session number on Scan QR. Without a number no SMS is sent for the session.
 - The category picker lists first the hourly categories an administrator linked to the customer's customer category, in the order set, with a **Suggested** label. All other active categories follow by name and can still be chosen. Search and paging work as before.
@@ -41,4 +44,4 @@ A customer can have only one running hourly session (and one retail session) at 
 
 ## Last updated
 
-2026-12-07
+2026-12-23

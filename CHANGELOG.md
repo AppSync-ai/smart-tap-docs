@@ -4,6 +4,8 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-23
 
+- Hourly Billing: every Hourly action now requires a signed-in login of the business. Needs the server update.
+- Hourly Billing: a calendar rule can name the Hourly category to check in to (with unified calendar automation, locked until a later app release). Needs one database script.
 - Retail Billing: every Retail action now requires a signed-in login of the business. Needs the server update.
 - Retail Billing: a new session can start with the items of the calendar rule (with unified calendar automation, locked until a later app release). The app now says to check the bill when a payment gets no reply.
 - Automation: fixed repeated charges for one card tap when the reply was lost on a weak connection. Needs the server update; the app part (no repeated sending, and no automatic entry when the plan check fails) comes with the next app release.
