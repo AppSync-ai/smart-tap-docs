@@ -1240,7 +1240,9 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 </li>
 <li><strong>Unified calendar automation</strong> (administrators only, on the Priority order card; off unless switched on): only date, event, month-end and weekday rules add items by themselves. When none applies, the card tap shows the usual choice (Subscription, Assign Plan, Retail or Hourly as permitted) and nothing is charged; Category-wise Automation and a phone's Automate Process do not run by themselves. A rule that applies but cannot run shows an error instead. A customer with a plan still opens Plan Details. <strong>Pending:</strong> it cannot be switched on until an app release that supports it is available.
 </li>
-<li><strong>One tap, one entry:</strong> an identical automatic entry for the same customer is refused for 10 seconds after it is saved, so a repeated send cannot charge twice. Manual entries are not affected. If the app gets no reply it says the entry may already be saved: check History before adding it again (from the next app release).
+<li><strong>The five device processes:</strong> saved on the phone, separately for each business, and one can be on at a time. With unified calendar automation on they do not run and the screen says so; they are kept and work again when it is off (the screen notice comes with the next app release). Logging out of the app erases them.
+</li>
+<li><strong>One tap, one entry:</strong> an identical automatic entry (same item, quantity, amount and remark) for the same customer is refused for 10 seconds after it is saved, so a repeated send cannot charge twice. Manual entries are not affected. If the app gets no reply it says the entry may already be saved: check History before adding it again (from the next app release).
 </li>
 <li><strong>Retail with unified calendar automation:</strong> when staff choose Retail, a new session starts with the items, quantities and saved prices of the calendar rule that applies, which staff can change before checkout. Nothing is charged until checkout. With no rule the session starts empty; a rule that cannot be used in full shows an error. A running session is never filled again. <strong>Pending:</strong> available with unified calendar automation, in a later app release.
 </li>
@@ -1477,6 +1479,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
 <h3>2026-12-23</h3>
 <ul>
+<li>Automation: two different items with the same amount and remark are no longer mistaken for a repeat of one tap. Needs the server update.
+</li>
 <li>Hourly Billing: every Hourly action now requires a signed-in login of the business. Needs the server update.
 </li>
 <li>Hourly Billing: a calendar rule can name the Hourly category to check in to (with unified calendar automation, locked until a later app release). Needs one database script.
