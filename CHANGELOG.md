@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-23
 
+- Automation: fixed repeated charges for one card tap when the reply was lost on a weak connection. Needs the server update; the app part (no repeated sending, and no automatic entry when the plan check fails) comes with the next app release.
 - Automation: opening or changing Category-wise Automation now always requires a signed-in login of the business. Needs the server update only.
 - Automation: added unified calendar automation, where a card tap with no calendar rule asks what to do instead of charging. Locked until a supporting app release; needs one database script then.
 - Automation: opening or changing Date-wise rules now always requires a signed-in login of the business. Needs the server update only.
