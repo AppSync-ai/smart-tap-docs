@@ -27,6 +27,8 @@ Adds the usual entry without typing.
 - If the rules changed since the phone last synced, nothing is added and the card must be tapped again.
 - Balance rules and item Day & Time Settings still apply; a refusal shows an automation error and nothing is added.
 - A repeat tap just after an automatic entry adds nothing.
+- **Billing safety (Pending a later app release):** a business with unified calendar automation on takes entries, plan use and new Retail or Hourly bills only from app version 4.2. Older apps see a message to update and nothing is charged; running bills can still be viewed. Parking is not affected.
+- **Unclear reply (Pending a later app release):** if the answer to an entry or plan use does not arrive, the app keeps it, also after a restart, and asks staff to **Check now** before billing that customer again. Checking saves it only if it was not saved, so it is never charged twice. **Discard** is for staff who have already looked in History.
 
 ## Services and dependencies
 
@@ -38,4 +40,4 @@ Weekly, month-end, Ekadashi and holiday rules need an app update; an older app r
 
 ## Last updated
 
-2026-12-14
+2026-12-24

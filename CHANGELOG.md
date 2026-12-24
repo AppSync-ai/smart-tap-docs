@@ -4,6 +4,7 @@ Newest first. One line for every product change, added in the same commit as the
 
 ## 2026-12-24
 
+- Billing safety (not yet released): a business that switches on unified calendar automation will bill only with app version 4.2; older apps are told to update and nothing is charged. In that version, after an unclear reply the app asks staff to check the earlier entry or plan use, and it is saved only once. Needs the server update, one database script and the next app release. No change for other businesses.
 - QR self-service (groundwork): the admin can record a full refund of a paid QR bill; reports show it as a refund. QR bill entries are now kept by every bulk delete. Needs the server update and one database script. No app update.
 - QR self-service (groundwork): admins can save and share the Item Ordering QR sign. Not open to visitors. Needs the server update; download and thermal print on the card need the next app release.
 - QR self-service (not yet released): a name is no longer required from the visitor, and only their own browser can see or change the details they gave. Needs the server update only.
