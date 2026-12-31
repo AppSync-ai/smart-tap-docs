@@ -23,6 +23,7 @@
 ### Home
 
 - [Home dashboard and side menu](modules/02-home/home.md): Starting point for every task.
+- [Daily Management](modules/02-home/daily-management.md): Pending; a dashboard shell for daily money work.
 - [Parking QR](modules/02-home/parking-qr.md): A common QR customers scan to open the parking page.
 
 ### Make Entry

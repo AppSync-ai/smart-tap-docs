@@ -2,6 +2,10 @@
 
 Newest first. One line for every product change, added in the same commit as the change.
 
+## 2026-12-31
+
+- Daily Management (foundation only, not released): a permission-controlled side menu entry and a dashboard with sections marked Coming soon, plus four staff permissions that start off. Nothing is recorded yet. Needs the server update and the next app release.
+
 ## 2026-12-24
 
 - Billing safety (not yet released): a business that switches on unified calendar automation will bill only with app version 4.2; older apps are told to update and nothing is charged. In that version, after an unclear reply the app asks staff to check the earlier entry or plan use, and it is saved only once. Needs the server update, one database script and the next app release. No change for other businesses.

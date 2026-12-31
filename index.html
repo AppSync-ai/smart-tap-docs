@@ -37,6 +37,7 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <a href="#modules-01-access-renewal-demo" data-page="modules-01-access-renewal-demo">Subscription, demo and app updates</a>
 <div class="grp">Home</div>
 <a href="#modules-02-home-home" data-page="modules-02-home-home">Home dashboard and side menu</a>
+<a href="#modules-02-home-daily-management" data-page="modules-02-home-daily-management">Daily Management</a>
 <a href="#modules-02-home-parking-qr" data-page="modules-02-home-parking-qr">Parking QR</a>
 <div class="grp">Make Entry</div>
 <a href="#modules-03-make-entry-automation" data-page="modules-03-make-entry-automation">Automatic entries on a card tap</a>
@@ -107,6 +108,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h4>Home</h4>
 <ul>
 <li><a href="#modules-02-home-home">Home dashboard and side menu</a>: Starting point for every task.
+</li>
+<li><a href="#modules-02-home-daily-management">Daily Management</a>: Pending; a dashboard shell for daily money work.
 </li>
 <li><a href="#modules-02-home-parking-qr">Parking QR</a>: A common QR customers scan to open the parking page.
 </li></ul>
@@ -331,6 +334,39 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <p>Counters cover today only; other periods are in Reports and Analytics.</p>
 <h3>Last updated</h3>
 <p>2026-12-07</p>
+</section>
+<section id="modules-02-home-daily-management">
+<h2>Daily Management</h2>
+<p><strong>Module:</strong> Home. <strong>Screen:</strong> Daily Management. <strong>Status:</strong> Pending (dashboard shell only, not released).</p>
+<h3>Navigation path</h3>
+<p>Side menu &gt; <strong>Daily Management</strong>.</p>
+<h3>Purpose</h3>
+<p>Will hold the daily money work: staff collections, checking and closing the day, expenses, Cash and UPI balances and reports.</p>
+<div class="shots"><a class="shot" href="screenshots/daily-management/drawer.png" target="_blank"><img loading="lazy" src="screenshots/daily-management/drawer.png" alt="Side menu with Daily Management"></a> <a class="shot" href="screenshots/daily-management/dashboard-admin.png" target="_blank"><img loading="lazy" src="screenshots/daily-management/dashboard-admin.png" alt="Daily Management dashboard for an administrator"></a></div>
+<h3>Controls, fields and permissions</h3>
+<ul>
+<li>The dashboard shows today's date and the sections. Every section is marked <strong>Coming soon</strong> and does nothing yet.
+</li>
+<li>Permissions, all off for staff until an administrator turns them on: <strong>View Daily Management</strong>, <strong>Daily entries</strong>, <strong>Approve and close days</strong>, <strong>Daily Management settings</strong>. The last three need View.
+</li>
+<li>Administrators have all four.
+</li>
+<li>Without View the menu entry is hidden and the page is refused.
+</li></ul>
+<h3>Rules and workflow</h3>
+<ul>
+<li>Nothing is recorded, calculated or changed by this screen yet.
+</li></ul>
+<h3>Services and dependencies</h3>
+<p>Smart Tap online service.</p>
+<h3>Limitations</h3>
+<ul>
+<li>Collections, reconciliation, expenses, transfers, balances, attachments and reports are <strong>Pending</strong>.
+</li>
+<li>Needs the server update and the next app release.
+</li></ul>
+<h3>Last updated</h3>
+<p>2026-12-31</p>
 </section>
 <section id="modules-02-home-parking-qr">
 <h2>Parking QR</h2>
@@ -1457,6 +1493,8 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Rules and workflow</h3>
 <p><strong>Pending</strong></p>
 <ul>
+<li>Daily Management: only a dashboard shell exists; collections, reconciliation, expenses, balances and reports are not built.
+</li>
 <li>A dashboard of active sessions (the permission exists, no screen was found).
 </li>
 <li>A report broken down by payment mode.
@@ -1488,11 +1526,15 @@ nav.open{display:block}main{padding:10px}.shot img{width:150px}}
 <h3>Limitations</h3>
 <p>This list covers what was checked. If something is not mentioned anywhere in these pages, treat it as unknown rather than supported.</p>
 <h3>Last updated</h3>
-<p>2026-12-02</p>
+<p>2026-12-31</p>
 </section>
 <section id="changelog">
 <h2>Changelog</h2>
 <p>Newest first. One line for every product change, added in the same commit as the change.</p>
+<h3>2026-12-31</h3>
+<ul>
+<li>Daily Management (foundation only, not released): a permission-controlled side menu entry and a dashboard with sections marked Coming soon, plus four staff permissions that start off. Nothing is recorded yet. Needs the server update and the next app release.
+</li></ul>
 <h3>2026-12-24</h3>
 <ul>
 <li>Billing safety (not yet released): a business that switches on unified calendar automation will bill only with app version 4.2; older apps are told to update and nothing is charged. In that version, after an unclear reply the app asks staff to check the earlier entry or plan use, and it is saved only once. Needs the server update, one database script and the next app release. No change for other businesses.

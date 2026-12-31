@@ -23,6 +23,7 @@ Says plainly what exists, what is not finished and what the product does not do.
 
 **Pending**
 
+- Daily Management: only a dashboard shell exists; collections, reconciliation, expenses, balances and reports are not built.
 - A dashboard of active sessions (the permission exists, no screen was found).
 - A report broken down by payment mode.
 
@@ -51,4 +52,4 @@ This list covers what was checked. If something is not mentioned anywhere in the
 
 ## Last updated
 
-2026-12-02
+2026-12-31
